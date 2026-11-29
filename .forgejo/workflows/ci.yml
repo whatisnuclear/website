@@ -43,3 +43,24 @@ jobs:
           --filterpattern
           ".*Trailing.*|.*:key.*|.*@click.*|.*:label.*|.*v-if.*|.*v-else.*|.*v-for.*|.*:color.*|.*Section lacks heading.*"
           $(find _site -name '*.html' ! -path '*/dist/*' | tr '\n' ' ')
+
+      # Push the validated build to the web server. The key on the server is
+      # locked to rsync into the site directory only (rrsync). Skipped until
+      # the repo variable DEPLOY_HOST is set. Repo settings needed:
+      #   secret   DEPLOY_SSH_KEY       private key (public half in ansible-deploy)
+      #   variable DEPLOY_HOST          walloon.partofthething.com (or the new droplet's IP)
+      #   variable DEPLOY_KNOWN_HOSTS   ssh-keyscan -p 4199 <host> output
+      - name: Deploy
+        if: github.event_name == 'push' && vars.DEPLOY_HOST != ''
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ vars.DEPLOY_KNOWN_HOSTS }}
+          DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+        run: |
+          command -v rsync >/dev/null || { apt-get update -qq && apt-get install -y -qq rsync openssh-client; }
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          rsync -rlptz --delete --chmod=D2775,F664 \
+            -e "ssh -p 4199 -i ~/.ssh/deploy -o IdentitiesOnly=yes" \
+            _site/ "deploy@$DEPLOY_HOST:"

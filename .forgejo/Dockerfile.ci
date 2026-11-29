@@ -5,7 +5,9 @@ RUN apt-get update && \
       nodejs \
       default-jre-headless \
       unzip \
-      curl && \
+      curl \
+      openssh-client \
+      rsync && \
     rm -rf /var/lib/apt/lists/*
 
 # Install gems
