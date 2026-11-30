@@ -1,0 +1,22 @@
+/* Keep the "Again!" button in the same place no matter how long the
+   randomly generated reactor string is. The h2 gets a fixed font size and
+   enough reserved lines for the longest string at each breakpoint, so the
+   text and buttons below it never move when the string wraps differently. */
+main h2 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  min-height: 5em; /* 4 lines at lg/xl widths */
+}
+
+@media (max-width: 991.98px) {
+  main h2 {
+    min-height: 6.25em; /* 5 lines in the narrower md column */
+  }
+}
+
+@media (max-width: 767.98px) {
+  main h2 {
+    font-size: 1.25rem;
+    min-height: 7.5em; /* 6 lines on phones */
+  }
+}

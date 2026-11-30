@@ -1,35 +1,53 @@
-document.addEventListener('DOMContentLoaded', () => {
-const colorModeSwitch = document.getElementById('colorModeSwitch');
+// Loaded synchronously in <head> so the theme is applied before the first
+// paint; waiting for DOMContentLoaded made dark mode flash white on every load.
+(() => {
+  const getPreferredTheme = () =>
+    window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 
-const getPreferredTheme = () => {
-    if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-    return 'dark';
+  const getSavedTheme = () => {
+    try {
+      return localStorage.getItem('colorMode');
+    } catch {
+      return null;
     }
-    return 'light';
-};
+  };
 
-const setTheme = (theme) => {
+  const applyTheme = (theme) => {
     document.documentElement.setAttribute('data-bs-theme', theme);
-    localStorage.setItem('colorMode', theme);
+    const colorModeSwitch = document.getElementById('colorModeSwitch');
     if (colorModeSwitch) {
-    colorModeSwitch.checked = theme === 'dark';
+      colorModeSwitch.checked = theme === 'dark';
     }
-};
+  };
 
-// Load theme on page load
-const savedTheme = localStorage.getItem('colorMode');
-setTheme(savedTheme || getPreferredTheme());
-
-if (colorModeSwitch) {
-    colorModeSwitch.addEventListener('change', (event) => {
-    setTheme(event.target.checked ? 'dark' : 'light');
-    });
-}
-
-// Listen for system changes for users who haven't set a preference
-window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
-    if (!localStorage.getItem('colorMode')) {
-    setTheme(e.matches ? 'dark' : 'light');
+  const setTheme = (theme) => {
+    applyTheme(theme);
+    try {
+      localStorage.setItem('colorMode', theme);
+    } catch {
+      // storage unavailable; the theme still applies for this page
     }
-});
-});
+  };
+
+  // Apply right away, before the body renders.
+  applyTheme(getSavedTheme() || getPreferredTheme());
+
+  document.addEventListener('DOMContentLoaded', () => {
+    // Sync the switch now that it exists.
+    applyTheme(document.documentElement.getAttribute('data-bs-theme'));
+
+    const colorModeSwitch = document.getElementById('colorModeSwitch');
+    if (colorModeSwitch) {
+      colorModeSwitch.addEventListener('change', (event) => {
+        setTheme(event.target.checked ? 'dark' : 'light');
+      });
+    }
+  });
+
+  // Follow system changes for users who haven't picked a theme themselves.
+  window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', (e) => {
+    if (!getSavedTheme()) {
+      applyTheme(e.matches ? 'dark' : 'light');
+    }
+  });
+})();

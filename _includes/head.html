@@ -111,8 +111,8 @@
   <meta content="{{ site.title_image }}" name="twitter:image">
 {%- endif -%}
 
-{%- comment -%}Do dark mode before css to avoid a flash. bah it still flashes{%- endcomment -%}
-<script src="/dist/darkMode.js"></script>
+{%- comment -%}Dark mode runs synchronously before the css to avoid a flash.{%- endcomment -%}
+<script src="/dist/darkMode.js?{{ site.time | date: '%s' }}"></script>
 
 {% unless page.nocss %}
   <link
