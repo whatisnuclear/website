@@ -11,6 +11,7 @@ categories:
 byline: false
 permalink: /calcs/
 # this should replace the factoids page.
+about_author: false
 ---
 
 <div class="row">

@@ -9,6 +9,7 @@ mermaid: true
 image: /img/energy-flow-sm.jpg
 categories:
   - deep dive
+about_author: false
 ---
 
 <div class="row">

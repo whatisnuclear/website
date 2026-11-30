@@ -4,6 +4,7 @@ title: Nuclear Reaction Animations
 description: Simple nuclear reaction animations
 author: nick
 sitemap: false
+about_author: false
 ---
 
 <div class="row">

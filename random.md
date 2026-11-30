@@ -8,6 +8,9 @@ toc: true
 date: 2020-02-28
 image: /img/random-reactor-demo.png
 byline: false
+css:
+  - random.css
+about_author: false
 ---
 
 <div class="row">

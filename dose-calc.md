@@ -9,6 +9,7 @@ date: 2022-11-01
 image: /img/beirvii.png
 categories:
   - reference
+about_author: false
 ---
 
 <div class="row">

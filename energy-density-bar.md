@@ -8,6 +8,7 @@ date: 2022-11-17
 image: /img/kid_in_atom.jpg
 categories:
   - reference
+about_author: false
 ---
 
 <div class="row">
