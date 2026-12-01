@@ -94,7 +94,7 @@ last_modified_at: 2026-11-30
         </select>
       </div>
       <div class="form-check form-switch">
-        <input class="form-check-input" type="checkbox" role="switch" id="scram-switch" checked autocomplete="off">
+        <input class="form-check-input" type="checkbox" role="switch" id="scram-switch" checked>
         <label class="form-check-label" for="scram-switch">Automatic scram at 1 MW</label>
       </div>
     </div>

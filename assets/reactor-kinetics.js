@@ -25,6 +25,8 @@
   const goalInput = $("goal-input");
   const goalText = $("goal-text");
   const scramSwitch = $("scram-switch");
+  // Every new reactor starts with the scram armed, whatever the browser restored.
+  scramSwitch.checked = true;
   const tripReason = $("trip-reason");
   const tripAlert = $("trip-alert");
   const lostAlert = $("lost-alert");
