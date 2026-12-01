@@ -14,7 +14,6 @@
   const PAST = 30; // seconds of history on screen
   const FUTURE = 10; // seconds of prediction on screen
   const PREFETCH = 4; // ask for more prediction when this little is left
-  const GOAL = 1e4; // watts; the page asks you to hold the reactor here
   const SEND_INTERVAL = 100; // ms between messages while dragging the slider
 
   const $ = (id) => document.getElementById(id);
@@ -23,6 +22,10 @@
   const powerText = $("power-value");
   const periodText = $("period-value");
   const logSwitch = $("log-scale");
+  const goalInput = $("goal-input");
+  const goalText = $("goal-text");
+  const scramSwitch = $("scram-switch");
+  const tripReason = $("trip-reason");
   const tripAlert = $("trip-alert");
   const lostAlert = $("lost-alert");
 
@@ -31,6 +34,7 @@
   let hiddenAt = null;
   let waitingForMore = false;
   let trip = null; // {t, rho}: a predicted scram, shown once the clock gets there
+  let goal = Number(goalInput.value); // watts; the page asks you to hold the reactor here
 
   // ---- Clock: pauses while the tab is hidden, so nothing runs ahead unseen.
   const now = () =>
@@ -65,13 +69,19 @@
     waitingForMore = false;
     // A new prediction from before a pending scram replaces it.
     if (trip && reply.from <= trip.t) trip = null;
-    if (reply.trip !== null) trip = { t: reply.trip, rho: reply.rho };
+    if (reply.trip !== null)
+      trip = { t: reply.trip, rho: reply.rho, armed: scramSwitch.checked };
   });
 
   const scramIfDue = (t) => {
     if (!trip || t < trip.t) return;
     slider.value = Math.round(trip.rho * 100);
     showRho();
+    // With the scram off, the server still stops the reactor long before the
+    // numbers overflow.
+    tripReason.textContent = trip.armed
+      ? "Power passed 1 MW, so the safety system dropped every control rod in. Pull them back out to start up again, a bit more gently this time."
+      : "Power passed 10¹⁰⁰ W, far more than every star in the universe put together, so the simulator dropped the rods for you. Even with every rod in, it will stay unimaginably hot for a long while: reload for a fresh reactor.";
     tripAlert.hidden = false;
     trip = null;
   };
@@ -110,6 +120,15 @@
   logSwitch.addEventListener("change", () => {
     chart.options.scales.y.type = logSwitch.checked ? "logarithmic" : "linear";
   });
+  const showGoal = () => {
+    goal = Number(goalInput.value);
+    goalText.textContent = goalInput.selectedOptions[0].textContent;
+  };
+  goalInput.addEventListener("change", showGoal);
+  scramSwitch.addEventListener("change", () => {
+    tripAlert.hidden = true;
+    send({ scram: scramSwitch.checked, t: now() });
+  });
 
   // ---- Readouts
   const powerAt = (t) => {
@@ -120,8 +139,22 @@
     return a.y + ((b.y - a.y) * (t - a.x)) / (b.x - a.x);
   };
 
+  // Beyond the SI prefixes, powers of ten: 10⁸¹ W.
+  const superscript = (n) =>
+    String(n).replace(
+      /[-0-9]/g,
+      (c) => "⁻⁰¹²³⁴⁵⁶⁷⁸⁹"["-0123456789".indexOf(c)],
+    );
   const formatWatts = (watts) => {
-    const prefixes = ["", "k", "M", "G"];
+    if (watts >= 1e21) {
+      const exponent = Math.floor(Math.log10(watts));
+      const mantissa = watts / 10 ** exponent;
+      const power = `10${superscript(exponent)} W`;
+      return mantissa.toFixed(1) === "1.0"
+        ? power
+        : `${mantissa.toFixed(1)} × ${power}`;
+    }
+    const prefixes = ["", "k", "M", "G", "T", "P", "E"];
     let i = 0;
     while (watts >= 1000 && i < prefixes.length - 1) {
       watts /= 1000;
@@ -169,7 +202,7 @@
       ctx.stroke();
       ctx.fillText("now", x + 4, area.top + 12);
 
-      const y = scales.y.getPixelForValue(GOAL);
+      const y = scales.y.getPixelForValue(goal);
       if (y > area.top && y < area.bottom) {
         ctx.setLineDash([2, 4]);
         ctx.strokeStyle = css("--bs-success");
@@ -178,7 +211,7 @@
         ctx.moveTo(area.left, y);
         ctx.lineTo(area.right, y);
         ctx.stroke();
-        ctx.fillText("goal: 10 kW", area.left + 4, y - 4);
+        ctx.fillText(`goal: ${goalText.textContent}`, area.left + 4, y - 4);
       }
       ctx.restore();
     },
@@ -299,5 +332,6 @@
   };
 
   showRho();
+  showGoal();
   requestAnimationFrame(draw);
 })();

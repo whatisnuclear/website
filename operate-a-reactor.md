@@ -24,13 +24,13 @@ last_modified_at: 2026-11-30
       Here, you can move the control rods in a simulated nuclear reactor and
       see how the power changes. Behind the scenes, a server is solving the real
       point kinetics equations as you go. Try to bring the reactor up to
-      <strong>10,000 Watts</strong> and hold it steady there.
+      <strong id="goal-text">10 kW</strong> and hold it steady there.
     </p>
 
     <div class="alert alert-danger" id="trip-alert" role="alert" hidden>
-      <strong>SCRAM!</strong> Power passed 1 MW, so the safety system dropped
-      every control rod in. Pull them back out to start up again, a bit more
-      gently this time.
+      <strong>SCRAM!</strong> <span id="trip-reason">Power passed 1 MW, so the
+      safety system dropped every control rod in. Pull them back out to start up
+      again, a bit more gently this time.</span>
     </div>
     <div class="alert alert-warning" id="lost-alert" role="alert" hidden>
       Lost the connection to the simulator.
@@ -62,7 +62,7 @@ last_modified_at: 2026-11-30
       class="form-range"
       id="rho-input"
       min="-400"
-      max="60"
+      max="200"
       step="1"
       value="0"
     >
@@ -76,6 +76,26 @@ last_modified_at: 2026-11-30
       <div class="form-check form-switch ms-auto">
         <input class="form-check-input" type="checkbox" role="switch" id="log-scale" checked>
         <label class="form-check-label" for="log-scale">Log scale</label>
+      </div>
+    </div>
+
+    <div class="d-flex flex-wrap gap-3 align-items-center mb-4">
+      <div class="d-flex align-items-center gap-2">
+        <label for="goal-input" class="form-label mb-0">Target power</label>
+        <select class="form-select form-select-sm w-auto" id="goal-input" autocomplete="off">
+          <option value="100">100 W</option>
+          <option value="1000">1 kW</option>
+          <option value="10000" selected>10 kW</option>
+          <option value="100000">100 kW</option>
+          <option value="1000000">1 MW</option>
+          <option value="10000000">10 MW</option>
+          <option value="100000000">100 MW</option>
+          <option value="1000000000">1 GW</option>
+        </select>
+      </div>
+      <div class="form-check form-switch">
+        <input class="form-check-input" type="checkbox" role="switch" id="scram-switch" checked autocomplete="off">
+        <label class="form-check-label" for="scram-switch">Automatic scram at 1 MW</label>
       </div>
     </div>
 
@@ -123,9 +143,17 @@ precursors. It is a very simple model: there's no thermal feedback, which every
 high-power reactor has and which makes real reactors much more forgiving. Still,
 it gives you a feel for what it's like to operate a fission chain reaction.
 
-Reactivity is limited to 60 cents, well below one dollar (_prompt critical_),
-where the chain reaction no longer waits on delayed neutrons at all and the power
-runs away in fractions of a second.
+Below one dollar, the power can only grow as fast as the delayed neutrons show
+up, so you have seconds to react. At one dollar the reactor is _prompt critical_:
+the chain reaction no longer waits on delayed neutrons at all, and the power
+multiplies by _e_ every fraction of a millisecond. Push the rods past a dollar
+(the slider goes to two) and see how long you'd have to react. Staying well below
+prompt critical is the first rule of reactor control.
+
+Like a real reactor's protection system, the simulator drops every rod in (a
+_scram_) if power passes 1 MW. To aim for a target above that, switch the scram
+off. Without it, and without thermal feedback, nothing but you stops the power
+from climbing.
 
 The solver is [keepinpace](https://github.com/partofthething/keepinpace), with
 delayed neutron data from [ARMI](https://github.com/partofthething/armi). For
