@@ -100,10 +100,15 @@
 
   socket.addEventListener("message", (event) => {
     const reply = JSON.parse(event.data);
+    // After a reset, replies to anything sent before it are for the old reactor.
+    if (resetting) {
+      if (!reply.reset) return;
+      resetting = false;
+    }
     if (clockStart === null) {
       clockStart = performance.now();
       syncFreeze(); // connected while the tab was hidden
-      pauseButton.disabled = false;
+      pauseButton.disabled = resetButton.disabled = false;
       send({ trip: scramCutoff(), t: 0 });
     }
     // Replace everything from the reply's start on.
@@ -136,7 +141,7 @@
     tripReason.textContent = !trip.armed
       ? "Power passed 10¹⁰⁰ W, far more than every star in the universe put together, so the simulator dropped the rods for you. Realistically, the fuel would have vaporized many nanoseconds ago and dispersed, halting well before reaching this level."
       : trip.immediate
-        ? `Power was already above the ${cutoff} cutoff, so the safety system dropped every control rod in. Pull them back out to start up again.`
+        ? `Power was already above ${cutoff}, so the safety system dropped every control rod in. Pull them back out to start up again.`
         : `Power passed ${cutoff}, so the safety system dropped every control rod in. Pull them back out to start up again, a bit more gently this time.`;
     tripAlert.hidden = false;
     trip = null;
@@ -182,12 +187,46 @@
     goal = Number(goalInput.value);
     goalText.textContent = goalInput.selectedOptions[0].textContent;
     scramCutoffText.textContent = formatWatts(scramCutoff());
-    send({ trip: scramCutoff(), t: now() });
   };
-  goalInput.addEventListener("change", showGoal);
+  goalInput.addEventListener("change", () => {
+    showGoal();
+    send({ trip: scramCutoff(), t: now() });
+  });
   scramSwitch.addEventListener("change", () => {
     tripAlert.hidden = true;
     send({ scram: scramSwitch.checked, t: now() });
+  });
+
+  // ---- Reset: a fresh reactor at time zero, every control back to its default.
+  const resetButton = $("reset-button");
+  let resetting = false; // waiting for the server's reply to a reset
+  resetButton.addEventListener("click", () => {
+    if (socket.readyState !== WebSocket.OPEN) {
+      location.reload(); // the server is gone: a new connection is a new reactor
+      return;
+    }
+    clearTimeout(trailing);
+    trailing = null;
+    points = [];
+    trip = null;
+    waitingForMore = false;
+    clockStart = null;
+    frozenMs = 0;
+    frozenAt = null;
+    setPaused(false);
+    pauseButton.disabled = resetButton.disabled = true; // until the reply
+    slider.value = slider.defaultValue;
+    showRho();
+    scramSwitch.checked = true;
+    goalInput.value = [...goalInput.options].find(
+      (o) => o.defaultSelected,
+    ).value;
+    showGoal();
+    logSwitch.checked = logSwitch.defaultChecked;
+    logSwitch.dispatchEvent(new Event("change"));
+    tripAlert.hidden = true;
+    resetting = true;
+    send({ reset: true });
   });
 
   // ---- Readouts

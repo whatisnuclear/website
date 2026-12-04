@@ -26,23 +26,26 @@ last_modified_at: 2026-11-30
       point kinetics equations as you go. Try to bring the reactor up to
       <strong id="goal-text">10 kW</strong> and hold it steady there. The Pause
       button freezes the clock and the rod controls, so you can study the numbers
-      without the reactor running on without you.
+      without the reactor running on without you, and Reset starts over with a
+      fresh reactor.
     </p>
-
-    <div class="alert alert-danger" id="trip-alert" role="alert" hidden>
-      <strong>SCRAM!</strong> <span id="trip-reason">Power passed 115% of the target power, so the
-      safety system dropped every control rod in. Pull them back out to start up
-      again, a bit more gently this time.</span>
-    </div>
-    <div class="alert alert-warning" id="lost-alert" role="alert" hidden>
-      Lost the connection to the simulator.
-      <a href="" class="alert-link">Reload</a> to start a new reactor.
-    </div>
 
     <div class="position-relative mb-3" style="height: 22rem">
       <canvas id="power-chart" aria-label="Reactor power over time" role="img"></canvas>
       <div id="paused-badge" class="position-absolute top-0 end-0 me-2 mt-2" hidden>
         <span class="badge rounded-pill bg-secondary"><i class="fa-solid fa-pause me-1"></i>Paused</span>
+      </div>
+      <!-- Alerts float over the top of the chart, so showing one moves nothing. -->
+      <div class="position-absolute top-0 start-0 end-0 px-5 pt-4">
+        <div class="alert alert-danger shadow py-2" id="trip-alert" role="alert" hidden>
+          <strong>SCRAM!</strong> <span id="trip-reason">Power passed 115% of the target power, so the
+          safety system dropped every control rod in. Pull them back out to start up
+          again, a bit more gently this time.</span>
+        </div>
+        <div class="alert alert-warning shadow py-2" id="lost-alert" role="alert" hidden>
+          Lost the connection to the simulator.
+          <a href="" class="alert-link">Reload</a> to start a new reactor.
+        </div>
       </div>
     </div>
 
@@ -72,8 +75,11 @@ last_modified_at: 2026-11-30
       value="0"
     >
     <div class="d-flex flex-wrap gap-2 align-items-center mb-4">
-      <button type="button" class="btn btn-sm btn-outline-secondary" id="pause-button" aria-pressed="false" aria-label="Pause the simulator" title="Freeze the simulation" disabled>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="pause-button" aria-pressed="false" title="Freeze the simulation" disabled>
         <i class="fa-solid fa-pause" id="pause-icon"></i> <span id="pause-label">Pause</span>
+      </button>
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="reset-button" title="Start over with a fresh reactor and the default settings" disabled>
+        <i class="fa-solid fa-rotate-left"></i> Reset
       </button>
       <button type="button" class="btn btn-sm btn-danger" data-rho="-400">
         <i class="fa-solid fa-power-off"></i> Rods in (scram)
