@@ -83,7 +83,7 @@
     // numbers overflow.
     tripReason.textContent = trip.armed
       ? "Power passed 1 MW, so the safety system dropped every control rod in. Pull them back out to start up again, a bit more gently this time."
-      : "Power passed 10¹⁰⁰ W, far more than every star in the universe put together, so the simulator dropped the rods for you. Even with every rod in, it will stay unimaginably hot for a long while: reload for a fresh reactor.";
+      : "Power passed 10¹⁰⁰ W, far more than every star in the universe put together, so the simulator dropped the rods for you. Realistically, the fuel would have vaporized many nanoseconds ago and dispersed, halting well before reaching this level.";
     tripAlert.hidden = false;
     trip = null;
   };
