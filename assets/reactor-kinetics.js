@@ -25,6 +25,7 @@
   const goalInput = $("goal-input");
   const goalText = $("goal-text");
   const scramSwitch = $("scram-switch");
+  const scramCutoffText = $("scram-cutoff-text");
   // Every new reactor starts with the scram armed, whatever the browser restored.
   scramSwitch.checked = true;
   const tripReason = $("trip-reason");
@@ -33,22 +34,59 @@
 
   let points = []; // {x: seconds, y: watts}, sorted, past and future
   let clockStart = null; // performance.now() at simulation time zero
-  let hiddenAt = null;
+  let frozenMs = 0; // wall-clock time the simulation has spent frozen
+  let frozenAt = null; // performance.now() when the current freeze began, or null
+  let frozenSnapshot = 0; // simulation time at the moment the freeze began
+  let paused = false;
   let waitingForMore = false;
-  let trip = null; // {t, rho}: a predicted scram, shown once the clock gets there
+  // {t, rho, armed, cutoff, immediate}: a predicted scram, shown once the clock gets there
+  let trip = null;
   let goal = Number(goalInput.value); // watts; the page asks you to hold the reactor here
 
-  // ---- Clock: pauses while the tab is hidden, so nothing runs ahead unseen.
-  const now = () =>
-    clockStart === null ? 0 : (performance.now() - clockStart) / 1000;
-  document.addEventListener("visibilitychange", () => {
-    if (document.hidden) {
-      hiddenAt = performance.now();
-    } else if (hiddenAt !== null && clockStart !== null) {
-      clockStart += performance.now() - hiddenAt;
-      hiddenAt = null;
+  // ---- Clock: frozen while the tab is hidden (so nothing runs ahead unseen)
+  // or the user has paused. Call syncFreeze whenever either might have changed.
+  const syncFreeze = () => {
+    const frozen = clockStart !== null && (paused || document.hidden);
+    if (frozen && frozenAt === null) {
+      frozenAt = performance.now();
+      frozenSnapshot = (frozenAt - clockStart - frozenMs) / 1000;
+    } else if (!frozen && frozenAt !== null) {
+      frozenMs += performance.now() - frozenAt;
+      frozenAt = null;
     }
-  });
+  };
+  const now = () => {
+    if (clockStart === null) return 0;
+    if (frozenAt !== null) return frozenSnapshot;
+    return (performance.now() - clockStart - frozenMs) / 1000;
+  };
+  document.addEventListener("visibilitychange", syncFreeze);
+
+  // ---- Pause button: freeze the simulation clock and disable the controls
+  // that change the reactor, so nothing moves but the chart's frozen frame.
+  const pauseButton = $("pause-button");
+  const pauseIcon = $("pause-icon");
+  const pauseLabel = $("pause-label");
+  const pausedBadge = $("paused-badge");
+  const reactorControls = [
+    slider,
+    scramSwitch,
+    goalInput,
+    ...document.querySelectorAll("[data-rho]"),
+  ];
+  const setPaused = (p) => {
+    paused = p;
+    syncFreeze();
+    reactorControls.forEach((control) => (control.disabled = p));
+    pauseButton.setAttribute("aria-pressed", String(paused));
+    pauseButton.title = paused
+      ? "Resume the simulation"
+      : "Freeze the simulation";
+    pauseIcon.className = paused ? "fa-solid fa-play" : "fa-solid fa-pause";
+    pauseLabel.textContent = paused ? "Resume" : "Pause";
+    pausedBadge.hidden = !paused;
+  };
+  pauseButton.addEventListener("click", () => setPaused(!paused));
 
   // ---- Server connection
   const serverUrl =
@@ -62,7 +100,12 @@
 
   socket.addEventListener("message", (event) => {
     const reply = JSON.parse(event.data);
-    if (clockStart === null) clockStart = performance.now();
+    if (clockStart === null) {
+      clockStart = performance.now();
+      syncFreeze(); // connected while the tab was hidden
+      pauseButton.disabled = false;
+      send({ trip: scramCutoff(), t: 0 });
+    }
     // Replace everything from the reply's start on.
     let keep = points.length;
     while (keep > 0 && points[keep - 1].x >= reply.from) keep--;
@@ -72,7 +115,15 @@
     // A new prediction from before a pending scram replaces it.
     if (trip && reply.from <= trip.t) trip = null;
     if (reply.trip !== null)
-      trip = { t: reply.trip, rho: reply.rho, armed: scramSwitch.checked };
+      trip = {
+        t: reply.trip,
+        rho: reply.rho,
+        armed: scramSwitch.checked,
+        cutoff: scramCutoff(),
+        // Power was already over the cutoff when this prediction began: a
+        // lower target, or the scram switched back on.
+        immediate: reply.trip === reply.from,
+      };
   });
 
   const scramIfDue = (t) => {
@@ -81,9 +132,12 @@
     showRho();
     // With the scram off, the server still stops the reactor long before the
     // numbers overflow.
-    tripReason.textContent = trip.armed
-      ? "Power passed 1 MW, so the safety system dropped every control rod in. Pull them back out to start up again, a bit more gently this time."
-      : "Power passed 10¹⁰⁰ W, far more than every star in the universe put together, so the simulator dropped the rods for you. Realistically, the fuel would have vaporized many nanoseconds ago and dispersed, halting well before reaching this level.";
+    const cutoff = `${formatWatts(trip.cutoff)} (115% of the target power)`;
+    tripReason.textContent = !trip.armed
+      ? "Power passed 10¹⁰⁰ W, far more than every star in the universe put together, so the simulator dropped the rods for you. Realistically, the fuel would have vaporized many nanoseconds ago and dispersed, halting well before reaching this level."
+      : trip.immediate
+        ? `Power was already above the ${cutoff} cutoff, so the safety system dropped every control rod in. Pull them back out to start up again.`
+        : `Power passed ${cutoff}, so the safety system dropped every control rod in. Pull them back out to start up again, a bit more gently this time.`;
     tripAlert.hidden = false;
     trip = null;
   };
@@ -122,9 +176,13 @@
   logSwitch.addEventListener("change", () => {
     chart.options.scales.y.type = logSwitch.checked ? "logarithmic" : "linear";
   });
+  // The protection system trips at 115% of the target power.
+  const scramCutoff = () => Math.round(1.15 * goal);
   const showGoal = () => {
     goal = Number(goalInput.value);
     goalText.textContent = goalInput.selectedOptions[0].textContent;
+    scramCutoffText.textContent = formatWatts(scramCutoff());
+    send({ trip: scramCutoff(), t: now() });
   };
   goalInput.addEventListener("change", showGoal);
   scramSwitch.addEventListener("change", () => {
@@ -321,7 +379,11 @@
       powerText.textContent = formatWatts(here.y);
       periodText.textContent = formatPeriod(t);
 
-      if (!waitingForMore && points.at(-1).x - t < PREFETCH) {
+      if (
+        frozenAt === null &&
+        !waitingForMore &&
+        points.at(-1).x - t < PREFETCH
+      ) {
         waitingForMore = true;
         send({ more: true });
       }

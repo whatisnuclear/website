@@ -24,11 +24,13 @@ last_modified_at: 2026-11-30
       Here, you can move the control rods in a simulated nuclear reactor and
       see how the power changes. Behind the scenes, a server is solving the real
       point kinetics equations as you go. Try to bring the reactor up to
-      <strong id="goal-text">10 kW</strong> and hold it steady there.
+      <strong id="goal-text">10 kW</strong> and hold it steady there. The Pause
+      button freezes the clock and the rod controls, so you can study the numbers
+      without the reactor running on without you.
     </p>
 
     <div class="alert alert-danger" id="trip-alert" role="alert" hidden>
-      <strong>SCRAM!</strong> <span id="trip-reason">Power passed 1 MW, so the
+      <strong>SCRAM!</strong> <span id="trip-reason">Power passed 115% of the target power, so the
       safety system dropped every control rod in. Pull them back out to start up
       again, a bit more gently this time.</span>
     </div>
@@ -39,6 +41,9 @@ last_modified_at: 2026-11-30
 
     <div class="position-relative mb-3" style="height: 22rem">
       <canvas id="power-chart" aria-label="Reactor power over time" role="img"></canvas>
+      <div id="paused-badge" class="position-absolute top-0 end-0 me-2 mt-2" hidden>
+        <span class="badge rounded-pill bg-secondary"><i class="fa-solid fa-pause me-1"></i>Paused</span>
+      </div>
     </div>
 
     <div class="row g-3 align-items-center mb-2">
@@ -67,6 +72,9 @@ last_modified_at: 2026-11-30
       value="0"
     >
     <div class="d-flex flex-wrap gap-2 align-items-center mb-4">
+      <button type="button" class="btn btn-sm btn-outline-secondary" id="pause-button" aria-pressed="false" aria-label="Pause the simulator" title="Freeze the simulation" disabled>
+        <i class="fa-solid fa-pause" id="pause-icon"></i> <span id="pause-label">Pause</span>
+      </button>
       <button type="button" class="btn btn-sm btn-danger" data-rho="-400">
         <i class="fa-solid fa-power-off"></i> Rods in (scram)
       </button>
@@ -95,7 +103,7 @@ last_modified_at: 2026-11-30
       </div>
       <div class="form-check form-switch">
         <input class="form-check-input" type="checkbox" role="switch" id="scram-switch" checked>
-        <label class="form-check-label" for="scram-switch">Automatic scram at 1 MW</label>
+        <label class="form-check-label" for="scram-switch">Automatic scram at <span id="scram-cutoff-text">11.5 kW</span> (115% of target)</label>
       </div>
     </div>
 
@@ -151,9 +159,10 @@ multiplies by _e_ every fraction of a millisecond. Push the rods past a dollar
 prompt critical is the first rule of reactor control.
 
 Like a real reactor's protection system, the simulator drops every rod in (a
-_scram_) if power passes 1 MW. To aim for a target above that, switch the scram
-off. Without it, and without thermal feedback, nothing but you stops the power
-from climbing.
+_scram_) if power passes 115% of the current target power. To experiment above
+that — say, to see where the reactor goes without the protection system —
+switch the scram off. Without it, and without thermal feedback, nothing but you
+stops the power from climbing.
 
 The solver is [keepinpace](https://github.com/partofthething/keepinpace), with
 delayed neutron data from [ARMI](https://github.com/partofthething/armi). For
