@@ -35,6 +35,9 @@ jobs:
       - name: Build site
         run: bundle exec jekyll build
 
+      - name: Check image dimensions
+        run: ruby _scripts/check-image-dims.rb
+
       - name: Validate HTML
         run: >
           java -jar /usr/local/lib/vnu.jar

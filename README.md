@@ -47,6 +47,9 @@ Then lint in your editor or with:
 
 CI runs on a self-hosted Forgejo instance using a Docker-in-Docker runner. The
 `build-and-validate` job uses a custom image built from `.forgejo/Dockerfile.ci`.
+It builds the site, checks that every content image's static `width`/`height`
+still matches the file it reserves (`ruby _scripts/check-image-dims.rb`; run it
+with `--fix` to repair drift), validates the HTML, and deploys.
 
 After modifying the Dockerfile (e.g. bumping the Ruby version or adding
 dependencies), rebuild and push the image:
