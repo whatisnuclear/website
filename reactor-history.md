@@ -518,7 +518,7 @@ BWRs, a sodium-cooled fast reactor, and a sodium/graphite intermediate reactor.
 src="/img/power-demonstration-reactor-program_opt.svg" 
   alt="Timeline of reactors built by the Atomic Energy Commission during the Power
 Demonstration Reactor Program"
- class="img img-fluid center-block" width="0" height="0"></a>
+ class="img img-fluid center-block" width="1152" height="1008"></a>
    <figcaption>The reactors of the 3+ phases of the AEC's Power Demonstration Reactor
 Program (PDRP). These were funded jointly by the AEC and the commercial partners. Note that
 several of the reactors are what we would consider today exotic.</figcaption>

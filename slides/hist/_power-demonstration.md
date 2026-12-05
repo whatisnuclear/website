@@ -68,7 +68,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/power-demonstration-reactor-program_opt.svg" alt="The Power Demonstration Reactor Program (PDRP)" width="0" height="0">
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/power-demonstration-reactor-program_opt.svg" alt="The Power Demonstration Reactor Program (PDRP)" width="1152" height="1008">
       </div>
     </div>
     <aside class="notes"></aside>

@@ -108,7 +108,7 @@ most toxic waste, nuclear waste becomes less toxic with time.
 <figure> <a href="/img/fission-energy.svg"><img
 src="/img/fission-energy.svg"
 {% imagesize /img/fission-energy.svg:props %} alt="Fission energy bar graph showing afterglow heat"
-class="img img-fluid center-block" width="0" height="0"></a>
+class="img img-fluid center-block" width="576" height="360"></a>
 
 <figcaption class="figure-caption" markdown="1">
 How much energy comes out [via different mechanisms]({% link
