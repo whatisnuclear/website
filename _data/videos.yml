@@ -810,7 +810,7 @@
     full-scale machines to create unlimited industrial power by controlling a
     continuous fusion process at millions of degrees of temperature.
   notes:
-  win: tru
+  win: true
   links:
     - name: On YouTube
       url: https://www.youtube.com/watch?v=t2W6MXa1VT8
