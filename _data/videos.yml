@@ -387,6 +387,9 @@
   notes:
   links:
     - name: On YouTube
+      url: https://www.youtube.com/watch?v=oLlKtbPBPGE
+      notes: Not digitized by us, but re-hosted as higher res.
+    - name: On YouTube via ANL
       url: https://www.youtube.com/watch?v=Cdd2BJI836g
       notes: Digitized by ANL in 240p, and VERY dark. May be worth re-doing.
 
@@ -1545,6 +1548,8 @@
   links:
     - name: Archives download link
       url: https://catalog.archives.gov/id/88113
+    - name: Digitized by the IAEA Lise Meitner Library.
+      url: https://www.youtube.com/watch?v=0X18d_LgN7w
     - name: Also on YouTube
       url: https://www.youtube.com/watch?v=wddVPXOU2KU
 
@@ -2646,7 +2651,7 @@
   win: true
   links:
     - name: On YouTube
-      url: https://www.youtube.com/watch?v=1DP6xuOQvEw
+      url: https://www.youtube.com/watch?v=nxqhUljpdoc
       notes: First third thanks to Adam Rizika, and the rest was digitized by the IAEA
 
 - title: The MIT Research Reactor
@@ -2787,6 +2792,9 @@
       url: https://usace.contentdm.oclc.org/digital/collection/p16021coll1/id/96/rec/1
     - name: Re-hosted on YouTube
       url: https://www.youtube.com/watch?v=YrWFqz283sY
+    - name: Companion film on YouTube
+      url: https://www.youtube.com/watch?v=QFgM2AKvhUo
+      notes: Dockside testing report
 
 - title: "Thermal reactor test site, USS Nautilus"
   id: thermal-reactor-test-site-uss-nautilus
@@ -2903,10 +2911,10 @@
     and Dounreay - still under construction). Briefly covers isotope, uranium
     ore and plutonium production and mentions the new experimental reactors
     (Dido, Zeus).
-  notes:
+  notes: An extraordinarily high resolution copy was previously online but now gone.
   links:
-    - name: Online in astoundingly high quality
-      url: https://www.youtube.com/watch?v=oCC0ActNfuY
+    - name: Online
+      url: https://www.youtube.com/watch?v=TXMvb4QNdMg
     - name: At UK Archives, includes transcript (but video broken?)
       url: https://media.nationalarchives.gov.uk/index.php/atomic-achievement/
 
@@ -2969,8 +2977,10 @@
   links:
     - name: Digitization Announcement and Summary
       url: /news/2025-02-03-declassified-nuclear-powered-aircraft-progress-update-manned-flight-film.html
-    - name: On YouTube
+    - name: On NARA catalog
       url: https://catalog.archives.gov/id/102045939
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=V-8q8INxQEY
 
 - title: "SRE Nuclear Facility Decommissioning"
   id: sre-nuclear-facility-decommissioning
@@ -3008,7 +3018,7 @@
     - which also starred notable celebrities.
   links:
     - name: On Archive.org
-      url: https://www.youtube.com/watch?v=G-uATBN9vl0
+      url: https://archive.org/details/AtomicEnergyCanBeABlessing
       notes: Also available in lower res directly at NARA
 
 - title: "Armour Research Reactor"
@@ -4190,3 +4200,74 @@
     - url: https://www.youtube.com/watch?v=16XZsTFpiQs
       name: On YouTube
       notes: Thanks to IAEA Lise Meitner library for digitizing
+
+- title: Fabrication of SNAP-7D Fuel Sources
+  id: fabrication-of-snap-7d-fuel-sources
+  naid:
+  iaea: AVN0266
+  date: 1964
+  length: 11
+  color: true
+  description: >
+    Shows Strontium-90 being shipped from Hanford to ORNL and then being
+    fabricated step-by-step and loaded into SNAP-7D devices for remotely
+    powering weather stations, buoys, etc. These were radioisotopic thermal
+    generators.
+  links:
+    - url: https://www.youtube.com/watch?v=fQap8FSda1A
+      name: On YouTube
+      notes: Thanks to IAEA Lise Meitner library for digitizing
+
+- title: "Peach Bottom High Temperature Gas Reactor (HTGR) Under Construction"
+  id: peach-bottom-htgr-under-construction
+  naid:
+  iaea:
+  date: 1964
+  length: 3.4
+  color: true
+  description: >
+    Views of the Peach Bottom HTGR prototype nuclear reactor under construction,
+    circa 1964, showing key components: the pressure vessel, control rod drive
+    extensions, steam drums, steam generators, hot valves, helium compressors,
+    fission product trapping equipment, the control room, the grid plate, control
+    rod drives, reflectors, dummy fuel elements, plenum shroud, and vessel head.
+  links:
+    - url: https://www.youtube.com/watch?v=vDjXsS5-emY
+      name: On YouTube
+      notes: Digitized by the San Diego Air and Space Museum; audio enhanced and captioned by What is Nuclear
+
+- title: "Nuclear-powered Ramjet Cruise Missile: LASV-N1"
+  id: nuclear-powered-ramjet-cruise-missile-lasv-n1
+  naid: 69496
+  iaea:
+  date: 1963
+  length: 27.5
+  color: false
+  description: >
+    Progress report describing component development and testing supporting a
+    nuclear reactor powered supersonic ramjet cruise missile weapons system, aka
+    Project Pluto.
+  notes: NARA record 342 USAF 38912
+  links:
+    - url: https://www.youtube.com/watch?v=8qMuS5kaDBI
+      name: On YouTube
+
+- title: The Story of the Atomic Airplane
+  id: the-story-of-the-atomic-airplane
+  naid:
+  iaea:
+  date: 1980s
+  color: true
+  description: >
+    Nine-part documentary containing first-hand interviews and presentations
+    about the US Aircraft Nuclear Propulsion program, where a nuclear-powered
+    bomber was under development. The content is mostly focused on the Heat
+    Transfer Reactor Experiments (HTREs), which can still be seen sitting out in
+    the parking lot of the EBR-I museum in Idaho. Produced in the 1980s.
+  links:
+    - url: /the-story-of-the-atomic-airplane.html
+      name: Page and full transcript
+    - url: https://www.youtube.com/watch?v=qjQqI1XoIXQ
+      name: On YouTube (Parts 1-4)
+    - url: https://www.youtube.com/watch?v=NIQxLJ66py4
+      name: On YouTube (Parts 5-7)
