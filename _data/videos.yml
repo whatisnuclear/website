@@ -39,8 +39,10 @@
     gamma irradiation, atomic energy work in medicine, screwworm fly eradication,
     food sterilization by irradiation, etc.
   notes:
-  priority: 3
   links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=pX3rN7xQuMs
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: FULL SPEED AHEAD
   id: full-speed-ahead
@@ -63,6 +65,7 @@
 - title: The Nuclear Ship Savannah
   id: the-nuclear-ship-savannah
   naid: 88199
+  iaea: AVN0280
   date: 1964
   length: 28.5
   color: true
@@ -103,6 +106,7 @@
 - title: UNDER WAY
   id: under-way
   naid: 61214
+  iaea: AVN0094
   date: 1960
   length: 20
   color: true
@@ -190,6 +194,7 @@
 
 - title: A is for Atom (1956)
   id: a-is-for-atom-1956
+  iaea: AVN0466
   date: 1956
   length: 16
   color: true
@@ -292,6 +297,7 @@
 - title: ATOMIC VENTURE
   id: atomic-venture
   naid: 88112
+  iaea: AVN0161
   date: 1961
   length: 23.5
   color: true
@@ -521,6 +527,7 @@
 - title: A Breeder in the Desert
   id: a-breeder-in-the-desert
   naid: 88126
+  iaea: AVN0351
   date: 1965
   length: 29
   color: false
@@ -690,6 +697,7 @@
 - title: PM-3A NUCLEAR POWER PLANT ANTARCTICA
   id: pm-3a-nuclear-power-plant-antarctica
   naid: 88221
+  iaea: AVN0208
   date: 1963
   length: 20
   color: true
@@ -1101,6 +1109,7 @@
 - title: PROJECT GNOME
   id: project-gnome
   naid: 52213
+  iaea: AVN0237
   date: 1969
   length: 29
   color: true
@@ -1228,6 +1237,7 @@
 - title: Atoms for space
   id: atoms-for-space
   naid: 88119
+  iaea: AVN0158
   date: 1962
   length: 28.5
   color: true
@@ -1288,6 +1298,7 @@
 - title: Nuclear power for space - SNAP-9A
   id: nuclear-power-for-space-snap-9a
   naid: 88196
+  iaea: AVN0242
   date: 1963
   length: 12
   color: true
@@ -1355,17 +1366,20 @@
     Thor-Able-Star gantry at Cape Kennedy as the SNAP unit is mounted on Transit,
     and, when the system is launched, the view is from the blockhouse and the
     launch pad.
-  priority: 4
   notes: Potentially mis-cataloged? IAEA has it listed as a short version of 88198
   links:
     - name: Entry in American Archive of Public Broadcasting
       url: https://americanarchive.org/catalog/cpb-aacip_512-xs5j961d26
     - name: Identically-named film from the same time about the sun?
       url: https://catalog.archives.gov/id/88215
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=Q3VDjpzvV0k
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: "PAX ATOMIS: SNAP-7 TERRESTRIAL ISOTOPIC POWER SYSTEMS"
   id: pax-atomis-snap-7-terrestrial-isotopic-power-systems
   naid: 88216
+  iaea: AVN0344
   date: 1965
   length: 25
   color: true
@@ -1422,9 +1436,11 @@
     Nevada. Finally, U. S. developments for deep space payload missions to the
     moon, a fly-by of Mercury, then Venus, Mars and beyond for new insights into
     the universe.
-  priority: 2
   notes:
   links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=-Jw2Ayj2c40
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: "SNAP III OPERATIONAL TESTS"
   id: snap-iii-operational-tests
@@ -1494,6 +1510,7 @@
 - title: "RADIATION IN BIOLOGY: AN INTRODUCTION"
   id: radiation-in-biology-an-introduction
   naid: 88234
+  iaea: AVN0166
   date: 1962
   length: 13.5
   color: true
@@ -1523,6 +1540,7 @@
 - title: "Atomic Weatherman: Strontium-90 Isotopic Applications"
   id: atomic-weatherman-strontium-90-isotopic-applications
   naid: 88113
+  iaea: AVN0154
   date: 1961
   length: 18.5
   color: true
@@ -1610,6 +1628,7 @@
 - title: "OPPORTUNITY UNLIMITED: FRIENDLY ATOMS IN INDUSTRY"
   id: opportunity-unlimited-friendly-atoms-in-industry
   naid: 1157938
+  iaea: AVN0168
   date: 1962
   length: 28
   color: true
@@ -1662,6 +1681,7 @@
 - title: "Atoms at Work: The Latin American Exhibit"
   id: atoms-at-work-the-latin-american-exhibit
   naid: 88116
+  iaea: AVN0257
   date: 1961
   length: 14
   color: true
@@ -1715,6 +1735,7 @@
 - title: "Remote Repair and Modification of the HRE-2 Core Vessel"
   id: remote-repair-and-modification-of-the-hre-2-core-vessel
   naid: 88244
+  iaea: AVN0126
   date: 1961
   length: 20
   color: true
@@ -1921,7 +1942,10 @@
     energy to be cheapest source of power - as opposed to coal, oil, gas - to
     drive conversion systems in desalting water
   notes: In IAEA catalog
-  priority: 2
+  links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=ZBU1IifwddY
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: Atomschiff Otto Hahn
   id: atomschiff-otto-hahn
@@ -1960,10 +1984,10 @@
     radiation effects, biology, aquatic biology, atmospheric physics and other peaceful uses of
     atomic energy are summarized
   notes: In IAEA catalog
-  priority: 2
   links:
-    - name: Digitized in low res
-      url: https://footagefarm.com/reel-details/science/chemistry/miracle-in-the-desert---the-story-of-hanford-r1-of-3
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=i8BWRjNW4jI
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: "Nuclear innovations in process control"
   id: nuclear-innovations-in-process-control
@@ -1981,8 +2005,10 @@
     impurities in materials, alloy composition , highway road density, defects in turbine
     blades, and the basic crystal structure of a metal.
   notes: In IAEA catalog
-  priority: 3
   links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=Niu05vJRPRs
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: "Headstart on tomorrow"
   id: headstart-on-tomorrow
@@ -2029,7 +2055,6 @@
   date: 1962
   length: 29
   color: false
-  priority: 2
   description: >
     Deals with the mechanism by which the body builds antibodies against disease
     and other foreign substances and with the effects of radiation on this
@@ -2038,6 +2063,9 @@
     shown, and conclusions are discussed
   notes:
   links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=z9JTBMWtquM
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: Practice of Radiological Safety
   id: practice-of-radiological-safety
@@ -2104,7 +2132,7 @@
 - title: Novel Methods of Fuel Fabrication
   id: novel-methods-of-fuel-fabrication
   naid: 88404
-  iaea:
+  iaea: AVN0014
   date: 1958
   length: 13.5
   color: true
@@ -2332,7 +2360,6 @@
   length: 32
   color: true
   topics: [reactors]
-  priority: 2
   description: >
     The film describes in detail the most extensive and complete post-irradiation
     programme ever performed on an expended commercial power-reactor core. It
@@ -2344,6 +2371,9 @@
     obtain cladding samples for metallography.
   notes:
   links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=CN_WV9hE-_0
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: Medical Research Reactor
   id: medical-research-reactor
@@ -2405,7 +2435,6 @@
   length: 14
   color: true
   topics: [shipping]
-  priority: 2
   description: >
     Because radioactive materials are being shipped throughout the world in
     increasing quantities, research programs are being conducted to develop
@@ -2425,6 +2454,9 @@
     material.
   notes:
   links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=_ZsLFjBE26Y
+      notes: Thanks to IAEA Lise Meitner library for digitizing
 
 - title: Experimental Boiling Water Reactor (EBWR)
   id: experimental-boiling-water-reactor-ebwr
@@ -2571,7 +2603,7 @@
 - title: Fast Reactor Program
   id: fast-reactor-program
   naid: 88145
-  iaea: AVN0039
+  iaea: AVN0043
   date: 1958
   length: 36
   color: true
@@ -3076,6 +3108,7 @@
 - title: THE SAFE HANDLING OF ENRICHED URANIUM
   id: the-safe-handling-of-enriched-uranium
   naid: 88303
+  iaea: AVN0480
   date: 1969
   length: 22
   color: true
@@ -3426,10 +3459,29 @@
     - url: https://www.archivesfilms.com/?p=7229
       name: Mentioned with screenshot but no actual film
 
+- title: Project Dugout
+  id: project-dugout
+  naid: 88227
+  iaea: AVN0312
+  date: 1964
+  color: true
+  length: 8
+  catalog: IAEA
+  format: 16mm
+  description: >
+    This semi-technical film reports on Project Dugout, a chemical high explosive experiment
+    conducted June 24, 1964 at the AEC Nevada test site. The experiment involved the
+    simultaneous detonation of five 20-ton charges of nitromethane placed underground in a
+    row.
+  links:
+    - name: On YouTube
+      url: https://www.youtube.com/watch?v=4KX9nJ8Cf9I
+      notes: Digitized by DOE
+
 - title: Civilian applications of nuclear explosives
   id: civilian-applications-of-nuclear-explosives
   naid: 88130
-  iaea: AVN0016
+  iaea: AVN0288
   date: 1964
   color: true
   length: 12
