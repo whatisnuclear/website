@@ -41,7 +41,7 @@ jobs:
           --no-stream
           --format text
           --filterpattern
-          ".*Trailing.*|.*:key.*|.*@click.*|.*:label.*|.*v-if.*|.*v-else.*|.*v-for.*|.*:color.*|.*Section lacks heading.*"
+          ".*:key.*|.*@click.*|.*:label.*|.*v-if.*|.*v-else.*|.*v-for.*|.*:color.*|.*Section lacks heading.*"
           $(find _site -name '*.html' ! -path '*/dist/*' | tr '\n' ' ')
 
       # Push the validated build to the web server. The key on the server is
