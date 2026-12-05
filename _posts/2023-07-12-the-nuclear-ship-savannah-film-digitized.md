@@ -142,8 +142,7 @@ them here. Behold!
         href="/img/1986.5.14092.1_crop.jpg"
       >
         <img
-          data-echo="/img/1986.5.14092.1_crop_sm.jpg"
-          src="/img/blank.png"
+          src="/img/1986.5.14092.1_crop_sm.jpg"
           class="img-fluid"
           alt="The N.S. Savannah nuclear powered cargo ship in Elliot Bay by the Space Needle, Seattle, visiting the World's Fair in 1962" width="1656" height="1248">
       </a>
@@ -161,9 +160,8 @@ them here. Behold!
         href="/img/1986.5.14093.1_md.jpg"
       >
         <img
-          data-echo="/img/1986.5.14093.1_sm.jpg"
           class="img-fluid"
-          src="/img/blank.png"
+          src="/img/1986.5.14093.1_sm.jpg"
           alt="The N.S. Savannah nuclear powered cargo ship in Seattle at the 1962 World's fair pulling into the pier with a band playing." width="1882" height="1876">
       </a>
       <figcaption>
@@ -201,7 +199,7 @@ Here are her photos:
   <div class="col col-xl-3 col-lg-4 col-md-6 col-sm-12 col-12 p-0">
     <figure class="figure">
     <a href="/img/orleans/orleans_savannah_collection_{{index| prepend: '00' | slice: -2, 2 }}.jpg">
-    <img src="/img/blank.png" data-echo="/img/orleans/orleans_savannah_collection_{{index| prepend: '00' | slice: -2, 2 }}.jpg" alt="Photo from Sam Orleans" class="img img-fluid" ></a>
+    <img src="/img/orleans/orleans_savannah_collection_{{index| prepend: '00' | slice: -2, 2 }}.jpg" alt="Photo from Sam Orleans" class="img img-fluid" ></a>
     </figure>
   </div>
  {% endfor %}
@@ -223,5 +221,3 @@ Here are her photos:
 - [A huge Flickr album featuring the Savannah](https://www.flickr.com/photos/rocbolt/albums/72157632493733676)
 
 </div></div>
-
-{% include lazyload.html %}

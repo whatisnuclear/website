@@ -112,5 +112,3 @@ _These are loaded into the youtube video as chapters for your convenience._
 - [Tweet announcement of this](https://x.com/whatisnuclear/status/1704248310691930315)
 
 </div></div>
-
-{% include lazyload.html %}

@@ -64,7 +64,7 @@ given fission event, but you always get the same average composition as billions
 billions of atoms split. You basically get a huge variety of elements, shown below.
 
 <figure>
-<img class="img-fluid" src="/img/blank.png" data-echo="/img/fission-product-yields-u235-thermal-endf71-900.png"
+<img class="img-fluid" src="/img/fission-product-yields-u235-thermal-endf71-900.png"
 {% imagesize /img/fission-product-yields-u235-thermal-endf71-900.png:props %}  
 alt="A periodic table of the elements highlighting the ones that can emerge as fission
 products." width="900" height="428"> <figcaption class="figure-caption">The fission products include radioactive <a href="{% link
@@ -106,9 +106,8 @@ after the atom splits. This _afterglow heat_ is what makes nuclear waste hazardo
 most toxic waste, nuclear waste becomes less toxic with time.
 
 <figure> <a href="/img/fission-energy.svg"><img
-src="/img/blank.png"
-{% imagesize /img/fission-energy.svg:props %} 
-data-echo="/img/fission-energy.svg" alt="Fission energy bar graph showing afterglow heat"
+src="/img/fission-energy.svg"
+{% imagesize /img/fission-energy.svg:props %} alt="Fission energy bar graph showing afterglow heat"
 class="img img-fluid center-block" width="0" height="0"></a>
 
 <figcaption class="figure-caption" markdown="1">
@@ -167,8 +166,7 @@ Don't miss [this great XKCD "what if" scenario](https://what-if.xkcd.com/29/) as
 
 <figure>
 <a href="/img/spent-fuel-pool.jpg">
-<img class="img-fluid" src="/img/blank.png" 
-data-echo="/img/spent-fuel-pool-sm.jpg" {% imagesize /img/spent-fuel-pool-sm.jpg:props %} 
+<img class="img-fluid" src="/img/spent-fuel-pool-sm.jpg" {% imagesize /img/spent-fuel-pool-sm.jpg:props %} 
 alt="A spent fuel pool" width="614" height="427">
 </a>
 <figcaption class="figure-caption">The spent fuel pool at a nuclear power plant. <a
@@ -192,8 +190,7 @@ href="https://www.flickr.com/photos/nrcgov/36801710635/">Photo by the NRC</a>
 -->
 <figure>
 <a href="/img/paris-at-dry-cask.jpg">
-<img class="img-fluid" src="/img/blank.png" 
-data-echo="/img/paris-at-dry-cask.jpg" {% imagesize /img/paris-at-dry-cask.jpg:props %}
+<img class="img-fluid" src="/img/paris-at-dry-cask.jpg" {% imagesize /img/paris-at-dry-cask.jpg:props %}
 alt="Dry cask nuclear fuel storage" width="1024" height="682">
 </a>
 <figcaption class="figure-caption">
@@ -252,8 +249,7 @@ project suffered what can only be called a political death.
 
 <figure>
 <a href="/img/yucca-nrc-large.jpg">
-<img class="img-fluid" src="/img/blank.png" {% imagesize /img/yucca-nrc-sm.jpg:props %} 
-data-echo="/img/yucca-nrc-sm.jpg" alt="Yucca Mountain nuclear waste
+<img class="img-fluid" src="/img/yucca-nrc-sm.jpg" {% imagesize /img/yucca-nrc-sm.jpg:props %} alt="Yucca Mountain nuclear waste
 repository" width="799" height="633">
 </a>
 <figcaption class="figure-caption">Yucca Mountain nuclear waste repository under construction <a
@@ -267,8 +263,7 @@ nuclear waste rather than civilian, but many of the challenges are related.
 
 <figure>
 <a href="/img/wipp-nrc-lg.jpg">
-<img class="img-fluid" src="/img/blank.png" 
-data-echo="/img/wipp-nrc-sm.jpg" {% imagesize /img/wipp-nrc-sm.jpg:props %}
+<img class="img-fluid" src="/img/wipp-nrc-sm.jpg" {% imagesize /img/wipp-nrc-sm.jpg:props %}
 alt="WIPP nuclear waste
 repository" width="800" height="531">
 </a>
@@ -298,8 +293,7 @@ biosphere for extra time.
 
 <figure>
 <a href="/img/deep-borehole.jpg">
-<img class="img-fluid" src="/img/blank.png" 
-data-echo="/img/deep-borehole.jpg" {% imagesize /img/deep-borehole.jpg:props %}
+<img class="img-fluid" src="/img/deep-borehole.jpg" {% imagesize /img/deep-borehole.jpg:props %}
 alt="A deep borehole" width="1045" height="715">
 </a>
 <figcaption class="figure-caption">A deep borehole <a
@@ -423,8 +417,7 @@ density of the atom.
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-<div class="float-end"> <img class="img-thumbnail" src="/img/blank.png" 
-data-echo="img/fuel_assembly.jpg" {% imagesize /img/fuel_assembly.jpg:props %}
+<div class="float-end"> <img class="img-thumbnail" src="/img/fuel_assembly.jpg" {% imagesize /img/fuel_assembly.jpg:props %}
 alt="A chopped
 section of a spent fuel (nuclear waste) assembly (this particular one is actually a
 mock-up)" title="The top of a fuel assembly (this particular one is actually a mock-up)" width="240" height="343"></div>
@@ -445,8 +438,7 @@ fissionable in fast reactors and can thus be used as fuel! This still would leav
 the **fission products**. The decay of each nuclide vs. time is shown below.
 
 <div class="img-thumbnail">
-<a href="/img/waste-curies-long.gif"><img src="/img/blank.png" 
-data-echo="/img/waste-curies-long-small.gif" {% imagesize /img/waste-curies-long-small.gif:props %}
+<a href="/img/waste-curies-long.gif"><img src="/img/waste-curies-long-small.gif" {% imagesize /img/waste-curies-long-small.gif:props %}
 alt="Components of decay heat vs. time" width="361" height="310"></a>
 <div class="figcaption">
 A chart of the activity of all the radioactive
@@ -508,5 +500,3 @@ summarizing much of the current state of nuclear waste management
 
 </div>
 </div>
-
-{% include lazyload.html %}

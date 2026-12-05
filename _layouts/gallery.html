@@ -22,8 +22,7 @@ layout: default
         data-gallery="gallery"
       >
         <img
-          src="/img/blank.png"
-          data-echo="{{ gallery.imagefolder }}/{{image.name | uri_escape}}"
+          src="{{ gallery.imagefolder }}/{{image.name | uri_escape}}"
           class="img-fluid"
           alt="{{ image.text | escape }}"
           title="{{ image.text | escape }}">
@@ -42,4 +41,3 @@ layout: default
 {% endfor %} 
 {% endif %} 
 {% endfor %}
-{% include lazyload.html %}

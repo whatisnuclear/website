@@ -9,14 +9,13 @@
 #   - the first real content image is left eager as the likely LCP element;
 #     author avatars (class rounded-circle) are skipped when choosing it, since
 #     a 40px or 100px avatar is never the LCP image
-# Anything already lazy (echo.js data-echo / data-echo-background) or carrying
-# an explicit loading= attribute is left untouched, so the echo.js galleries and
-# any hand-tuned tags keep working as before.
+# Anything already lazy or carrying an explicit loading= attribute is left
+# untouched, so hand-tuned tags keep working as before.
 module Jekyll
   module LazyImages
     IMG_TAG = /<img\b[^>]*>/i
     NAV_CLOSE = %r{</nav>}i
-    ALREADY_LAZY = /\bloading\s*=|data-echo/i
+    ALREADY_LAZY = /\bloading\s*=/i
     AVATAR = /rounded-circle/
 
     def self.transform(html)

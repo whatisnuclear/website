@@ -14,7 +14,7 @@ byline: true
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-<img src="/img/blank.png" data-echo="img/applications.jpg" class="img-fluid"
+<img src="/img/applications.jpg" class="img-fluid"
   alt="A few pictures of applications of nuclear energy" width="1416" height="208">
 _"You have to know the past to understand the present"_ — Carl Sagan
 
@@ -59,7 +59,7 @@ As in CP-1, they had natural uranium fuel dispersed in a graphite moderator.
 
 <figure>
 <a href="/img/building_b_reactor.jpg"><img class="img-fluid"
-src="/img/blank.png" data-echo="/img/building_b_reactor.jpg" alt="Workers laying graphite in the B reactor" width="1034" height="830"></a>
+src="/img/building_b_reactor.jpg" alt="Workers laying graphite in the B reactor" width="1034" height="830"></a>
 <figcaption>Workers laying graphite in the Hanford B plutonium production
 reactor under construction (from <a href="https://www.loc.gov/resource/hhh.wa0703.photos/?sp=7&st=image">HAER-WA-164</a>)</figcaption>
 </figure>
@@ -83,7 +83,7 @@ nuclear-powered electricity generating stations could be cost-competitive with
 conventional power plants.
 
 <figure> <a href="/img/new-piles-committee-reactors.png"><img
-src="/img/blank.png" data-echo="/img/new-piles-committee-reactors.png" alt="Some early reactor ideas from a New Piles
+src="/img/new-piles-committee-reactors.png" alt="Some early reactor ideas from a New Piles
 Committee meeting" class="img img-fluid center-block" width="912" height="582"></a> <figcaption>Some
 early reactor ideas from <a
 href="https://technicalreports.ornl.gov/1944/3445605702870.pdf">MUC-LAO-42</a>. See also
@@ -137,7 +137,7 @@ first water-cooled, water-moderated reactor.
 <div class="col-md-4">
 <figure>
 <a href="/img/litr_top.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/litr_top_sm.jpg" alt="The LITR reactor top" width="479" height="441"></a>
+src="/img/litr_top_sm.jpg" alt="The LITR reactor top" width="479" height="441"></a>
 <figcaption>The LITR, the first
 water-cooled, water-moderated reactor, in 1950 at ORNL (<a
 href="https://www.flickr.com/photos/oakridgelab/45752034864">CC-BY-2.0
@@ -148,7 +148,7 @@ ORNL</a>)</figcaption>
 <div class="col-md-4">
 <figure>
 <a href="/img/mtr_construction_1951.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/mtr_construction_1951_sm.jpg" alt="The MTR under construction" width="400" height="324"></a>
+src="/img/mtr_construction_1951_sm.jpg" alt="The MTR under construction" width="400" height="324"></a>
 <figcaption>The MTR under construction in 1951 (<a
 href="https://www.loc.gov/pictures/item/id0443.photos.220007p/resource/">source</a>)</figcaption> 
 </figure>
@@ -157,7 +157,7 @@ href="https://www.loc.gov/pictures/item/id0443.photos.220007p/resource/">source<
 <div class="col-md-4">
 <figure>
 <a href="/img/mtr_1955_hd.6d.017.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/mtr_1955_hd.6d.017_sm.jpg" alt="The MTR core" width="400" height="316"></a>
+src="/img/mtr_1955_hd.6d.017_sm.jpg" alt="The MTR core" width="400" height="316"></a>
 <figcaption><p>The MTR core (<a
 href="https://www.flickr.com/photos/departmentofenergy/10729606635/in/album-72157637416489424/">AEC
 photo</a>)</p></figcaption> 
@@ -196,7 +196,7 @@ water reactor (Project Wizard).
 <div class="col-md-6">
 <figure>
 <a href="/img/s1w_reactor.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/s1w_reactor.jpg" alt="The S1W Nautilus prototype in Idaho" width="372" height="472"></a>
+src="/img/s1w_reactor.jpg" alt="The S1W Nautilus prototype in Idaho" width="372" height="472"></a>
 <figcaption><p>The STG/S1W Nautilus PWR prototype in Idaho (<a
 href="https://www.nrl.navy.mil/Media/News/Article/2574001/nrl-history-phil-abelson-the-atomic-age/">NRL
 Atomic Age</a>)</p></figcaption> 
@@ -206,7 +206,7 @@ Atomic Age</a>)</p></figcaption>
 <div class="col-md-6">
 <figure>
 <a href="/img/s1g_sphere.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/s1g_sphere.jpg" alt="The S1G dome in New York" width="580" height="728"></a>
+src="/img/s1g_sphere.jpg" alt="The S1G dome in New York" width="580" height="728"></a>
 <figcaption><p>The sphere for the SIR/S1G Seawolf sodium-beryllium prototype in New York
 (from <em>Atomic Shield</em>, <a
 href="https://images.google.com/hosted/life/c4707d71d407ce7d.html">higher-res from
@@ -260,7 +260,7 @@ from the USS Nautilus on Jan 17, 1955:
 
   <figure>
   <a href="/img/launch_of_nautilus.jpg"><img
-src="/img/blank.png" data-echo="/img/launch_of_nautilus_sm.jpg" alt="Launch of the Nautilus with lots of people"
+src="/img/launch_of_nautilus_sm.jpg" alt="Launch of the Nautilus with lots of people"
  class="img img-fluid center-block" width="934" height="754"></a>
    <figcaption>The launch of the USS Nautilus (SSN-571). Click the photo to enlarge; you will
 not be disappointed. (Credit: Naval History and Heritage
@@ -312,7 +312,7 @@ on nuclear-powered cruise missiles and scramjets was performed.
 <div class="col-md-6">
 <figure>
 <a href="/img/nuclear_rocket.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/nuclear_rocket_sm.jpg" alt="A wild looking nuclear jet engine concept art" width="427" height="293"></a>
+src="/img/nuclear_rocket_sm.jpg" alt="A wild looking nuclear jet engine concept art" width="427" height="293"></a>
 <figcaption><p>A nuclear-powered jet engine concept (from <a
 href="https://www.osti.gov/biblio/1048124">APEX-901</a>)</p></figcaption> 
 </figure>
@@ -321,7 +321,7 @@ href="https://www.osti.gov/biblio/1048124">APEX-901</a>)</p></figcaption>
 <div class="col-md-6">
 <figure>
 <a href="/img/HTRE-2.jpg"><img class="img-fluid" 
-src="/img/blank.png" data-echo="/img/HTRE-2-sm.jpg" alt="The HTRE-2 nuclear-heated jet engine" width="500" height="375"></a>
+src="/img/HTRE-2-sm.jpg" alt="The HTRE-2 nuclear-heated jet engine" width="500" height="375"></a>
 <figcaption><p>An actual prototype of a nuclear-powered jet engine in Idaho, called HTRE-2 (photo by me)</p></figcaption> 
 </figure>
 </div>
@@ -357,7 +357,7 @@ job.
 <div class="row">
   <div class="col-md-6">
   <figure>
-  <a href="/img/ml1.jpg"><img class="img-fluid" src="/img/blank.png" data-echo="/img/ml1.jpg"
+  <a href="/img/ml1.jpg"><img class="img-fluid" src="/img/ml1.jpg"
   alt="A truck-mounted nitrogen-cooled military microreactor" width="1447" height="1198"></a>
   <figcaption>
     <p>
@@ -371,7 +371,7 @@ job.
   <div class="col-md-6">
   <figure>
   <a href="/img/appr1-core-in-crit-facility.jpg">
-  <img src="/img/blank.png" data-echo="/img/appr1-core-in-crit-facility.jpg" class="img img-fluid" alt="APPR-1 core in the critical testing facility" width="929" height="756"></a>
+  <img src="/img/appr1-core-in-crit-facility.jpg" class="img img-fluid" alt="APPR-1 core in the critical testing facility" width="929" height="756"></a>
   <figcaption markdown="1">
 The APPR-1 core in the critical testing facility (from [APPR-1
 construction](https://babel.hathitrust.org/cgi/pt?id=umn.31951d038026231&view=1up&seq=52))
@@ -422,7 +422,7 @@ Private funding, ownership, and operation was on its way.
 <div class="col-md-6">
 <figure>
   <a href="/img/geneva-reactor.jpg">
-  <img src="/img/blank.png" data-echo="/img/geneva-reactor.jpg" alt="Schematic of the reactor" class="img img-fluid center-block" width="588" height="866"></a>
+  <img src="/img/geneva-reactor.jpg" alt="Schematic of the reactor" class="img img-fluid center-block" width="588" height="866"></a>
    <figcaption markdown="1">Schematic view of the reactor that ORNL flew in and built at the Geneva conference (from [delegation
 report](https://catalog.hathitrust.org/Record/102363648))
 </figcaption> 
@@ -432,7 +432,7 @@ report](https://catalog.hathitrust.org/Record/102363648))
 <div class="col-md-6">
 <figure>
   <a href="/img/geneva-reactor-people2.jpg">
-  <img src="/img/blank.png" data-echo="/img/geneva-reactor-people2.jpg" alt="People in Geneva looking down into a reactor" class="img img-fluid center-block" width="1065" height="1331"></a>
+  <img src="/img/geneva-reactor-people2.jpg" alt="People in Geneva looking down into a reactor" class="img img-fluid center-block" width="1065" height="1331"></a>
    <figcaption markdown="1">People viewing the reactor at the UN conference on Atoms for Peace (from [ORNL](https://www.flickr.com/photos/oakridgelab/46476010391/in/photolist-2dNVGFZ))
 </figcaption> 
 </figure>
@@ -515,7 +515,7 @@ BWRs, a sodium-cooled fast reactor, and a sodium/graphite intermediate reactor.
 
 <figure>
   <a href="/img/power-demonstration-reactor-program_opt.svg"><img
-src="/img/blank.png" data-echo="/img/power-demonstration-reactor-program_opt.svg" 
+src="/img/power-demonstration-reactor-program_opt.svg" 
   alt="Timeline of reactors built by the Atomic Energy Commission during the Power
 Demonstration Reactor Program"
  class="img img-fluid center-block" width="0" height="0"></a>
@@ -537,7 +537,7 @@ commercial nuclear power plant.
 
 <div class="col-md-6">
 <figure>
-<a href="img/shippingport_construction1.jpg"><img src="/img/blank.png" data-echo="img/shippingport_construction1.jpg" alt="Construction of
+<a href="img/shippingport_construction1.jpg"><img src="/img/shippingport_construction1.jpg" alt="Construction of
 Shippingport" class="img img-fluid" width="1024" height="814"></a>
 <figcaption>
 Construction of a boiler chamber in the Shippingport PWR (from <a href="https://www.loc.gov/resource/hhh.pa1658.photos/?sp=74" >Library of Congress</a>)
@@ -548,7 +548,7 @@ Construction of a boiler chamber in the Shippingport PWR (from <a href="https://
 <div class="col-md-6">
 <figure>
   <a href="/img/shippingport_construction2.jpg">
-  <img src="/img/blank.png" data-echo="/img/shippingport_construction2.jpg"
+  <img src="/img/shippingport_construction2.jpg"
   alt="One of the Shippingport steam generators being installed" class="img
   img-fluid center-block" width="814" height="1024">
   </a>
@@ -608,7 +608,7 @@ a deluge of orders became the majority of today's nuclear fleet.
 
 <figure>
 <a href="/img/palo_verde.jpg"><img class="img img-fluid"
-src="/img/blank.png" data-echo="/img/palo_verde.jpg" alt="The Palo Verde Nuclear Station, 3 giant PWRs in Arizona" width="960" height="720"></a>
+src="/img/palo_verde.jpg" alt="The Palo Verde Nuclear Station, 3 giant PWRs in Arizona" width="960" height="720"></a>
 
 <figcaption>The Palo Verde Nuclear Station, made of 3 giant PWRs in
 Arizona that went into service in the late 1980s (<a
@@ -759,7 +759,7 @@ plant operated well. After Dresden came Humboldt Bay with natural circulation.
 
 <figure>
 <a href="/img/BWR_development_history.jpg">
-<img src="/img/blank.png" data-echo="/img/BWR_development_history.jpg" alt="timeline of bwr development history"
+<img src="/img/BWR_development_history.jpg" alt="timeline of bwr development history"
 class="img img-fluid center-block" width="918" height="701"></a>
 <figcaption>BWR development history/timeline/genealogy (from <a href="https://babel.hathitrust.org/cgi/pt?id=umn.31951d038020861&view=1up&seq=33">ANL summer school, 1961</a>)</figcaption> </figure>
 
@@ -774,7 +774,7 @@ to Combustion Engineering after the plant was operational.
 
 <figure>
 <a href="/img/sl-1.jpg"><img class="img img-fluid"
-src="/img/blank.png" data-echo="/img/sl-1.jpg" alt="The SL-1/ALPR reactor" width="800" height="646"></a>
+src="/img/sl-1.jpg" alt="The SL-1/ALPR reactor" width="800" height="646"></a>
 
 <figcaption><p>The SL-1 reactor in Idaho in 1960, before the accident (from <a href="https://www.flickr.com/photos/departmentofenergy/10731009074/in/album-72157637416489424/">DOE</a>)</p>
 </figcaption>
@@ -812,7 +812,7 @@ childhood. I grew up about 10 miles from Big Rock, which operated well until my 
 
 <figure>
 <a href="/img/big_rock.jpg"><img class="img img-fluid"
-src="/img/blank.png" data-echo="/img/big_rock.jpg" alt="Big Rock Point reactor" width="1400" height="1132"></a>
+src="/img/big_rock.jpg" alt="Big Rock Point reactor" width="1400" height="1132"></a>
 
 <figcaption>The Big Rock Point nuclear plant near Charlevoix, MI was an
 experimental BWR (from <a
@@ -896,7 +896,7 @@ the final straw. Consumers Public Power District chose to not purchase the facil
 the AEC, and it was grouted in place by 1969.
 
   <figure> <a href="/img/hallam_grid.jpg"><img
-src="/img/blank.png" data-echo="/img/hallam_grid.jpg" alt="The grid plate of the Hallam nuclear power facility under construction"
+src="/img/hallam_grid.jpg" alt="The grid plate of the Hallam nuclear power facility under construction"
  class="img img-fluid center-block" width="1045" height="527"></a> <figcaption>The Hallam Nuclear Power Facility
 grid plate during construction (from <a
 href="https://catalog.hathitrust.org/Record/100901692">Mahlmeister 1961</a>)</figcaption>
@@ -955,17 +955,17 @@ dozens of other R&D tasks.
 <div class="row">
 <div class="col-md-4">
 <a href="/img/OMRE_site.jpg"><img
-src="/img/blank.png" data-echo="/img/OMRE_site_sm.jpg" alt="The Organic Moderated Reactor Experiment"
+src="/img/OMRE_site_sm.jpg" alt="The Organic Moderated Reactor Experiment"
 class="img-fluid center-block" width="400" height="298"></a>
 </div>
 <div class="col-md-4">
 <a href="/img/OMRE_fuel.jpg"><img
-src="/img/blank.png" data-echo="/img/OMRE_fuel_sm.jpg" alt="The Organic Moderated Reactor Experiment"
+src="/img/OMRE_fuel_sm.jpg" alt="The Organic Moderated Reactor Experiment"
 class="img-fluid center-block" width="400" height="265"></a>
 </div>
 <div class="col-md-4">
 <a href="/img/OMRE_core.jpg"><img
-src="/img/blank.png" data-echo="/img/OMRE_core_sm.jpg" alt="The Organic Moderated Reactor Experiment"
+src="/img/OMRE_core_sm.jpg" alt="The Organic Moderated Reactor Experiment"
 class="img-fluid center-block" width="400" height="316"></a>
 </div>
 
@@ -997,7 +997,7 @@ as _The Atomic City_.
 
 <figure>
 <a href="/img/piqua_ops.jpg"><img
-src="/img/blank.png" data-echo="/img/piqua_ops.jpg" alt="Piqua operation in 1964"
+src="/img/piqua_ops.jpg" alt="Piqua operation in 1964"
 class="img img-fluid center-block" width="1447" height="577"></a>
 <figcaption>Piqua operational history in 1964 (from <a
 href="https://digital.library.unt.edu/ark:/67531/metadc860838/">Progress report
@@ -1096,7 +1096,7 @@ temperature, considering burnup, corrosion, and erosion.
 <div class="col-md-6">
 <figure>
 <a href="/img/superheat-critical.jpg"><img class="img img-fluid"
-src="/img/blank.png" data-echo="/img/superheat-critical.jpg" alt="Lots of little rods arranged in a hexagon" width="836" height="674"></a>
+src="/img/superheat-critical.jpg" alt="Lots of little rods arranged in a hexagon" width="836" height="674"></a>
 
 <figcaption>
 A critical assembly testing crazy nuclear superheat assemblies 
@@ -1108,7 +1108,7 @@ A critical assembly testing crazy nuclear superheat assemblies
 <div class="col-md-6">
 <figure>
 <a href="/img/domes_beach_lg.jpg"><img class="img img-fluid"
-src="/img/blank.png" data-echo="/img/domes_beach_md.jpg" alt="Modern picture of BONUS dome on beach" width="799" height="533"></a> 
+src="/img/domes_beach_md.jpg" alt="Modern picture of BONUS dome on beach" width="799" height="533"></a> 
 <figcaption><a
 href="https://en.wikipedia.org/wiki/Boiling_Nuclear_Superheater_(BONUS)_Reactor_Facility">BONUS</a>,
 near Rincón, Puerto Rico, may have been the most picturesque nuclear plant ever.  (Credit
@@ -1157,7 +1157,7 @@ to support the Army's ANPP, specifically for mobile, truck-mounted reactors (ML-
 
 <figure>
 <a href="/img/gcre.jpg"><img class="img img-fluid"
-src="/img/blank.png" data-echo="/img/gcre.jpg" alt="The Gas-cooled reactor experiment" width="800" height="558"></a> 
+src="/img/gcre.jpg" alt="The Gas-cooled reactor experiment" width="800" height="558"></a> 
 <figcaption>
 The Gas-Cooled Reactor Experiment at the NRTS in 1962 
 (<a href="https://www.flickr.com/photos/departmentofenergy/10731010624/in/album-72157637416489424/">AEC</a>)
@@ -1203,7 +1203,7 @@ around December 1960.
 <div class="col-md-6">
 <figure>
 <a href="/img/nerva.jpg"><img
-src="/img/blank.png" data-echo="/img/nerva.jpg" alt="The NERVA hydrogen-cooled test from Project Rover, a nuclear
+src="/img/nerva.jpg" alt="The NERVA hydrogen-cooled test from Project Rover, a nuclear
 rocket" class="img img-fluid center-block" width="618" height="929"></a>
 <figcaption>The NERVA hydrogen-cooled test from Project Rover, a nuclear rocket program (from
 <a href="https://permalink.lanl.gov/object/tr?what=info:lanl-repo/lareport/LA-UR-83-5082">The Bradbury Years</a>
@@ -1214,7 +1214,7 @@ rocket" class="img img-fluid center-block" width="618" height="929"></a>
 <div class="col-md-6">
 <figure>
 <a href="/img/fsv_psrv_test.jpg"><img
-src="/img/blank.png" data-echo="/img/fsv_psrv_test.jpg" alt="A scale model of a prestressed concrete reactor vessel for Ft.
+src="/img/fsv_psrv_test.jpg" alt="A scale model of a prestressed concrete reactor vessel for Ft.
 St. Vrain" class="img img-fluid center-block" width="515" height="650"></a>
 <figcaption>The scale model prestressed concrete reactor vessel GA tested in accident
 conditions for Fort St. Vrain (from <a
@@ -1277,7 +1277,7 @@ turns out to be the cheapest option as the design evolves.
 
 <figure>
 <a href="/img/cvtr_site.jpg"><img
-src="/img/blank.png" data-echo="/img/cvtr_site.jpg" alt="CVTR site with hydro, fossil, and nuclear plant" class="img img-fluid center-block" width="988" height="734"></a>
+src="/img/cvtr_site.jpg" alt="CVTR site with hydro, fossil, and nuclear plant" class="img img-fluid center-block" width="988" height="734"></a>
 <figcaption>The CVTR was on an interesting site with a hydro plant, a fossil plant, and a nuclear plant all capable of producing power at the same time. This was thought to be unique in the world. (<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015014494622&view=1up&seq=741">source</a>)</figcaption>
 </figure>
 
@@ -1302,7 +1302,7 @@ for the ECNG reactor. They figured they could run at 500 psig coolant pressure a
 <div class="col-md-6">
 <figure>
 <a href="/img/ecng_schematic.jpg"><img
-src="/img/blank.png" data-echo="/img/ecng_schematic.jpg" alt="The ECNG tube reactor schematic" class="img img-fluid center-block" width="704" height="817"></a>
+src="/img/ecng_schematic.jpg" alt="The ECNG tube reactor schematic" class="img img-fluid center-block" width="704" height="817"></a>
 <figcaption>ECNG D<sub>2</sub>O-moderated, CO<sub>2</sub>-cooled pressure tube reactor with bottom fuel handling machine (<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015095054832&view=1up&seq=81">source</a>)
 </figcaption>
 </figure>
@@ -1312,7 +1312,7 @@ src="/img/blank.png" data-echo="/img/ecng_schematic.jpg" alt="The ECNG tube reac
 <div class="col-md-6">
 <figure>
 <a href="/img/ecng_corrosion_loop.jpg"><img
-src="/img/blank.png" data-echo="/img/ecng_corrosion_loop.jpg" alt="The ECNG corrosion loop" class="img img-fluid center-block" width="957" height="648"></a>
+src="/img/ecng_corrosion_loop.jpg" alt="The ECNG corrosion loop" class="img img-fluid center-block" width="957" height="648"></a>
 <figcaption>
 The ECNG corrosion loop (<a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015095054832&view=1up&seq=81">source</a>)
 </figcaption> 
@@ -1353,7 +1353,7 @@ water and sodium.
 
 <figure>
 <a href="/img/sdr_mockup.jpg">
-<img src="/img/blank.png" data-echo="/img/sdr_mockup.jpg" alt="The
+<img src="/img/sdr_mockup.jpg" alt="The
 Sodium-Deuterium system mockup." class="img img-fluid" width="675" height="855"></a>
 <figcaption><p>A mockup of the sodium-deuterium reactor.</p></figcaption>
 </figure>
@@ -1397,7 +1397,7 @@ nuclear development.
 
 <figure>
 <a href="/img/sfr_dev.jpg"><img
-src="/img/blank.png" data-echo="/img/sfr_dev.jpg" alt="Plot showing timeline of SFRs" class="img img-fluid center-block" width="900" height="662"></a>
+src="/img/sfr_dev.jpg" alt="Plot showing timeline of SFRs" class="img img-fluid center-block" width="900" height="662"></a>
 <figcaption markdown="1">Fast reactor developments in various countries (Adapted from *Fast
 Breeder Reactors*)
 </figcaption>
@@ -1462,7 +1462,7 @@ equally massive. This development program was absolutely gigantic.
 <div class="col-md-6">
 <figure>
 <a href="/img/hengelo_sg_test_facility.jpg"><img
-src="/img/blank.png" data-echo="/img/hengelo_sg_test_facility.jpg" alt="A steam-generator test facility" class="img img-fluid center-block " width="653" height="834"></a>
+src="/img/hengelo_sg_test_facility.jpg" alt="A steam-generator test facility" class="img img-fluid center-block " width="653" height="834"></a>
 <figcaption>The Hengelo Steam-Generator Test Facility in the
 Netherlands, a SFR components test facility supporting the European SNR-300 project, which
 by the way was tragically abandoned right after it was completed and fueled due to post-Chernobyl
@@ -1475,7 +1475,7 @@ href="https://babel.hathitrust.org/cgi/pt?id=coo.31924108954300&view=1up&seq=147
 <div class="col-md-6">
 <figure>
 <a href="/img/fftf_head.jpg"><img
-src="/img/blank.png" data-echo="/img/fftf_head.jpg" alt="The FFTF head in 1974" class="img img-fluid center-block" width="641" height="800"></a>
+src="/img/fftf_head.jpg" alt="The FFTF head in 1974" class="img img-fluid center-block" width="641" height="800"></a>
 <figcaption>
 The FFTF vessel head in 1974 (<a href="https://www.flickr.com/photos/departmentofenergy/11240679093/in/album-72157637130454183/">source</a>)
 </figcaption> 
@@ -1508,7 +1508,7 @@ compact reactors, likely to be used by the military for remote power.
 <div class="col-md-6">
 <figure>
 <a href="/img/LAPRE-II_lid_and_hx.jpg"><img
-src="/img/blank.png" data-echo="/img/LAPRE-II_lid_and_hx.jpg" alt="The LAPRE-II reactor" class="img img-fluid center-block" width="638" height="795"></a>
+src="/img/LAPRE-II_lid_and_hx.jpg" alt="The LAPRE-II reactor" class="img img-fluid center-block" width="638" height="795"></a>
 <figcaption markdown="1">The LAPRE-II reactor with lid and heat exchanger (from [LAPRE-II Report
 1958](https://babel.hathitrust.org/cgi/pt?id=mdp.39015086458299&view=1up&seq=3))
 </figcaption>
@@ -1518,7 +1518,7 @@ src="/img/blank.png" data-echo="/img/LAPRE-II_lid_and_hx.jpg" alt="The LAPRE-II 
 <div class="col-md-6">
 <figure>
 <a href="/img/are.jpg"><img
-src="/img/blank.png" data-echo="/img/are.jpg" alt="ARE" class="img img-fluid center-block" width="633" height="480"></a>
+src="/img/are.jpg" alt="ARE" class="img img-fluid center-block" width="633" height="480"></a>
 <figcaption markdown="1">
 The [Aircraft Reactor Experiment](https://en.wikipedia.org/wiki/Aircraft_Reactor_Experiment) (first molten salt reactor)
 </figcaption> 
@@ -1543,7 +1543,7 @@ runs.
 <div class="col-md-4">
 <figure>
 <a href="/img/HRE.jpg"><img
-src="/img/blank.png" data-echo="/img/HRE.jpg" alt="The Homogeneous reactor experiment" class="img img-fluid center-block" width="706" height="876"></a>
+src="/img/HRE.jpg" alt="The Homogeneous reactor experiment" class="img img-fluid center-block" width="706" height="876"></a>
 <figcaption>
 The HRE vessel. This reactor was just "a pot, a pipe, and a pump".
 </figcaption>
@@ -1553,7 +1553,7 @@ The HRE vessel. This reactor was just "a pot, a pipe, and a pump".
 <div class="col-md-4">
 <figure>
 <a href="/img/flow_vis_loop.jpg"><img
-src="/img/blank.png" data-echo="/img/flow_vis_loop.jpg" alt="A flow visualization loop." class="img img-fluid center-block" width="667" height="825"></a>
+src="/img/flow_vis_loop.jpg" alt="A flow visualization loop." class="img img-fluid center-block" width="667" height="825"></a>
 <figcaption markdown="1">
 A flow-visualization loop. In lieu of CFD
 calculations, early reactor developers cut out plexiglass models in 2-D shapes of things
@@ -1565,7 +1565,7 @@ like the HRE in this photo. (HRE Progress Report July 1958)
 <div class="col-md-4">
 <figure>
 <a href="/img/HRE_cfd.jpg"><img
-src="/img/blank.png" data-echo="/img/HRE_cfd.jpg" alt="The result of the flow test" class="img img-fluid center-block" width="608" height="824"></a>
+src="/img/HRE_cfd.jpg" alt="The result of the flow test" class="img img-fluid center-block" width="608" height="824"></a>
 <figcaption markdown="1">
 A Milling-Yellow solution is used, which exhibits an optical
 property called *flow double refraction*. This causes interference due to viscous stresses
@@ -1625,7 +1625,7 @@ nuclear bus. We also must not pretend it isn't out there lurking.
 
 <figure>
 <a href="/img/costs_1961.jpg"><img
-src="/img/blank.png" data-echo="/img/costs_1961.jpg" alt="Construction costs of nuclear reactors up to 1961"
+src="/img/costs_1961.jpg" alt="Construction costs of nuclear reactors up to 1961"
 class="img img-fluid center-block" width="757" height="1034"></a>
 <figcaption>
 Nuclear reactor capital cost was still high in 1961, though some estimates showed
@@ -1691,7 +1691,7 @@ Alvin Weinberg, *The First Nuclear Era*
 
 <figure>
 <a href="/img/triangle.png"><img
-src="/img/blank.png" data-echo="/img/triangle.png" alt="Alvin Weinberg inverted pyramid" class="img img-fluid center-block" width="905" height="497"></a>
+src="/img/triangle.png" alt="Alvin Weinberg inverted pyramid" class="img img-fluid center-block" width="905" height="497"></a>
 <figcaption markdown="1">
 Alvin Weinberg's inverted pyramid of reactor development
 </figcaption> 
@@ -2084,7 +2084,7 @@ RAND study!
 
 <figure class="float-end w-25">
 <a href="/img/evesr-critical-experiment-aped-4204.jpg"><img class="img-fluid"
-src="/img/blank.png" data-echo="/img/evesr-critical-experiment-aped-4204.jpg" alt="Picture of a exotic-looking
+src="/img/evesr-critical-experiment-aped-4204.jpg" alt="Picture of a exotic-looking
 nuclear core" width="938" height="811"></a> 
 <figcaption><p>A critical
 test of the EVESR (from <a
@@ -2221,5 +2221,3 @@ style="">
 </div>
 </div>
 </div>
-
-{% include lazyload.html %}

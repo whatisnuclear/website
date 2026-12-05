@@ -91,5 +91,3 @@ in our catalog.
 
 </div>
 </div>
-
-{% include lazyload.html %}

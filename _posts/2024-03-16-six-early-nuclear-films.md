@@ -269,5 +269,3 @@ here]({% link _posts/2024-04-07-naval-research-laboratory-reactor-1985.md %}).
 
 </div>
 </div>
-
-{% include lazyload.html %}

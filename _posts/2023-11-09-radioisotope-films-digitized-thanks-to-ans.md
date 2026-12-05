@@ -39,5 +39,3 @@ Special thanks to Brett Rampal for the connection.
 - [Tweet version of this page](https://x.com/whatisnuclear/status/1722623481781911646)
 
 </div></div>
-
-{% include lazyload.html %}

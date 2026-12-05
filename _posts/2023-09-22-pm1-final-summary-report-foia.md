@@ -197,5 +197,3 @@ uploaded it here.](/assets/PM-1%20Final%20Summary%20Report.pdf) Enjoy!
 - [Tweet version of this page](https://x.com/whatisnuclear/status/1705078269392109952)
 
 </div></div>
-
-{% include lazyload.html %}
