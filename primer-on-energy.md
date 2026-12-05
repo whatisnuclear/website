@@ -144,7 +144,7 @@ are, in order of median CO<sub>2</sub>-eq produced per kilowatt-hour of electric
 <figure>
 <a href="/img/lifecycle-carbon-emissions-nolabel.png"><img class="img-fluid center-block"
 src="/img/lifecycle-carbon-emissions-nolabel.png" alt="graph
-showing carbon intensity of energy sources" width="761" height="578"> </a>
+showing carbon intensity of energy sources" width="1920" height="1440"> </a>
 <figcaption>(Source: <a
 href="https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf">Schlomer S.,
 et.al., 2014: Annex III: Technology-specific cost and performance parameters. In: Climate Change

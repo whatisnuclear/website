@@ -751,7 +751,7 @@ Only the freedom of the spirit mattered". The dialog ended here. The demonstrato
 ended up in front of the White House.
 
   <figure>
-  <img src="/img/Nuclear%20War%20Survival%20Skills.jpg" alt="Nuclear War Survival Skills" class="img img-fluid center-block" width="360">
+  <img src="/img/Nuclear%20War%20Survival%20Skills.jpg" alt="Nuclear War Survival Skills" class="img img-fluid center-block" width="360" height="466">
 <figcaption>Free book I discovered while reading about On the Beach. Get yours <a href="https://www.oism.org/nwss/">here</a>, but
 you might want to print it out.</figcaption>
   </figure>

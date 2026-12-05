@@ -20,7 +20,7 @@ August, 2010, I purchased and read Alvin Weinberg's autobiography, _The First
 Nuclear Era_.
 
   <figure>
-  <img src="/img/weinberg-cover.jpg" alt="The book" class="img img-fluid center-block float-end rounded w-25" width="180">
+  <img src="/img/weinberg-cover.jpg" alt="The book" class="img img-fluid center-block float-end rounded w-25" width="180" height="247">
   </figure>
 It so moved me that I wrote
 a 5-star review, which concluded:
@@ -184,7 +184,7 @@ build reactors that could produce plutonium for the bomb.
   one](http://technicalreports.ORNL.gov/1944/3445605702870.pdf) discusses some pretty wild reactors.
   These are the first documented reactor brainstorming sessions.
   <figure>
-  <a href="/img/new-piles-committee-reactors.png"><img src="/img/new-piles-committee-reactors.png" alt="Some early reactor ideas from a New Piles Committee meeting" class="img img-fluid center-block" width="400"></a>
+  <a href="/img/new-piles-committee-reactors.png"><img src="/img/new-piles-committee-reactors.png" alt="Some early reactor ideas from a New Piles Committee meeting" class="img img-fluid center-block" width="400" height="255"></a>
    <figcaption>Some early reactor ideas from MUC-LAO-42</figcaption>
   </figure>
 - 40 - Only a few thousand tons of uranium known. This (incorrect) assumption led to the push for
@@ -293,7 +293,7 @@ Enrico Fermi
   [October 1951
   cover.](https://www.scientificamerican.com/issue/sa/1951/10-01/)
   <figure>
-  <a href="/img/litr-sa-cover.jpg"><img src="/img/litr-sa-cover.jpg" alt="The Scientific American cover showing LITR Cerenkov radiation" class="img img-fluid center-block" width="200"></a>
+  <a href="/img/litr-sa-cover.jpg"><img src="/img/litr-sa-cover.jpg" alt="The Scientific American cover showing LITR Cerenkov radiation" class="img img-fluid center-block" width="200" height="266"></a>
    <figcaption>The Scientific American cover showing LITR Cerenkov radiation</figcaption>
   </figure>
 - 86 - Bulk Shielding Reactor (BSR) was MTR in a swimming pool for shield design
@@ -308,7 +308,7 @@ Enrico Fermi
   recent blog post from ORNL about
   it](https://www.ornl.gov/blog/ornl-reporter/lofty-ambitions) at least.
   <figure>
-  <a href="/img/tsf.jpg"><img src="/img/tsf.jpg" alt="The Tower Shielding Facility" class="img img-fluid center-block" width="300"></a>
+  <a href="/img/tsf.jpg"><img src="/img/tsf.jpg" alt="The Tower Shielding Facility" class="img img-fluid center-block" width="300" height="344"></a>
   <figcaption>The Tower Shielding Facility at ORNL, where nuclear reactors were operated in the air (from link above)</figcaption>
   </figure>
 - 87 - a copy of the Bulk Shielding Facility (BSF) was built in 5 months in
@@ -320,14 +320,14 @@ Enrico Fermi
   fact, many of the [15 volumes of proceedings from the conference are
   available](https://catalog.hathitrust.org/Record/002241506).
   <figure>
-  <a href="/img/geneva-reactor-people.jpg"><img src="/img/geneva-reactor-people.jpg" alt="People in Geneva looking down into a reactor" class="img img-fluid center-block" width="300"></a>
+  <a href="/img/geneva-reactor-people.jpg"><img src="/img/geneva-reactor-people.jpg" alt="People in Geneva looking down into a reactor" class="img img-fluid center-block" width="300" height="416"></a>
   <figcaption markdown="1">
   People viewing the reactor at the UN conference on Atoms for Peace (from [delegation
   report](https://catalog.hathitrust.org/Record/102363648))
   </figcaption>
   </figure>
   <figure>
-  <a href="/img/geneva-reactor.jpg"><img src="/img/geneva-reactor.jpg" alt="Schematic of the reactor" class="img img-fluid center-block" width="300"></a>
+  <a href="/img/geneva-reactor.jpg"><img src="/img/geneva-reactor.jpg" alt="Schematic of the reactor" class="img img-fluid center-block" width="300" height="441"></a>
   <figcaption markdown="1">
   Schematic view of the Geneva reactor (from [delegation
   report](https://catalog.hathitrust.org/Record/102363648))
@@ -346,7 +346,7 @@ Enrico Fermi
   nuclear disillusionment are less proud of the labs reactor history. He, however thinks research
   reactors will always be the essence of the lab. Today, the ORNL logo is a damned oak leaf!
   <figure>
-  <a href="/img/old-ornl-logo.jpg"><img src="/img/old-ornl-logo.jpg" alt="Old ORNL logo" class="img img-fluid center-block" width="200"></a>
+  <a href="/img/old-ornl-logo.jpg"><img src="/img/old-ornl-logo.jpg" alt="Old ORNL logo" class="img img-fluid center-block" width="200" height="189"></a>
   </figure>
 
 # Chapter 5: Aircraft Nuclear Propulsion
@@ -716,7 +716,7 @@ Ethanol from corn came out worst. Nuclear was like 10x (only!?). Spreng wrote
 [this related document](<https://doi.org/10.1016/0301-4215(93)90204-S>) about
 his time at IEA, which is actually really cool.
   <figure>
-  <a href="/img/time-energy-information-triangle.png"><img src="/img/time-energy-information-triangle.png" alt="The Time-Information-Energy triangle" class="img img-fluid center-block" width="400"></a>
+  <a href="/img/time-energy-information-triangle.png"><img src="/img/time-energy-information-triangle.png" alt="The Time-Information-Energy triangle" class="img img-fluid center-block" width="400" height="352"></a>
    <figcaption>Time-Energy-Information Triangle that suggests energy lets you do
 things faster, and information may help you be more efficient.
   </figcaption>

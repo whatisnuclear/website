@@ -16,7 +16,7 @@ Pop quiz: what's the difference between _renewable_ and _sustainable_ energy? Th
 is nuclear energy. Behold:
 
 <figure>
-<a href="/img/renewable-venn-diagram.png"><img src="/img/renewable-venn-diagram-low.png" alt="Venn diagram showing nuclear, wind, solar, and hydro being good choices." class="img img-fluid center-block" width="400"></a>
+<a href="/img/renewable-venn-diagram.png"><img src="/img/renewable-venn-diagram-low.png" alt="Venn diagram showing nuclear, wind, solar, and hydro being good choices." class="img img-fluid center-block" width="400" height="344"></a>
 </figure>
 Today, the world is powered 85% by fossil fuels and we've realized this isn't great 
 for a sustainable future. So we want to switch to things that will power our lives

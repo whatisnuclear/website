@@ -230,8 +230,8 @@ Right now, we have to keep studying them! Fortunately, much work is ongoing. </p
 
 <h2 id="history">History of Molten Salt Reactors</h2>
 <div class="float-end">
-<a href="/img/htre_lg.jpg"><img  class="rounded" src="/img/htre.jpg" width="200" alt="Nuclear powered aircraft. This one is in Idaho at the EBR-I museum. It wasn&rsquo;t actually molten salt cooled but it shows that they were serious." title="Nuclear powered aircraft. This one is in Idaho at the EBR-I museum. It wasn&rsquo;t actually molten salt cooled but it shows that they were serious."></a>
-<a href="/img/are.jpg"><img  width="200" src="/img/are.jpg" class="rounded" alt="The Aircraft Reactor Experiment, the first molten salt reactor. (NSE,2, pp 804-825, 1957)" title="The Aircraft Reactor Experiment, the first molten salt reactor. (NSE,2, pp 804-825, 1957)"></a>
+<a href="/img/htre_lg.jpg"><img  class="rounded" src="/img/htre.jpg" width="200" alt="Nuclear powered aircraft. This one is in Idaho at the EBR-I museum. It wasn&rsquo;t actually molten salt cooled but it shows that they were serious." title="Nuclear powered aircraft. This one is in Idaho at the EBR-I museum. It wasn&rsquo;t actually molten salt cooled but it shows that they were serious." height="150"></a>
+<a href="/img/are.jpg"><img  width="200" src="/img/are.jpg" class="rounded" alt="The Aircraft Reactor Experiment, the first molten salt reactor. (NSE,2, pp 804-825, 1957)" title="The Aircraft Reactor Experiment, the first molten salt reactor. (NSE,2, pp 804-825, 1957)" height="151"></a>
 </div>
 
 The first fluid fueled reactors were built during the Manhattan project. They were Aqueous
