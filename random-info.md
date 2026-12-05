@@ -11,7 +11,7 @@ byline: true
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-Our [random reactor generator](./random) gives you a random reactor idea. It uses a few
+Our [random reactor generator](/random.html) gives you a random reactor idea. It uses a few
 acronyms. This page explains them.
 
 # Coolants

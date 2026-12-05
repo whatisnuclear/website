@@ -138,7 +138,7 @@ result, there are thousands of different possible nuclear reactor designs. Here,
 we discuss a few of the designs that have been built before, but don't limit
 your imagination; over a million other reactor designs are possible. Dream up
 your own! Or, for fun you can try our [Random Reactor Concept
-Generator](./random) or see a list of over a million options.
+Generator](/random.html) or see a list of over a million options.
 
 An incomplete subset of reactor types broken down by coolant and moderator is shown
 below. For simplicity, we limit it to reactors that have either been built, are
