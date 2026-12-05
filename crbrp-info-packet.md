@@ -56,19 +56,19 @@ the files are too big)
 <div class="row">
 <div class="col-4">
 <figure>
-<a href="/img/crbrp/Capsule%20Summary%20Why%20we%20need%20the%20Breeder.jpg"><img class="img-fluid" src="/img/crbrp/Capsule%20Summary%20Why%20we%20need%20the%20Breeder.jpg" alt="Cover of document explaining why we need the breeder"></a>
+<a href="/assets/crbrp/Capsule%20Summary%20Why%20we%20need%20the%20breeder.pdf"><img class="img-fluid" src="/img/crbrp/Capsule%20Summary%20Why%20we%20need%20the%20Breeder.jpg" alt="Cover of document explaining why we need the breeder"></a>
 <figcaption>Capsule Summary</figcaption>
 </figure>
 </div>
 <div class="col-4">
 <figure>
-<a href="/img/crbrp/Information%20on%20CRBRP%20For%20Principals%20meeting.jpg"><img class="img-fluid" src="/img/crbrp/Information%20on%20CRBRP%20For%20Principals%20meeting.jpg" alt="Image of a letter"></a>
+<a href="/assets/crbrp/Information%20on%20CRBRP%20For%20Principals%20meeting.pdf"><img class="img-fluid" src="/img/crbrp/Information%20on%20CRBRP%20For%20Principals%20meeting.jpg" alt="Image of a letter"></a>
 <figcaption>Summary for Principals meeting</figcaption>
 </figure>
 </div>
 <div class="col-4">
 <figure>
-<a href="/img/crbrp/Facts%20and%20Figures%20about%20the%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project.jpg"><img class="img-fluid" src="/img/crbrp/Facts%20and%20Figures%20about%20the%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project.jpg" alt="Image of a letter"></a>
+<a href="/assets/crbrp/Facts%20and%20Figures%20about%20the%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project.pdf"><img class="img-fluid" src="/img/crbrp/Facts%20and%20Figures%20about%20the%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project.jpg" alt="Image of a letter"></a>
 <figcaption>Facts and Figures about the CRBRP</figcaption>
 </figure>
 </div>
@@ -76,19 +76,19 @@ the files are too big)
 <div class="row">
 <div class="col-4">
 <figure>
-<a href="/img/crbrp/The%20Breeder%20Reactor%20-%20Key%20to%20a%2020%20trillion%20fuel%20bonanza.jpg"><img class="img-fluid" src="/img/crbrp/The%20Breeder%20Reactor%20-%20Key%20to%20a%2020%20trillion%20fuel%20bonanza.jpg" alt="Cover of document"></a>
+<a href="/assets/crbrp/The%20Breeder%20Reactor%20-%20Key%20to%20a%2020%20trillion%20fuel%20bonanza.pdf"><img class="img-fluid" src="/img/crbrp/The%20Breeder%20Reactor%20-%20Key%20to%20a%2020%20trillion%20fuel%20bonanza.jpg" alt="Cover of document"></a>
 <figcaption>The Breeder Reactor - Key to a $20 trillion fuel bonanza</figcaption>
 </figure>
 </div>
 <div class="col-4">
 <figure>
-<a href="/img/crbrp/How%20much%20radiation%20will%20the%20public%20receive%20from%20the%20CRBRP.jpg"><img class="img-fluid" src="/img/crbrp/How%20much%20radiation%20will%20the%20public%20receive%20from%20the%20CRBRP.jpg" alt="Cover of document"></a>
+<a href="/assets/crbrp/How%20much%20radiation%20will%20the%20public%20receive%20from%20the%20CRBRP.pdf"><img class="img-fluid" src="/img/crbrp/How%20much%20radiation%20will%20the%20public%20receive%20from%20the%20CRBRP.jpg" alt="Cover of document"></a>
 <figcaption>How much radiation will the public receive from the CRBRP</figcaption>
 </figure>
 </div>
 <div class="col-4">
 <figure>
-<a href="/img/crbrp/The%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project%20folder.jpg"><img class="img-fluid" src="/img/crbrp/The%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project%20folder.jpg" alt="Cover of document"></a>
+<a href="/assets/crbrp/The%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project%20folder.pdf"><img class="img-fluid" src="/img/crbrp/The%20Clinch%20River%20Breeder%20Reactor%20Plant%20Project%20folder.jpg" alt="Cover of document"></a>
 <figcaption>Just the folder that this all came in</figcaption>
 </figure>
 </div>
