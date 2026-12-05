@@ -14,7 +14,7 @@ image: /img/helios-522
 <figure class="figure float-end w-25">
 <a href="/img/helios-522.jpg">
 <img class="figure-img img-fluid rounded" src="/img/helios-522.jpg"
-alt="Crash site of 5B-DBY, taken on the day of the accident."></a> 
+alt="Crash site of 5B-DBY, taken on the day of the accident." width="450" height="350"></a> 
 <figcaption class="figure-caption" markdown="1">
 Crash site of 5B-DBY, taken on the day of the accident. (from
 [FAA](https://www.faa.gov/lessons_learned/transport_airplane/accidents/HCY522)).

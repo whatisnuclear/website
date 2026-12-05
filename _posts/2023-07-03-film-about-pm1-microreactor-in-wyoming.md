@@ -144,7 +144,7 @@ a FOIA request 😎.
     <img
       src="/img/anpp-map.jpg"
       class="img-fluid"
-      alt="Globe map marking the six Army Nuclear Power Program plant locations: PM-1 (Wyoming), SM-1A (Alaska), PM-2A (Greenland), SM-1 (Virginia), MH-1A (Panama Canal) and PM-3A (Antarctica)">
+      alt="Globe map marking the six Army Nuclear Power Program plant locations: PM-1 (Wyoming), SM-1A (Alaska), PM-2A (Greenland), SM-1 (Virginia), MH-1A (Panama Canal) and PM-3A (Antarctica)" width="1727" height="1133">
   </a>
   <figcaption>There were 6 reactors total built in the Army Nuclear Power Program in remote locations.</figcaption>
 </figure>

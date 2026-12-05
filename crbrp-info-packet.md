@@ -104,7 +104,7 @@ Here are the photos included in the packet.
 <a href="/img/crbrp/Depleted%20Uranium.jpg"><img class="img-fluid" src="/img/crbrp/Depleted%20Uranium_sm.jpg" alt="Field of tanks of depleted uranium"></a>
 </div>
 <div class="col-6">
-<a href="/img/crbrp/CRBRP-site.jpg"><img class="img-fluid" src="/img/crbrp/CRBRP-site_sm.jpg" alt="Artists rendition of the Clinch River Breeder Reactor Plant"></a>
+<a href="/img/crbrp/CRBRP-site.jpg"><img class="img-fluid" src="/img/crbrp/CRBRP-site_sm.jpg" alt="Artists rendition of the Clinch River Breeder Reactor Plant" width="1723" height="1007"></a>
 </div>
 </div>
 

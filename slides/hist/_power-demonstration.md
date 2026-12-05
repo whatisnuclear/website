@@ -15,7 +15,7 @@
 <!--  doesn't really flow yet
   <section>
     <h3>Atoms for Peace</h3>
-    <img class="r-stretch" src="/img/geneva-reactor-people2.jpg" alt="A reactor in Geneva">
+    <img class="r-stretch" src="/img/geneva-reactor-people2.jpg" alt="A reactor in Geneva" width="1065" height="1331">
     <p class="small">We flew a reactor to Geneva</p>
     <aside class="notes"></aside>
   </section>

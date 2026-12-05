@@ -49,7 +49,7 @@ averaged over 1 year.
 
 ## More info
 
-<img class="img-fluid w-50 float-end" alt="Indication of how many cancers 100 mSv causes compared to normal" src="img/beirvii.png">
+<img class="img-fluid w-50 float-end" alt="Indication of how many cancers 100 mSv causes compared to normal" src="img/beirvii.png" width="699" height="745">
 
 [BEIR VII](https://nap.nationalacademies.org/resource/11340/beir_vii_final.pdf)
 says that if you get 100 mSv in one acute dose of radiation, you have an

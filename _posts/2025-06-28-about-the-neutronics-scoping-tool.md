@@ -164,7 +164,7 @@ for this, at least given my limited personal computational power. I'd say
 DRAGON is doing just fine. The OpenMC cases took about 7 hours on my PC
 all in, and the DRAGON cases took about 2 minutes.
 
-<img src="/img/depletion-lwr-both-crit.png" class="w-100" alt="LWR comparison between DRAGON and OpenMC">
+<img src="/img/depletion-lwr-both-crit.png" class="w-100" alt="LWR comparison between DRAGON and OpenMC" width="959" height="769">
 
 The leakage approximation was benchmarked against finite-geometry calculations
 in OpenMC (one big fininte cylinder of unit cells). At 30 x 15 cm, the scoping
@@ -184,12 +184,12 @@ where we have the tiny TRISO particles at one level and then an array of
 compacts in tubes as another level. This is a prismatic model (as opposed to
 pebble bed). A typical HTGR power density is applied for depletion.
 
-<img src="/img/htgr-unit-cell.png" class="w-100" alt="HTGR unit cell used in this case">
+<img src="/img/htgr-unit-cell.png" class="w-100" alt="HTGR unit cell used in this case" width="3000" height="2000">
 
 I ran an OpenMC depletion case with very few neutrons this time so some stochastic
 noise is evident.
 
-<img src="/img/depletion-htgr-both.png" class="w-100" alt="HTGR comparison between DRAGON and OpenMC">
+<img src="/img/depletion-htgr-both.png" class="w-100" alt="HTGR comparison between DRAGON and OpenMC" width="2000" height="1600">
 
 ### SFR unit cell
 

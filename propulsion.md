@@ -35,7 +35,7 @@ There are two main types of nuclear-powered submarines:
 
 ### Ballistic missile submarines
 
-<a href="/img/sub-boomer-cutaway.jpg"><img class="img img-fluid" src="/img/sub-boomer-cutaway.jpg" alt="A ballistic missile submarine cutaway from the Smithsonian"></a>
+<a href="/img/sub-boomer-cutaway.jpg"><img class="img img-fluid" src="/img/sub-boomer-cutaway.jpg" alt="A ballistic missile submarine cutaway from the Smithsonian" width="1728" height="675"></a>
 
 <p class="caption"><strong>Figure 1.</strong> An <em>Ohio</em>-class ballistic missile submarine. (From <a href="https://americanhistory.si.edu/subs/const/anatomy/boomers/index.html#">The Smithsonian)</a></p>
 Ballistic missile subs (AKA "boomers") are not only
@@ -48,7 +48,7 @@ be anywhere. In essence, these prevent people from nuking other people.
 
 ### Fast attack submarines
 
-<a href="/img/sub-fast-attack-cutaway.jpg"><img class="img img-fluid" src="/img/sub-fast-attack-cutaway.jpg" alt="A fast attack submarine cutaway from the Smithsonian."></a>
+<a href="/img/sub-fast-attack-cutaway.jpg"><img class="img img-fluid" src="/img/sub-fast-attack-cutaway.jpg" alt="A fast attack submarine cutaway from the Smithsonian." width="1371" height="501"></a>
 
 <p class="caption"><strong>Figure 2.</strong> A <em>Los Angeles</em>-class fast-attack submarine. (From <a href="https://americanhistory.si.edu/subs/const/anatomy/attacks/index.html">The Smithsonian</a>)</p>
 Fast attack subs are the hunter-killers of the sea. 
@@ -101,7 +101,7 @@ reduce the emissions from the huge amount of international shipping that's ongoi
 
 ## Nuclear airplanes and rockets
 
-<a href="/img/HTRE-2.jpg"><img src="/img/HTRE-2-sm.jpg" alt="The HTRE-2 test reactor hooked to jets for airplanes" class="img img-responive float-end" style="width:350px;padding:15px;"></a>
+<a href="/img/HTRE-2.jpg"><img src="/img/HTRE-2-sm.jpg" alt="The HTRE-2 test reactor hooked to jets for airplanes" class="img img-responive float-end" style="width:350px;padding:15px;" width="500" height="375"></a>
 Nuclear propulsion is well-suited for [space travel]({% link space.md %}) and rockets, so that's
 under development. The Russians considered nuclear-powered tanks, but did not have them.
 Before intercontinental ballistic missiles were developed, the US Air

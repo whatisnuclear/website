@@ -14,7 +14,7 @@ image: /img/are.jpg
 <figure class="float-end w-50"> <a
 href="https://en.wikipedia.org/w/index.php?title=File:Molten_Salt_Reactor.svg&amp;page=1"><img
 class="img-fluid img-thumbnail rounded" src="/img/Molten_Salt_Reactor.svg" alt="Molten
-salt reactor schematic from GenIV" title="Molten salt reactor schematic from GenIV"></a>
+salt reactor schematic from GenIV" title="Molten salt reactor schematic from GenIV" width="600" height="440"></a>
 </figure>
 
 Molten Salt Reactors (MSRs) are nuclear reactors that use a fluid fuel in the form of very
@@ -255,7 +255,7 @@ page]({% link reactor-history.md %}) that covers this topic in general.
 </div>
 
 <div class="float-end">
-<a href="https://en.wikipedia.org/wiki/File:MoltenSaltReactor.jpg"> <img class="rounded" src="/img/msre.jpg" alt="The Molten Salt Reactor Experiment (MSRE)" title="The Molten Salt Reactor Experiment (MSRE)"></a>
+<a href="https://en.wikipedia.org/wiki/File:MoltenSaltReactor.jpg"> <img class="rounded" src="/img/msre.jpg" alt="The Molten Salt Reactor Experiment (MSRE)" title="The Molten Salt Reactor Experiment (MSRE)" width="200" height="148"></a>
 </div>
 
 <p>After the cancellation of the ANP project, the people at ORNL wanted to use their MSR skills to

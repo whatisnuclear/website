@@ -14,7 +14,7 @@ mathjax: true
 
 <a href="/img/ml1-on-trailer.jpg"><img class="img img-fluid rounded float-end
 w-25" src="/img/ml1-on-trailer.jpg" alt="ML-1 on truck" title="ML-1 on
-truck"></a>
+truck" width="861" height="644"></a>
 
 Microreactors are small, low-power nuclear fission [reactors]({% link
 reactors.md %}) that make less than 10 megawatts (MW) of electricity (or ~30 MW
@@ -190,7 +190,7 @@ already proven and have fully licensed designs (like the AP1000 AND ABWR).
 <figure>
 <a href="/img/costs_1961.jpg"><img
 src="/img/costs_1961.jpg" alt="Construction costs of nuclear reactors up to 1961"
-class="img img-fluid center-block w-50" ></a>
+class="img img-fluid center-block w-50" width="757" height="1034"></a>
 <figcaption>
 Nuclear reactor capital cost was still high in 1961, though some estimates showed
 BWRs doing well in the near future (from the <a

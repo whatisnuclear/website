@@ -61,8 +61,7 @@ on.
 <figure>
 <img src="/img/loops3.jpg" 
   alt="Graphic showing reactors with 1, 2, and 3 loops"
-  class="img img-fluid center-block" 
-  >
+  class="img img-fluid center-block" width="1689" height="2424">
     <figcaption>
       Diagrams showing reactor cooling configurations with 1 coolant loop
       (direct-cycle BWR), 2 loops (PWR), and 3 loops (LMR). Images from
@@ -308,8 +307,7 @@ Some more properties of liquid metals can be seen below
 <figure>
 <img src="/img/liquid-metal-props.png" 
   alt="Picture of table showing lots of properties"
-  class="img img-fluid center-block" 
-  >
+  class="img img-fluid center-block" width="1126" height="815">
     <figcaption>
 Some liquid metal properties, including uranium solubility, which is relevant
 when considering liquid metal fueled reactors

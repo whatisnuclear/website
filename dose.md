@@ -84,7 +84,7 @@ To help you determine how much radiation you are OK with, you first have to know
 get. We provide the following data.
 
 <figure>
-<img src="/img/rad_effects.png" alt="Radiation doses and expected life impacts of various activities.">
+<img src="/img/rad_effects.png" alt="Radiation doses and expected life impacts of various activities." width="530" height="378">
 <figcaption>
 <p><strong>Figure 1.</strong>  Dose equivalences from several activities and health risks of other activities.</p>
 </figcaption>
@@ -92,7 +92,7 @@ get. We provide the following data.
 
 <figure>
 <img src="/img/doses-in-perspective.jpg" alt="Radiation doses in perspective
-(from the NRC)." title="Radiation doses in perspective (from the NRC).">
+(from the NRC)." title="Radiation doses in perspective (from the NRC)." width="675" height="675">
 <figcaption>
 <p><strong>Figure 2.</strong>  A logarithmic plot of doses you get from various sources.</p>
 </figcaption>

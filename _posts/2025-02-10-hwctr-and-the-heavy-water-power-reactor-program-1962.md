@@ -43,7 +43,7 @@ Scout</a> for sponsoring the digitization of this amazing film.
 </div>
 <div class="col-2">
 <a href="https://nucleartalentscout.com"><img src="/img/vids/anppr/nts-logo.png"
-class="img-fluid" alt="NTS logo"></a>
+class="img-fluid" alt="NTS logo" width="1500" height="852"></a>
 </div>
 </div>
 

@@ -47,7 +47,7 @@ into nuclear!
 ## The awesome rise of the intermittent renewables
 
 <figure>
-<img src="/img/windfarm-IMG_2164.jpg" alt="A windfarm" class="img img-fluid">
+<img src="/img/windfarm-IMG_2164.jpg" alt="A windfarm" class="img img-fluid" width="1200" height="465">
 </figure>
 Fortunately for the world, the cost of solar panels, wind turbines, and batteries has been falling
 dramatically. This is extremely good news and comes at a pivotal time for humanity. We need to be

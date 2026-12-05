@@ -41,7 +41,7 @@ capture is higher when the neutron is moving slower.
 <div>
 <a href="/img/natu_xs.png"><img src="/img/natu_xs.svg" alt="A graph showing 3 curves representing of
 nuclear cross section" class="img-fluid rounded" title="The neutron capture and
-fission cross sections for natural uranium and graphite."> </a></div>
+fission cross sections for natural uranium and graphite." width="576" height="432"> </a></div>
 <figcaption><strong>Figure 1</strong> Key nuclear reaction probabilities (cross
 sections) for natural uranium and graphite, and the capture-to-fissions ratio.
 Neutrons are more likely to make it from the high energy they are born at to the
@@ -95,7 +95,7 @@ moderators below:
 <div>
 <img src="/img/moderating-params.png" alt="Moderating parameters of various
 materials in a nuclear reactor" class="img-fluid rounded" title="Moderating
-parameters">
+parameters" width="1563" height="771">
 </div>
 <figcaption><strong>Figure 2</strong> Slowing-down parameters (from Duderstadt & Hamilton, pg 324) </figcaption>
 </figure>

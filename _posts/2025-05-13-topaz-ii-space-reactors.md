@@ -18,7 +18,7 @@ comments: true
 
 <figure class="float-end w-25">
 <a href="/img/posts/topaz/topaz01.jpg">
-<img src="/img/posts/topaz/topaz01_sm.jpg" class="w-100" alt="The TOPAZ-II reactor core view" >
+<img src="/img/posts/topaz/topaz01_sm.jpg" class="w-100" alt="The TOPAZ-II reactor core view" width="918" height="759">
 </a>
 <figcaption>From <a href="https://www.researchgate.net/publication/234197135_TOPAZ_2_system_description">Voss</a></figcaption>
 </figure>
@@ -40,7 +40,7 @@ consumed 0.5 g of Cesium per day.
 
 <figure class="float-end w-25">
 <a href="/img/posts/topaz/topaz04.jpg">
-<img src="/img/posts/topaz/topaz04_sm.jpg" alt="The TOPAZ-II Thermionic Fuel Element details" class="w-100">
+<img src="/img/posts/topaz/topaz04_sm.jpg" alt="The TOPAZ-II Thermionic Fuel Element details" class="w-100" width="709" height="690">
 </a>
 <figcaption>From <a href="https://www.researchgate.net/publication/234197135_TOPAZ_2_system_description">Voss</a></figcaption>
 </figure>
@@ -67,7 +67,7 @@ The New York Times, April 20, 1991</a></figcaption>
 
 <figure class="float-end w-25">
 <a href="/img/posts/topaz/topaz02.jpg">
-<img src="/img/posts/topaz/topaz02_sm.jpg" alt="USSR scientists showing off display model of TOPAZ-II" class="w-100">
+<img src="/img/posts/topaz/topaz02_sm.jpg" alt="USSR scientists showing off display model of TOPAZ-II" class="w-100" width="624" height="504">
 </a>
 <figcaption>From <a href="https://www.researchgate.net/publication/266516447_US-Russian_Cooperation_in_Science_and_Technology_A_Case_Study_of_the_TOPAZ_Space-Based_Nuclear_Reactor_International_Program">Dabrowski</a></figcaption>
 </figure>
@@ -85,7 +85,7 @@ Another deliver of 4 more reactors was made in 1994.
 
 <figure class="float-end w-25">
 <a href="/img/posts/topaz/topaz10.jpg">
-<img src="/img/posts/topaz/topaz10.jpg" alt="Prepping TOPAZ-II for testing" class="w-100">
+<img src="/img/posts/topaz/topaz10.jpg" alt="Prepping TOPAZ-II for testing" class="w-100" width="2006" height="1478">
 </a>
 <figcaption>From <a href="https://ntrs.nasa.gov/api/citations/20140016877/downloads/20140016877.pdf">Houts</a></figcaption>
 </figure>
@@ -102,7 +102,7 @@ I wonder if we can dust these off and fly them now!?
 
 <figure class="float-end w-25">
 <a href="/img/posts/topaz/topaz12.jpg">
-<img src="/img/posts/topaz/topaz12.jpg" alt="Prepping TOPAZ-II for testing" class="w-100">
+<img src="/img/posts/topaz/topaz12.jpg" alt="Prepping TOPAZ-II for testing" class="w-100" width="2011" height="1552">
 </a>
 <figcaption>From <a href="https://ntrs.nasa.gov/api/citations/20140016877/downloads/20140016877.pdf">Houts</a></figcaption>
 </figure>

@@ -96,7 +96,7 @@ plant have fed steam into a shared turbine.
 
 <figure>
   <a href="/img/hallam-overhead.jpg">
-  <img src="/img/hallam-overhead.jpg" alt="Sheldon station overhead showing nuclear and coal plant feeding into common turbine." class="img img-fluid center-block"></a>
+  <img src="/img/hallam-overhead.jpg" alt="Sheldon station overhead showing nuclear and coal plant feeding into common turbine." class="img img-fluid center-block" width="2154" height="1847"></a>
    <figcaption markdown="1">Overhead view of Sheldon Power Station, showing the
    outline of where the Hallam sodium-graphite reactor was and the existing coal
    and (previously-shared) turbine facilities. Typical water-cooled reactors can't make 
@@ -106,7 +106,7 @@ plant have fed steam into a shared turbine.
 
 <figure>
   <a href="/img/Hallam-turbine-generator.jpg">
-  <img src="/img/Hallam-turbine-generator.jpg" alt="The shared nuclear/coal turbine/generator itself" class="img img-fluid center-block"></a>
+  <img src="/img/Hallam-turbine-generator.jpg" alt="The shared nuclear/coal turbine/generator itself" class="img img-fluid center-block" width="1280" height="953"></a>
    <figcaption markdown="1">The shared nuclear/coal turbine/generator itself (from [AEC](https://babel.hathitrust.org/cgi/pt?id=mdp.39015095040682&view=1up&seq=22))
 </figcaption> 
 </figure>

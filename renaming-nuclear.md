@@ -16,7 +16,7 @@ date: 2022-04-16
 <div class="row">
 <div class="col-lg-8" markdown="1">
 
-<img alt="A new name" class="img-fluid w-50 float-end" title="Getting a new name" src="/img/renaming-nuclear.png">
+<img alt="A new name" class="img-fluid w-50 float-end" title="Getting a new name" src="/img/renaming-nuclear.png" width="534" height="460">
 The term *nuclear* as in *nuclear energy*, *nuclear plants*, etc. is problematic as a
 description of the peaceful low-carbon energy source.
 

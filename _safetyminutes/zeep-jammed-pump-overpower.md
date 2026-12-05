@@ -16,7 +16,7 @@ image: /img/zeep.jpg
 
 <figure class="figure float-end w-50">
 <a href="/img/zeep.jpg"><img class="figure-img img-fluid rounded"
-src="/img/zeep.jpg"  alt=""></a> 
+src="/img/zeep.jpg"  alt="" width="1049" height="1020"></a> 
 <figcaption class="figure-caption">The ZEEP reactor building, with NRX under
 construction in the background (AECL, 1945)</figcaption>
 </figure>

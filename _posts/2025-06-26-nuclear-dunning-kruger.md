@@ -21,7 +21,7 @@ this curve exist and have been traversed.
 <a href="/img/posts/dunning-kruger-reactor.svg">
   <img src="/img/posts/dunning-kruger-reactor.svg" 
   alt="Dunning-Kruger curve for nuclear reactor development"
-  class="w-100">
+  class="w-100" width="279" height="215">
   </a>
 
 The UNGGs, Magnox's, and RBMKs all made it to commercial fleets, but were then

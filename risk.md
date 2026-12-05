@@ -10,7 +10,7 @@ byline: true
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-<div class="float-end"><img class="rounded img-fluid" src="/img/bjohnson.jpg" style="max-width:200px;" alt="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design. " title="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design."></div>
+<div class="float-end"><img class="rounded img-fluid" src="/img/bjohnson.jpg" style="max-width:200px;" alt="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design. " title="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design." width="480" height="431"></div>
 How safe is safe enough? This is a long standing question in the development of
 nuclear reactors.  The defense-in-depth philosophy mandates safety systems that
 are independent, diverse, and redundant.  When using this philosophy of design

@@ -13,7 +13,7 @@ byline: true
 <div class="float-end">
 <img src="/img/baker_shot_crop.png" class="rounded img-fluid"
 style="width:300px;" alt="The Baker Shot" title="The Baker Shot: An early nuclear weapons
-test"> </div>
+test" width="600" height="402"> </div>
 Nuclear non-proliferation is the effort to eliminate the spread of nuclear weapon technology, and to
 reduce existing stockpiles of nuclear weapons. Nuclear-weapon nations and their allies don't
 want any other nations or entities to get the technology, and those threatened by or otherwise

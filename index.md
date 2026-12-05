@@ -20,9 +20,7 @@ last_modified_at: 2024-02-25
         An icon of
         a nuclear reactor with an atom symbol on a cooling tower and a lightning bolt on the
         reactor.
-      "
-      {% imagesize img/reactor_web.svg:props %}
-    >
+      " width="459" height="457">
     <h1 class="display-3 fw-bold">What is Nuclear?</h1>
     <p class="fs-3 fw-normal text-muted mb-3">Learn about nuclear power</p>
   </div>

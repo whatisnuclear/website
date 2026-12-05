@@ -14,7 +14,7 @@ image: /img/
 <figure class="figure float-end w-25">
 <a href="/img/slips-trips-falls.jpg">
 <img class="figure-img img-fluid rounded" src="/img/slips-trips-falls.jpg"
-alt="Definitions of Slips, Trips, and Falls"></a> 
+alt="Definitions of Slips, Trips, and Falls" width="521" height="327"></a> 
 <figcaption class="figure-caption" markdown="1"> Definitions for Slips, Trips,
 and Falls (from
 [OSHA](https://www.osha.gov/sites/default/files/2018-12/fy16_sh-29672-sh6_SlipsTripsFallsHandoutforSafetyCommitteeMeetings.pdf)).

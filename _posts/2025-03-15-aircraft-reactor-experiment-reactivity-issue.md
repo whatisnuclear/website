@@ -27,7 +27,7 @@ control system.
 <figure> 
 <img class="img-fluid rounded" src="/img/posts/are-moderator-blocks.jpg"
 alt="Stacked Beryllium oxide moderator blocks from the aircraft reactor
-experiment" title="Stacked BeO moderator blocks from ARE">
+experiment" title="Stacked BeO moderator blocks from ARE" width="1363" height="1566">
 </figure>
 
 Instead, they decided to switch the design to tubes of stagnant,
@@ -56,7 +56,7 @@ the issue:
 <img class="img-fluid rounded" src="/img/posts/are-rx-coeff.png" alt="plot of
 neutron energy distributions vs. average temp and also the xenon cross section
 dropping off hard right where the high temperature neutrons are" title="Plot of
-neutrons and XS">
+neutrons and XS" width="1280" height="960">
 </figure>
 
 At high power density there is **a lot** of xenon during operation, and at high

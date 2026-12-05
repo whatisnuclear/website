@@ -171,7 +171,7 @@ Thus, nuclear data is the connection between fundamental nuclear physics and
 the applications of nuclear engineering.
 
 <figure>
-<img class="img img-fluid" src="/barn-jams/u235_w_experiments.png" alt="U235 n,fis w/data">
+<img class="img img-fluid" src="/barn-jams/u235_w_experiments.png" alt="U235 n,fis w/data" width="598" height="448">
 <figcaption>
 <p class="h4">Cross sections for U-235 fission</p>
 This plot shows the fission cross section of U-235 for neutrons with energies

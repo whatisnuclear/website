@@ -18,7 +18,7 @@ date: 1953-06-05
 <div class="col-md-8" markdown="1">
 
 <div class="float-end">
-<img alt="Hyman Rickover" title="Admiral Rickover in 1955" style="border:0;width:250px" src="/img/rickover-1955.jpg">
+<img alt="Hyman Rickover" title="Admiral Rickover in 1955" style="border:0;width:250px" src="/img/rickover-1955.jpg" width="374" height="480">
 </div>
 
 Important decisions relative to the future development of atomic power must frequently be

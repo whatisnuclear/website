@@ -61,7 +61,7 @@ href="https://partofthething.com/nick-publickey.asc">public key</a>.
 <div class="col-md-8">
 <div class="media">
 <a class="media-left" href="#">
-<img src="/img/nick_bowtie_rumps_wedding.jpg" alt="Nick Touran" title="Picture of Nick Touran" >
+<img src="/img/nick_bowtie_rumps_wedding.jpg" alt="Nick Touran" title="Picture of Nick Touran" width="100" height="95">
 </a>
 <div class="media-body" markdown="1">
 <p class="h4 media-heading">Nick Touran, Ph.D.</p>

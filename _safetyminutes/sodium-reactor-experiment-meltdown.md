@@ -18,7 +18,7 @@ image: /img/sre-fuel-damage-1_sm.jpg
 
 <figure class="figure float-end w-50">
 <a href="/img/sre-fuel-damage-1.jpg"><img class="figure-img img-fluid rounded"
-src="/img/sre-fuel-damage-1_sm.jpg"  alt="A picture of a damaged nuclear fuel rod held by a manipulator from the sodium reactor experiment"></a> 
+src="/img/sre-fuel-damage-1_sm.jpg"  alt="A picture of a damaged nuclear fuel rod held by a manipulator from the sodium reactor experiment" width="893" height="551"></a> 
 <figcaption class="figure-caption">Damaged fuel from the Sodium Reactor Experiment (from [1])</figcaption>
 </figure>
 
@@ -35,7 +35,7 @@ needed by [fast neutron reactors]({% link fast-reactor.md %}).
 
 <figure class="figure float-end w-50">
 <a href="/img/sre-fuel-damage-2.jpg"><img class="figure-img img-fluid rounded"
-src="/img/sre-fuel-damage-2_sm.jpg"  alt="A closeup picture of a damaged nuclear fuel rod from the sodium reactor experiment"></a> 
+src="/img/sre-fuel-damage-2_sm.jpg"  alt="A closeup picture of a damaged nuclear fuel rod from the sodium reactor experiment" width="840" height="599"></a> 
 <figcaption class="figure-caption">Close-up of damaged fuel from the Sodium Reactor Experiment (from [1])</figcaption>
 </figure>
 

@@ -16,8 +16,8 @@ factlets:
 <figure>
 <a href="/img/dry-cask-co2-meme.jpg">
 <img class="img-fluid w-75" src="/img/dry-cask-co2-meme.jpg" 
-{% imagesize /img/dry-cask-co2-meme.jpg:props %}  
-alt="A nuclear dry casks with text explaining that it represents 2 million tonnes of displaced CO2"></a>
+  
+alt="A nuclear dry casks with text explaining that it represents 2 million tonnes of displaced CO2" width="1500" height="1125"></a>
 <figcaption markdown="1" class="figure-caption">Each cask is 2 million tonnes of CO₂ that were avoided.
 </figcaption>
 </figure>

@@ -14,7 +14,7 @@ image: /img/
 <figure class="figure float-end w-25">
 <a href="/img/hyatt-regency-walkway.jpg">
 <img class="figure-img img-fluid rounded" src="/img/hyatt-regency-walkway.jpg"
-alt="Picture of aftermath of Hyatt Regency Walkway Collapse, 17 July 1981."></a> 
+alt="Picture of aftermath of Hyatt Regency Walkway Collapse, 17 July 1981." width="960" height="960"></a> 
 <figcaption class="figure-caption" markdown="1">
 Aftermath of Hyatt Regency Walkway Collapse, 17 July 1981 (from [Texas
 A&M](https://ethics.tamu.edu/hyatt-regency-photos/)).

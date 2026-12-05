@@ -23,7 +23,7 @@ comments: true
 <div class="col-md-8" markdown="1">
 
 <img src="/img/ethan_chaleff.jpg" class="rounded img-fluid w-25 float-end" alt="Headshot
-of Ethan Chaleff." {% imagesize img/ethan_chaleff.jpg:props %}>
+of Ethan Chaleff." width="600" height="614">
 
 _This article represents my personal views of opinions and not those of my
 employer._

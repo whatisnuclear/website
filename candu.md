@@ -9,7 +9,7 @@ byline: true
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-<img class="float-end" src="/img/candu.png" alt="Heavy Water" title="Heavy Water"> 
+<img class="float-end" src="/img/candu.png" alt="Heavy Water" title="Heavy Water" width="200" height="111"> 
 CANada Deuterium Uranium (CANDU) reactors use heavy water as a coolant and
 [moderator]({% link moderation.md %}) instead of regular old light water.  These
 were invented and developed in Canada in the 1960's, when Canada decided that
@@ -39,7 +39,7 @@ CANDU reactors, with 17 of these in Canada.
 
 <a href="/img/hvsdu.png"><img
 class="float-end" src="/img/hvsdu.png" style="width:300px" alt="Hydrogen vs. deuterium capture cross
-section" title="Hydrogen vs. deuterium capture cross section"></a>
+section" title="Hydrogen vs. deuterium capture cross section" width="600" height="500"></a>
 In this figure, we plot the probability that hydrogen and deuterium will absorb a neutron (hurting
 the chain reaction). As you can see, H-2 (deuterium, the constituent of heavy water) eats up
 neutrons with 3 orders of magnitude less probability.

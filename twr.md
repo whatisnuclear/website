@@ -12,7 +12,7 @@ image: /img/traveling_wave.png
 
 <div class="col-md-8" markdown="1">
 
-<img id="what" alt="A traveling wave" title="a traveling wave" class="img-fluid w-25 float-end"  src="/img/traveling_wave.png">
+<img id="what" alt="A traveling wave" title="a traveling wave" class="img-fluid w-25 float-end"  src="/img/traveling_wave.png" width="300" height="221">
 
 Traveling-wave reactors (TWRs) are advanced nuclear reactors that are capable of eventually running
 &quot;forever&quot; given only depleted uranium fuel. The concept is similar to a candle: given a

@@ -119,8 +119,8 @@ _[The 2008 version of this calc is here](/assets/waste_per_person.pdf) for poste
 <figure>
 <a href="/img/sodacans.png">
 <img class="img-fluid w-100" src="/img/sodacans.png" 
-{% imagesize /img/sodacans.png:props %}  
-alt="A soda can of nuclear waste"></a>
+  
+alt="A soda can of nuclear waste" width="442" height="843"></a>
 <figcaption markdown="1" class="figure-caption">Each person would make 1 soda can of waste per lifetime.
 </figcaption>
 </figure>

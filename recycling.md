@@ -15,9 +15,8 @@ byline: true
 <div class="row">
 <div id="recycling" class="col-12 col-xl-10" markdown="1">
 
-<img class="img-fluid float-end w-25" src="/img/atomic-recycling.png" {%
-imagesize /img/atomic-recycling.png:props %} alt="Recycle symbol with atom
-inside it" >
+<img class="img-fluid float-end w-25" src="/img/atomic-recycling.png"  alt="Recycle symbol with atom
+inside it" width="776" height="723">
 
 Nuclear waste is recyclable. Once reactor fuel (uranium or thorium) is used in a
 reactor, it can be treated and put into another reactor as fuel.
@@ -31,8 +30,7 @@ be changed into fissile nuclides in a reactor, but cannot sustain a chain
 reaction on their own. Natural fuel forms are shown below.
 
 <img class="img-fluid mx-auto d-block w-100" src="/img/fuelcycle-natural.svg"
-alt="Diagram showing natural Uranium and natural thorium isotopic composition"
-{% imagesize /img/fuelcycle-natural.svg:props %} >
+alt="Diagram showing natural Uranium and natural thorium isotopic composition" width="504" height="288">
 
 Because it contains some fissile material naturally, it is possible to build a
 few kinds of nuclear reactors directly fueled with natural uranium. The first
@@ -47,8 +45,7 @@ following figure shows fuel forms enabled by enrichment.
 <img class="img-fluid mx-auto d-block w-100" src="/img/fuelcycle-enrich.svg"
 alt="Diagram showing a number of different isotopic compositions that can be
 made in a uranium enrichment plant, including low-enriched uranium,
-highly-enriched uranium, and thorium mixed with enriched uranium." {% imagesize
-/img/fuelcycle-enrich.svg:props %} >
+highly-enriched uranium, and thorium mixed with enriched uranium." width="576" height="504">
 
 Once the neutron chain reaction begins in a reactor, a number of key things happen
 to the atoms:
@@ -78,7 +75,7 @@ absorbs a neutron to become fissile Uranium-233.
 image of U-238 becoming Pu-239 via neutron absorption and two beta-decays and
 Th-232 becoming U-233" alt="An image of U-238 becoming Pu-239 via neutron
 absorption and two beta-decays. Also Thorium-232 becoming Uranium-233 via
-breeding." {% imagesize /img/breeding.svg:props %} >
+breeding." width="563" height="561">
 
 The fissile atoms left over in the used fuel (red in the figure below) are what
 can be recycled. How many fissile atoms are in the used fuel depends strongly on
@@ -88,7 +85,7 @@ they started with!
 
 <img class="img-fluid mx-auto d-block w-100" src="/img/fuelcycle-irradiated.svg"
 alt="Diagram showing the isotopic composition of used nuclear fuel after being
-irradiated in a reactor." {% imagesize /img/fuelcycle-irradiated.svg:props %} >
+irradiated in a reactor." width="576" height="576">
 
 All reactors have some fissile material left over when the fuel is discharged.
 If you pull this material out and put it into a _reprocessing plant_ you can
@@ -144,7 +141,7 @@ eta is sufficiently higher than 2.0, you can make a breeder reactor. Thus, the o
 <img class="img-fluid mx-auto d-block w-100" src="/img/eta_good.svg" alt="A plot of eta,
 the number of neutrons released per absorption in the fuel for fissile nuclides
 U-233, Pu-239, and U-235. This shows how to make a breeder reactor."
-title="A plot of eta vs. incident neutron energy" {% imagesize /img/eta_good.svg:props %} >
+title="A plot of eta vs. incident neutron energy" width="720" height="576">
 
 Both of these configurations have sufficient excess neutrons to allow you to pack in lots of
 fertile material while still sustaining a nuclear chain reaction. The more fertile
@@ -165,7 +162,7 @@ using [advanced deep-burn fuels]({% link twr.md %}).
 
 <img class="img-fluid mx-auto d-block w-100" src="/img/breeding-vs-recycling.svg" alt="Diagram showing
 examples of reactors that recycle vs. not recycle compared to breed vs. not
-breed." {% imagesize /img/breeding-vs-recycling.svg:props %} >
+breed." width="169" height="146">
 
 ## Challenges in Recycling Nuclear Waste
 
@@ -184,8 +181,7 @@ but this gives a rough understanding of the complexities.
   <a href="/img/reprocessing_flow_chart.jpg">
     <img class="img-fluid mx-auto d-block w-100"
     src="/img/reprocessing_flow_chart_sm.jpg" alt="Complex flow diagram showing around 100
-    different unit operations involved in nuclear reprocessing." {% imagesize
-    /img/reprocessing_flow_chart_sm.jpg:props %}>
+    different unit operations involved in nuclear reprocessing." width="1290" height="893">
   </a>
 <figcaption class="figure-caption">A complex aqueous reprocessing flow chart {%
   cite johnsonFinalReportTask1978 %}.</figcaption>
@@ -212,7 +208,7 @@ fuel cycles range from very simple to fairly complicated. We describe several of
 <!-- Use object here because we want the title tooltiops -->
 <object type="image/svg+xml" data="/img/fuelcycle_once_through.svg" title="A
 picture of a once-through fuel cycle." class="img-fluid w-100"
-{% imagesize /img/fuelcycle_once_through.svg:props %}  
+width="266" height="52"  
 >Browser doesn't support SVG</object>
 <p class="caption"><strong>Figure 1.</strong> A once-through fuel cycle. Hover for more info.</p>
 
@@ -229,7 +225,7 @@ cycles out there that have good sustainability properties though.
 <h3 id="closed">Closed Fuel Cycle</h3>
 <object type="image/svg+xml" data="/img/fuelcycle_recycle.svg" title="A picture of
 a MOX recycle fuel cycle." class="img-fluid w-100"
-{% imagesize /img/fuelcycle_recycle.svg:props %}  
+width="135" height="75"  
 >Browser doesn't support SVG</object>
 <p class="caption"><strong>Figure 2.</strong> A closed fuel cycle. Here nuclear material is recycled. </p>
 Closing the fuel cycle involves recycling the nuclear waste as new fuel. Since the main component of
@@ -248,7 +244,7 @@ the USA does not currently recycle. There are ways to solve these issues.
 
 <h3 id="breeder">Breeder Fuel Cycle</h3>
 <object type="image/svg+xml" data="/img/fuelcycle_breeder.svg" class="img-fluid w-100"
-{% imagesize /img/fuelcycle_breeder.svg:props %}  
+width="269" height="91"  
 >Browser doesn't support SVG</object>
 <p class="caption"><strong>Figure 3.</strong> A closed fuel cycle with breeding.
 More fissile material is created from breeding than is used to make energy.

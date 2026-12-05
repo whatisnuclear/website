@@ -69,7 +69,7 @@ dum=pylab.ylabel('Mass of batteries (kg)')
 dum=pylab.title('Mass of batteries needed for 1 night')
 {% endhighlight %}
 
-<img alt="graph showing mass of batteries needed" src="/img/batteries-at-night1.png">
+<img alt="graph showing mass of batteries needed" src="/img/batteries-at-night1.png" width="382" height="264">
 
 That seems like a lot, but is hard to visualize. Let's look at the plot in terms of volume. It will
 still be huge numbers, but we can visualize it better by stacking the batteries up on a full
@@ -91,7 +91,7 @@ dum=pylab.ylabel('Height stacked on field (m)')
 dum=pylab.title('Size of batteries needed for 1 night')`
 {% endhighlight %}
 
-<img alt="Volume of batteries graph" src="/img/batteries-at-night2.png">
+<img alt="Volume of batteries graph" src="/img/batteries-at-night2.png" width="379" height="264">
 
 So, with modern electric-car Lithium-ion batteries, the football field would have to be stacked 6
 meters (~18 feet) tall to store enough energy for one night from one power plant. The next question
@@ -105,7 +105,7 @@ dum=pylab.ylabel('Cost of batteries (billions $)')
 dum=pylab.title('Cost of batteries needed for 1 night')
 {% endhighlight %}
 
-<img alt="cost of batteries graph" src="/img/batteries-at-night3.png" >
+<img alt="cost of batteries graph" src="/img/batteries-at-night3.png" width="373" height="264">
 
 In all cases, the storage facility adds at least an additional <code>$</code>1 billion to a power
 plant, just based on battery materials alone. Assuming we don't want to build lots of 14 meter tall

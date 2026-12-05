@@ -19,7 +19,7 @@ byline: true
 
 <figure class="figure float-end w-50">
 <a href="/img/hot_cell.jpg"><img class="figure-img img-fluid rounded"
-src="/img/hot_cell.jpg"  alt="Picture of hot cell"></a> 
+src="/img/hot_cell.jpg"  alt="Picture of hot cell" width="800" height="600"></a> 
 <figcaption class="figure-caption">Dealing with radiation is expensive (photo: ANL)</figcaption>
 </figure>
 Generally, nuclear power plants (NPPs) are more expensive **to build** than conventional plants
@@ -76,7 +76,7 @@ energy.
 
 <a href="/img/costs_1961.jpg"><img
 src="/img/costs_1961.jpg"  alt="Construction costs of nuclear reactors up to 1961"
-class="img img-fluid float-end" style="max-width:300px"></a>
+class="img img-fluid float-end" style="max-width:300px" width="757" height="1034"></a>
 After nuclear fission was discovered, humanity engaged in [significant efforts around the
 world to build economical power plants]({% link reactor-history.md %}). This took about 20
 years. Along the way, we experimented with dozens of different coolants, fuels, and
@@ -128,7 +128,7 @@ construction, and operation became more stringent.
 
 <figure> <a href="/img/us-nuclear-regulatory-institutions.jpg"><img src="/img/us-nuclear-regulatory-institutions_sm.jpg"
       alt="Flow map depicting about 15 institutions flowing requirements through the NRC, utility to one nuclear reactor."
-      class="img img-fluid center-block"></a>
+      class="img img-fluid center-block" width="1400" height="908"></a>
   <figcaption>A depiction of requirements flowing from numerous institutions into a US nuclear power plant (<a
       href="https://babel.hathitrust.org/cgi/pt?id=uc1.31210012721534&seq=183">Nuclear Powerplant Standardization,
       1985</a>)</figcaption>
@@ -136,7 +136,7 @@ construction, and operation became more stringent.
 
 <figure> <a href="/img/federal-laws-applicable-to-nuclear.jpg"><img src="/img/federal-laws-applicable-to-nuclear.jpg"
       alt="Graph showing number of federal laws are applicable to nuclear vs. time. Large vertical spike in 1970s"
-      class="img img-fluid center-block"></a>
+      class="img img-fluid center-block" width="1500" height="1933"></a>
   <figcaption>Very many federal laws were enacted in the 1970s that were applicable to nuclear plants, and everything else (<a
       href="https://babel.hathitrust.org/cgi/pt?id=uc1.31210012721534&seq=181">Nuclear Powerplant Standardization, 
       1985</a>)</figcaption>
@@ -217,7 +217,7 @@ NPP capacity factors would never exceed 60%–65%<sup>1,2</sup>. However, betwee
 
 <figure> <a href="/img/nuclear-capacity-factors-2019.png"><img
 src="/img/nuclear-capacity-factors-2019.png" alt="US nuclear capacity factors through 2019"
-class="img img-fluid center-block" ></a> <figcaption>The capacity factors of the US
+class="img img-fluid center-block" width="1100" height="700"></a> <figcaption>The capacity factors of the US
 nuclear fleet has risen amazingly since the 1970s</figcaption> </figure>
 
 With the plants producing power more of the time, electricity sales revenue went up
@@ -228,7 +228,7 @@ flattened out the nuclear growth curve.
 
 <figure> <a href="/img/pris-rx-vs-time.png"><img
 src="/img/pris-rx-vs-time.png" alt="Nuclear capacity vs. time from IAEA"
-class="img img-fluid center-block" ></a> <figcaption>Total capacity of nuclear power
+class="img img-fluid center-block" width="1021" height="567"></a> <figcaption>Total capacity of nuclear power
 in different world regions. Between 1975 and 1988 the world added 250 GW of 
 carbon-free nuclear capacity. That's 20 GW/year! (from <a
 href="https://www.iaea.org/resources/databases/power-reactor-information-system-pris">IAEA PRIS</a>)</figcaption> </figure>
@@ -279,7 +279,7 @@ American fracked gas is now influencing the world energy markets.
 
 <figure> <a href="/img/us_primary_energy.png"><img
 src="/img/us_primary_energy.png" alt="US primary energy vs. time graph from EIA"
-class="img img-fluid center-block" ></a> <figcaption>Coal is reducing and largely being replaced by fracked natural gas (Source: <a href="https://www.eia.gov/energyexplained/us-energy-facts/">US EIA</a>)</figcaption> </figure>
+class="img img-fluid center-block" width="1200" height="780"></a> <figcaption>Coal is reducing and largely being replaced by fracked natural gas (Source: <a href="https://www.eia.gov/energyexplained/us-energy-facts/">US EIA</a>)</figcaption> </figure>
 
 Nuclear plants do not benefit from the new access to cheap fracked fuel and experience
 this as a reduction in electricity sales revenue. Thus, the nuclear industry must reduce
@@ -336,7 +336,7 @@ different reactor models.
 
   <figure> <a href="/img/PWR_construction_kudankulm_lg.jpg"><img
 src="/img/PWR_construction_kudankulm_lg.jpg" alt="Nuclear plant under construction"
-class="img img-fluid center-block" ></a> <figcaption>PWR Under construction in India
+class="img img-fluid center-block" width="2048" height="1157"></a> <figcaption>PWR Under construction in India
 (Credit <a href="https://www.flickr.com/photos/iaea_imagebank/3441138290">IAEA CC
 BY-SA-2.0</a>)</figcaption> </figure>
 
@@ -505,14 +505,14 @@ documents.
 <figure>
 <a href="/img/OPS_SER_1981.jpg"><img class="img-fluid"
 src="/img/OPS_SER_1981.jpg"  alt="Safety Evaluation Report for Offshore Power Systems
-floating nuclear power plants"></a> 
+floating nuclear power plants" width="578" height="728"></a> 
 <figcaption><p>A SER from OPS's first 8 plants</p></figcaption>
 </figure>
 </div>
 <div class="col-md-6">
 <figure>
 <a href="/img/ops-shielding.jpg"><img class="img-fluid"
-src="/img/ops-shielding.jpg"  alt="OPS Shielding graphic "></a> 
+src="/img/ops-shielding.jpg"  alt="OPS Shielding graphic " width="848" height="538"></a> 
 <figcaption><p>A graphic showing one of the assembly line steps of a gigantic PWR</p></figcaption>
 </figure>
 </div>

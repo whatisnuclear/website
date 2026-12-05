@@ -13,7 +13,7 @@ image: /img/k_27_sub.jpg
 
 <figure class="figure float-end w-25">
 <a href="/img/k_27_sub.jpg"><img class="figure-img img-fluid rounded"
-src="/img/k_27_sub.jpg"  alt=""></a> 
+src="/img/k_27_sub.jpg"  alt="" width="2048" height="1330"></a> 
 <figcaption class="figure-caption">The K-27 Project 625 November class submarine</figcaption>
 </figure>
 

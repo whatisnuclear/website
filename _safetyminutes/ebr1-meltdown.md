@@ -12,7 +12,7 @@ image: /img/ebr_1_melt.jpg
 <div class="col-md-8" markdown="1">
 <figure class="figure float-end w-25">
 <a href="/img/ebr_1_melt.jpg"><img class="figure-img img-fluid rounded"
-src="/img/ebr_1_melt.jpg"  alt="Picture of the melted nuclear core of the Experimental Breeder Reactor-1"></a> 
+src="/img/ebr_1_melt.jpg"  alt="Picture of the melted nuclear core of the Experimental Breeder Reactor-1" width="468" height="739"></a> 
 <figcaption class="figure-caption">The lower half of the melted EBR-1 core. (From [3])</figcaption>
 </figure>
 

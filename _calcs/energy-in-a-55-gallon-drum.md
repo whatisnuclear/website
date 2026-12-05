@@ -59,8 +59,8 @@ more energy would have been extracted per volume.
 
 <a href="/img/one-drum-text.jpg">
 <img class="img-fluid rounded" src="/img/one-drum-text.jpg" 
-{% imagesize /img/one-drum-text.jpg:props %}  
-alt="A barrel in front of 60,000 houses"></a>
+  
+alt="A barrel in front of 60,000 houses" width="1600" height="900"></a>
 
 <figure>
 <div class="ratio ratio-16x9">

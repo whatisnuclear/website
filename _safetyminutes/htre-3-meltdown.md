@@ -16,7 +16,7 @@ image: /img/htre-3-melted-fuel_sm.jpg
 <a href="/img/htre-3.jpg">
 <img class="figure-img img-fluid rounded" src="/img/htre-3.jpg"
 alt="The Heat Transfer Reactor Experiment (HTRE) 3, an experimental nuclear reactor
-built in Idaho to understand the prospects of nuclear-power flight."> 
+built in Idaho to understand the prospects of nuclear-power flight." width="707" height="929"> 
 </a> 
 <figcaption class="figure-caption">
 The Heat Transfer Reactor Experiment (HTRE) 3, an experimental nuclear reactor
@@ -46,7 +46,7 @@ HTRE-1, and HTRE-3 was built separately.
 <figure class="figure float-end w-50">
 <a href="/img/htre-excursion-trace.jpg">
 <img class="figure-img img-fluid rounded" src="/img/htre-excursion-trace_sm.jpg"
-alt="Log-flux, period, and linear-flux traces during the HTRE-3 nuclear excursion"> 
+alt="Log-flux, period, and linear-flux traces during the HTRE-3 nuclear excursion" width="1714" height="1300"> 
 </a> 
 <figcaption class="figure-caption">
 Log-flux, period, and linear-flux traces during the HTRE-3 nuclear excursion [1]
@@ -56,7 +56,7 @@ Log-flux, period, and linear-flux traces during the HTRE-3 nuclear excursion [1]
 <figure class="figure float-end w-50">
 <a href="/img/htre-3-melted-fuel.jpg">
 <img class="figure-img img-fluid rounded" src="/img/htre-3-melted-fuel_sm.jpg"
-alt="Melted fuel from the HTRE-3"> 
+alt="Melted fuel from the HTRE-3" width="450" height="450"> 
 </a> 
 <figcaption class="figure-caption">
 Melted fuel from the HTRE-3 [1]
@@ -101,7 +101,7 @@ had been brought over from the previous HTRE-3 without appropriate adjustments
 <figure class="figure float-end w-50">
 <a href="/img/HTRE-2.jpg">
 <img class="figure-img img-fluid rounded" src="/img/HTRE-2.jpg"
-alt="The HTRE-2 sitting in the parking lot of the EBR-1 museum. The HTRE-3 can be partially seen behind it, on the left."> 
+alt="The HTRE-2 sitting in the parking lot of the EBR-1 museum. The HTRE-3 can be partially seen behind it, on the left." width="1200" height="900"> 
 </a> 
 <figcaption class="figure-caption">
 The HTRE-2 sitting in the parking lot of the EBR-1 museum in Idaho. The HTRE-3 can be partially seen behind it, on the left.

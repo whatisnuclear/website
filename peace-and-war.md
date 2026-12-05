@@ -20,7 +20,7 @@ image: /img/castle-bravo-if-on-dc.png
 <figure>
 <img src="/img/atoms-for-peace-and-war-cover.jpg" alt="Cover of the book Atoms
 for Peace and War by Hewlett and Holl" class="img img-fluid center-block
-float-end w-25 rounded" >
+float-end w-25 rounded" width="698" height="835">
 </figure>
 
 The [freely downloadable
@@ -51,7 +51,7 @@ were now higher than ever.
   <figure>
   <img src="/img/atoms-for-peace-and-war-toc.png" alt="A picture of the table of
   contents of the book Atoms for Peace and War by Hewlett and Holl" class="img
-  img-fluid center-block" >
+  img-fluid center-block" width="714" height="562">
   </figure>
 
 </div>
@@ -141,7 +141,7 @@ recommended](https://archive.org/details/AMEMORANDUMOFTHEPANELOFCONSULTANTSONDIS
 and the arms race were.
 
   <figure>
-  <img src="/img/atoms-peace-candor.jpg" alt="Excerpt from disarmament report suggesting to scare the hell out of Americans about nuclear war" class="img img-fluid center-block " >
+  <img src="/img/atoms-peace-candor.jpg" alt="Excerpt from disarmament report suggesting to scare the hell out of Americans about nuclear war" class="img img-fluid center-block " width="998" height="821">
   </figure>
 
 Eisenhower was taken by the suggestion to be more candid with Americans and the world
@@ -228,7 +228,7 @@ fallout clouds thousands of miles long.
 > large areas and threaten life over thousands of square miles.
 
   <figure>
-  <img src="/img/castle-bravo-if-on-dc.png" alt="Castle Bravo fallout pattern superimposed on the easter USA" class="img img-fluid center-block" >
+  <img src="/img/castle-bravo-if-on-dc.png" alt="Castle Bravo fallout pattern superimposed on the easter USA" class="img img-fluid center-block" width="753" height="803">
   </figure>
 
 182 On March 31, 1954, Strauss told the world that the bomb could take out any city, even
@@ -520,7 +520,7 @@ approved, partially to blunt the charge by the rural cooperatives that the AEC w
 favoring big private utilities.
 
   <figure>
-  <img src="/img/hallam.jpg" alt="Hallam Reactor" class="img img-fluid center-block" >
+  <img src="/img/hallam.jpg" alt="Hallam Reactor" class="img img-fluid center-block" width="640" height="424">
 <figcaption>The Hallam sodium-graphite reactor only operated for like a year</figcaption>
   </figure>
 
@@ -718,7 +718,7 @@ international bellwether of american scientific preeminence.
 nuclear weaponry.
 
   <figure>
-  <img src="/img/OnTheBeach.jpg" alt="On the Beach Cover" class="img img-fluid center-block float-end w-50 p-2" >
+  <img src="/img/OnTheBeach.jpg" alt="On the Beach Cover" class="img img-fluid center-block float-end w-50 p-2" width="257" height="387">
   </figure>
 
 452 In 1957, Shute published [On the
@@ -794,7 +794,7 @@ Rickover listed the ways it was different from a Naval system but didn't find an
 major design flaws.
 
   <figure>
-  <img src="/img/NSsavannah-1962.jpg" alt="The NS Savannah passing under the Golden Gate bridge" class="img img-fluid center-block " >
+  <img src="/img/NSsavannah-1962.jpg" alt="The NS Savannah passing under the Golden Gate bridge" class="img img-fluid center-block " width="1455" height="1198">
 <figcaption>The NS Savannah sails under the Golden Gate bridge</figcaption>
   </figure>
 
@@ -807,11 +807,11 @@ Breeder reactors were expected to be needed in 50 years. Therefore, they were no
 high priority.
 
   <figure>
-  <img src="/img/aec-plan-1.png" alt="Planned reactors 1" class="img img-fluid center-block " >
+  <img src="/img/aec-plan-1.png" alt="Planned reactors 1" class="img img-fluid center-block " width="620" height="977">
   </figure>
 
   <figure>
-  <img src="/img/aec-plan-2.png" alt="Planned reactors 2" class="img img-fluid center-block " >
+  <img src="/img/aec-plan-2.png" alt="Planned reactors 2" class="img img-fluid center-block " width="623" height="745">
   <figcaption>The AEC reactor plan as of 1960. The focus was on economics.</figcaption>
   </figure>
 
@@ -844,7 +844,7 @@ They didn't command the attention of McCone, York, Kistiakowsky, or the presiden
 ML-1 barely mentioned, Plus a small BWR? What's that?
 
   <figure>
-  <img src="/img/ml1.jpg" alt="A mockup of the ML-1 reactor" class="img img-fluid center-block" >
+  <img src="/img/ml1.jpg" alt="A mockup of the ML-1 reactor" class="img img-fluid center-block" width="1447" height="1198">
 <figcaption>A mock-up of the ML-1 microreactor for military purposes</figcaption>
   </figure>
 
@@ -858,7 +858,7 @@ Verne-level adventures. The Triton circumnavigated the earth without surfacing
 and peaceful nuclear explosions
 
   <figure>
-  <img src="/img/plowshare.jpg" alt="From TID-3522. Project Rulison" class="img img-fluid center-block " >
+  <img src="/img/plowshare.jpg" alt="From TID-3522. Project Rulison" class="img img-fluid center-block " width="792" height="916">
 <figcaption>Some fracking for gas with nuclear explosives. From TID-3522. Project
 Rulison</figcaption>
   </figure>

@@ -30,7 +30,7 @@ image: /img/wtr-carwash_sm.jpg
   * Fuel elements made of 3 concentric rings
   </div>
   <div class="col-6">
-    <img src="/img/westinghouse-test-reactor.jpg" alt="Westinghouse Test Reactor site">
+    <img src="/img/westinghouse-test-reactor.jpg" alt="Westinghouse Test Reactor site" width="2464" height="1649">
     {% cite tardiffASPECTSWTRSL11962 %}
   </div>
 </div>
@@ -52,7 +52,7 @@ image: /img/wtr-carwash_sm.jpg
   * Personnel scramed and secured the plant and evacuated the area
   </div>
   <div class="col-6">
-    <img src="/img/wtr-core.jpg" alt="Westinghouse Test Reactor core">
+    <img src="/img/wtr-core.jpg" alt="Westinghouse Test Reactor core" width="1648" height="1732">
   </div>
 </div>
 </section>
@@ -69,7 +69,7 @@ image: /img/wtr-carwash_sm.jpg
   * Coolant voiding around it explains the power reduction
   </div>
   <div class="col-6">
-    <img src="/img/wtr-carwash.jpg" alt="Westinghouse Test Reactor opened up and cleaned">
+    <img src="/img/wtr-carwash.jpg" alt="Westinghouse Test Reactor opened up and cleaned" width="2143" height="1714">
   </div>
 </div>
 </section>
@@ -100,7 +100,7 @@ image: /img/wtr-carwash_sm.jpg
 
   </div>
   <div class="col-6">
-    <img src="/img/wtr-bonding-fail.jpg" alt="Failed fuel from the WTR">
+    <img src="/img/wtr-bonding-fail.jpg" alt="Failed fuel from the WTR" width="1285" height="670">
   </div>
 </div>
 </section>

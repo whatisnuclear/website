@@ -32,7 +32,7 @@ have an exothermic fusion reaction, which releases energy. If you split heavy at
 energy in exothermic fission reactions. You could probably argue that the fate of the universe is
 just a big chunk of iron floating around. But until then, we have to make energy. Read on.
 
-<p><img src="/img/avgbe.jpg" alt="Average binding energy per nucleon" title="Average binding energy per nucleon"></p>
+<p><img src="/img/avgbe.jpg" alt="Average binding energy per nucleon" title="Average binding energy per nucleon" width="420" height="334"></p>
 
 If it actually takes energy to create atoms above iron, why are there any up there anyway? The
 answer is that they were created in supernova explosions, where an incredible number of neutrons

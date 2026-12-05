@@ -45,9 +45,9 @@ known as fission products.
 <figure>
 <a href="/img/fission-chain-reaction-optsvg.svg">
 <img class="img-fluid w-100" src="/img/fission-chain-reaction-optsvg.svg" 
-{% imagesize /img/fission-chain-reaction-optsvg.svg:props %}  
+  
 alt="A nuclear chain reaction showing a fuel nucleus splitting into 2 fission products and
-3 neutrons."></a>
+3 neutrons." width="996" height="361"></a>
 <figcaption class="figure-caption">The fission process of a single atomic
 nucleus. Note that Krypton and Cesium are two possible fission products, but
 many other pairs of elements also occur.</figcaption>
@@ -65,7 +65,7 @@ billions of atoms split. You basically get a huge variety of elements, shown bel
 
 <figure>
 <img class="img-fluid" src="/img/fission-product-yields-u235-thermal-endf71-900.png"
-{% imagesize /img/fission-product-yields-u235-thermal-endf71-900.png:props %}  
+  
 alt="A periodic table of the elements highlighting the ones that can emerge as fission
 products." width="900" height="428"> <figcaption class="figure-caption">The fission products include radioactive <a href="{% link
 isotopes.md %}">isotopes</a> of the elements shown here. Color is proportional to the log
@@ -84,8 +84,8 @@ basically has the consistency of a teacup. Commercial nuclear waste is not green
 <figure>
 <a href="/img/uranium-pellet-lg.jpg">
 <img class="img-fluid" src="/img/uranium-pellet-sm.jpg"
-{% imagesize /img/uranium-pellet-sm.jpg:props %} 
-alt="A nuclear fuel pellet before being put in a reactor"></a>
+ 
+alt="A nuclear fuel pellet before being put in a reactor" width="799" height="521"></a>
 <figcaption class="figure-caption">This is what nuclear fuel looks like before it is used. Before the atoms split,
 it is only slightly radioactive and can be handled with a glove. After fission occurs, it
 is hazardously radioactive and cannot be handled without shielding. (<a
@@ -107,7 +107,7 @@ most toxic waste, nuclear waste becomes less toxic with time.
 
 <figure> <a href="/img/fission-energy.svg"><img
 src="/img/fission-energy.svg"
-{% imagesize /img/fission-energy.svg:props %} alt="Fission energy bar graph showing afterglow heat"
+ alt="Fission energy bar graph showing afterglow heat"
 class="img img-fluid center-block" width="576" height="360"></a>
 
 <figcaption class="figure-caption" markdown="1">
@@ -131,9 +131,9 @@ moment. Still, it does not transform from hazardous to benign for thousands of y
 <figure>
 <a href="/img/ingestion-radiotoxicity-nuclear-waste.png"><img
 src="/img/ingestion-radiotoxicity-nuclear-waste.png" 
-{% imagesize /img/ingestion-radiotoxicity-nuclear-waste.png:props %} 
+ 
 alt="Graph showing radiotoxicity of
-nuclear waste decaying over time" class="img img-fluid center-block"></a>
+nuclear waste decaying over time" class="img img-fluid center-block" width="998" height="817"></a>
 <figcaption class="figure-caption">How dangerous nuclear waste is to eat as a function of time compared to eating
 natural uranium ore (dotted line). The various curves show that the toxicity decreases
 faster if you recycle the waste and burn the very long-lived radionuclides as
@@ -166,7 +166,7 @@ Don't miss [this great XKCD "what if" scenario](https://what-if.xkcd.com/29/) as
 
 <figure>
 <a href="/img/spent-fuel-pool.jpg">
-<img class="img-fluid" src="/img/spent-fuel-pool-sm.jpg" {% imagesize /img/spent-fuel-pool-sm.jpg:props %} 
+<img class="img-fluid" src="/img/spent-fuel-pool-sm.jpg"  
 alt="A spent fuel pool" width="614" height="427">
 </a>
 <figcaption class="figure-caption">The spent fuel pool at a nuclear power plant. <a
@@ -181,7 +181,7 @@ several spent fuel assemblies each.
 <!--
 <figure>
 <a href="/img/dry-casks.jpg">
-<img class="img-fluid" src="/img/dry-casks-sm.jpg" alt="Dry cask nuclear fuel storage">
+<img class="img-fluid" src="/img/dry-casks-sm.jpg" alt="Dry cask nuclear fuel storage" width="862" height="601">
 </a>
 <figcaption class="figure-caption">Nuclear waste in a dry cask storage facility. <a
 href="https://www.flickr.com/photos/nrcgov/36801710635/">Photo by the NRC</a>
@@ -190,7 +190,7 @@ href="https://www.flickr.com/photos/nrcgov/36801710635/">Photo by the NRC</a>
 -->
 <figure>
 <a href="/img/paris-at-dry-cask.jpg">
-<img class="img-fluid" src="/img/paris-at-dry-cask.jpg" {% imagesize /img/paris-at-dry-cask.jpg:props %}
+<img class="img-fluid" src="/img/paris-at-dry-cask.jpg" 
 alt="Dry cask nuclear fuel storage" width="1024" height="682">
 </a>
 <figcaption class="figure-caption">
@@ -249,7 +249,7 @@ project suffered what can only be called a political death.
 
 <figure>
 <a href="/img/yucca-nrc-large.jpg">
-<img class="img-fluid" src="/img/yucca-nrc-sm.jpg" {% imagesize /img/yucca-nrc-sm.jpg:props %} alt="Yucca Mountain nuclear waste
+<img class="img-fluid" src="/img/yucca-nrc-sm.jpg"  alt="Yucca Mountain nuclear waste
 repository" width="799" height="633">
 </a>
 <figcaption class="figure-caption">Yucca Mountain nuclear waste repository under construction <a
@@ -263,7 +263,7 @@ nuclear waste rather than civilian, but many of the challenges are related.
 
 <figure>
 <a href="/img/wipp-nrc-lg.jpg">
-<img class="img-fluid" src="/img/wipp-nrc-sm.jpg" {% imagesize /img/wipp-nrc-sm.jpg:props %}
+<img class="img-fluid" src="/img/wipp-nrc-sm.jpg" 
 alt="WIPP nuclear waste
 repository" width="800" height="531">
 </a>
@@ -293,7 +293,7 @@ biosphere for extra time.
 
 <figure>
 <a href="/img/deep-borehole.jpg">
-<img class="img-fluid" src="/img/deep-borehole.jpg" {% imagesize /img/deep-borehole.jpg:props %}
+<img class="img-fluid" src="/img/deep-borehole.jpg" 
 alt="A deep borehole" width="1045" height="715">
 </a>
 <figcaption class="figure-caption">A deep borehole <a
@@ -417,7 +417,7 @@ density of the atom.
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-<div class="float-end"> <img class="img-thumbnail" src="/img/fuel_assembly.jpg" {% imagesize /img/fuel_assembly.jpg:props %}
+<div class="float-end"> <img class="img-thumbnail" src="/img/fuel_assembly.jpg" 
 alt="A chopped
 section of a spent fuel (nuclear waste) assembly (this particular one is actually a
 mock-up)" title="The top of a fuel assembly (this particular one is actually a mock-up)" width="240" height="343"></div>
@@ -438,7 +438,7 @@ fissionable in fast reactors and can thus be used as fuel! This still would leav
 the **fission products**. The decay of each nuclide vs. time is shown below.
 
 <div class="img-thumbnail">
-<a href="/img/waste-curies-long.gif"><img src="/img/waste-curies-long-small.gif" {% imagesize /img/waste-curies-long-small.gif:props %}
+<a href="/img/waste-curies-long.gif"><img src="/img/waste-curies-long-small.gif" 
 alt="Components of decay heat vs. time" width="361" height="310"></a>
 <div class="figcaption">
 A chart of the activity of all the radioactive

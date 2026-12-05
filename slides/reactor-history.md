@@ -11,7 +11,7 @@ sitemap: false
   <h2 id="pres-title">{{page.title}}</h2>
   <img src="/img/reactor_web.svg" class="img-fluid w-25 " alt="An icon of a
   nuclear reactor with an atom symbol on a cooling tower and a lightning bolt on
-  the reactor." {% imagesize img/reactor_web.svg:props %}>
+  the reactor." width="459" height="457">
   <p id="presenter-c" class="frontmatter small">
     Presented by: <span id="presenter"></span>
   </p>

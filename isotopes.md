@@ -17,12 +17,12 @@ the nucleus. All isotopes of a particular element act chemically-identically to 
 shows the periodic table of the elements. Each element listed has many (between 2 and 20+) isotopes.
 
 <div class="thumbnail">        
-<img class="img-fluid" src="/img/periodic_table_of_elements.png" alt="Periodic table of elements (from wikipedia)" title="Periodic table of the elements (from wikipedia.org)">
+<img class="img-fluid" src="/img/periodic_table_of_elements.png" alt="Periodic table of elements (from wikipedia)" title="Periodic table of the elements (from wikipedia.org)" width="790" height="449">
 <p><strong>Figure 1.</strong> The Periodic Table of the Elements</p>
 </div>
 <p>The arrow points to Iron (Fe), which has a few isotopes shown in Figure 2. </p>
 <div class="thumbnail">        
-<img class="img-fluid" src="/img/isotopes-iron-opt.svg" alt="Isotopes of Iron" title="A few isotopes of Iron">
+<img class="img-fluid" src="/img/isotopes-iron-opt.svg" alt="Isotopes of Iron" title="A few isotopes of Iron" width="173" height="130">
 <p><strong>Figure 2.</strong>The isotopes of Iron</p>
 </div>
 
@@ -30,7 +30,7 @@ Make sense? Great. One particularly relevant set of isotopes acting chemically s
 neutronically different are those of the element Uranium, shown below in Figure 3.
 
 <div class="thumbnail">        
-<img class="img-fluid" src="/img/isotopes-uranium-opt.svg" alt="Isotopes of Uranium" title="A few isotopes of Uranium">
+<img class="img-fluid" src="/img/isotopes-uranium-opt.svg" alt="Isotopes of Uranium" title="A few isotopes of Uranium" width="190" height="129">
 <p><strong>Figure 3.</strong>The isotopes of Uranium</p>
 </div>
 
@@ -56,7 +56,7 @@ material with which to make nuclear weapons. Countries that want to have their o
 manufacturing capabilities argue that they need enrichment plants, but opponents argue that they are
 just looking to produce nuclear weapons.
 
-<p><img class="img-fluid" src="/img/enrichment.png" alt="Pie charts of different uranium enrichments" title="Pie charts of different uranium enrichments"></p>
+<p><img class="img-fluid" src="/img/enrichment.png" alt="Pie charts of different uranium enrichments" title="Pie charts of different uranium enrichments" width="834" height="284"></p>
 
 <hr>
 ## Grammar alert: Isotopes vs. Nuclides
