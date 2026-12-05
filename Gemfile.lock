@@ -39,7 +39,6 @@ GEM
       http_parser.rb (~> 0)
     eventmachine (1.2.7)
     exifr (1.5.1)
-    fastimage (2.4.3)
     ffi (1.17.4-x86_64-linux-gnu)
     forwardable (1.4.0)
     forwardable-extended (2.6.0)
@@ -72,9 +71,6 @@ GEM
       exifr (~> 1.3)
     jekyll-feed (0.18.0)
       jekyll (>= 3.7, < 5.0)
-    jekyll-image-size (1.2.1)
-      fastimage (>= 1.8)
-      jekyll (>= 3.7)
     jekyll-sass-converter (3.1.0)
       sass-embedded (~> 1.75)
     jekyll-scholar (7.3.0)
@@ -139,7 +135,6 @@ DEPENDENCIES
   jekyll (~> 4.4)
   jekyll-exif-data
   jekyll-feed (~> 0.6)
-  jekyll-image-size (~> 1.2)
   jekyll-scholar
   jekyll-sitemap
   jekyll-time-to-read

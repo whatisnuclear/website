@@ -4,7 +4,6 @@ group :jekyll_plugins do
   gem "jekyll-feed", "~> 0.6"
   gem "jekyll-sitemap"
   gem "jekyll-time-to-read"
-  gem "jekyll-image-size", "~> 1.2"
   gem "jekyll-exif-data"
   gem "jekyll-scholar"
 end
