@@ -145,7 +145,7 @@ them here. Behold!
           data-echo="/img/1986.5.14092.1_crop_sm.jpg"
           src="/img/blank.png"
           class="img-fluid"
-          alt="The N.S. Savannah nuclear powered cargo ship in Elliot Bay by the Space Needle, Seattle, visiting the World's Fair in 1962">
+          alt="The N.S. Savannah nuclear powered cargo ship in Elliot Bay by the Space Needle, Seattle, visiting the World's Fair in 1962" width="1656" height="1248">
       </a>
       <figcaption>
       The N.S. Savannah in Elliot Bay by the Space
@@ -164,7 +164,7 @@ them here. Behold!
           data-echo="/img/1986.5.14093.1_sm.jpg"
           class="img-fluid"
           src="/img/blank.png"
-          alt="The N.S. Savannah nuclear powered cargo ship in Seattle at the 1962 World's fair pulling into the pier with a band playing.">
+          alt="The N.S. Savannah nuclear powered cargo ship in Seattle at the 1962 World's fair pulling into the pier with a band playing." width="1882" height="1876">
       </a>
       <figcaption>
       The N.S. Savannah nuclear powered cargo ship in Seattle at the 1962 World's fair pulling into the pier with a band playing.

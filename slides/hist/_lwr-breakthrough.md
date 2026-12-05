@@ -19,7 +19,7 @@
     <img src="/img/blank.png"
       title="BWR history timeline"
       data-src="/img/BWR_development_history.jpg"
-     alt="BWR development pathways (from ORSORT)">
+     alt="BWR development pathways (from ORSORT)" width="918" height="701">
     <p class="small">
       BWR dev pathways (<a href="https://babel.hathitrust.org/cgi/pt?id=umn.31951d038020861&view=1up&seq=33"
         >from ORSORT</a
@@ -30,7 +30,7 @@
     <img src="/img/blank.png"
       title="Key to Dresden"
       data-src="/img/vids/dresden/dresden-12.jpg"
-     alt="The key to Dresden">
+     alt="The key to Dresden" width="2048" height="1556">
     <p class="small"> The key to Dresden </p>   
       </div>
     </div>
@@ -43,7 +43,7 @@
       <div class="col-6">
     <img src="/img/blank.png"
       data-src="/img-slide/seawolf.jpg"
-     alt="The Seawolf conversion from sodium to PWR">
+     alt="The Seawolf conversion from sodium to PWR" width="1500" height="1170">
       </div> 
    
       <div class="col-6">
@@ -67,7 +67,7 @@
       <div class="col-6">
     <img src="/img/blank.png"
       data-src="/img-slide/UNGG.jpg"
-     alt="Saint-Laurent Nuclear Power Plant (CC-BY-SA Clicgauche)">
+     alt="Saint-Laurent Nuclear Power Plant (CC-BY-SA Clicgauche)" width="1501" height="1126">
     <p class="small">
       Saint-Laurent Nuclear Power Plant (<a href="https://en.wikipedia.org/wiki/UNGG_reactor#/media/File:A1_A2_saint_laurent.JPG"
         >CC-BY-SA Clicgauche</a
@@ -77,7 +77,7 @@
       <div class="col-6">
     <img src="/img/blank.png"
       data-src="/img-slide/gravelines.jpg"
-     alt="Gravelines PWRs in France">
+     alt="Gravelines PWRs in France" width="3500" height="2556">
 
     <p class="small">Gravelines PWRs in France (AREVA image)</p>
       </div>
@@ -92,7 +92,7 @@
       <div class="col-6">
     <img src="/img/blank.png"
       data-src="/img-slide/rbmk.jpg"
-     alt="Smolensk NPP (CC-BY-SA Originaldatei)">
+     alt="Smolensk NPP (CC-BY-SA Originaldatei)" width="2820" height="1464">
     <p class="small">
       Smolensk NPP (<a href="https://commons.wikimedia.org/wiki/File:Smolensk_Nuclear_Power_Plant.jpg"
         >CC-BY-SA Originaldatei</a
@@ -102,7 +102,7 @@
       <div class="col-6">
     <img src="/img/blank.png"
       data-src="/img-slide/vver.jpg"
-     alt="Balakovo (CC-BY-SA Seetenky)">
+     alt="Balakovo (CC-BY-SA Seetenky)" width="1280" height="853">
 
     <p class="small">Balakovo (<a href="https://commons.wikimedia.org/wiki/File:BalakovoNPP1.jpg">CC-BY-SA Seetenky</a>)</p>
       </div>
