@@ -25,5 +25,9 @@ module Jekyll
 end
 
 Jekyll::Hooks.register [:pages, :documents], :post_render do |item|
+  # HTML only: other rendered output (the Atom feed, for one) is XML, where
+  # the trailing slash is structural, not decorative.
+  next unless item.output.to_s.lstrip.start_with?("<!") || item.output.to_s.lstrip.start_with?("<html")
+
   item.output = Jekyll::VoidElementSlashes.strip(item.output.to_s)
 end
