@@ -10,7 +10,7 @@ byline: true
 <div class="row">
 <div class="col-md-8" markdown="1">
 
-<div class="float-end"><img class="rounded img-fluid" src="/img/bjohnson.jpg" style="max-width:200px;" alt="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design. " title="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design." /></div>
+<div class="float-end"><img class="rounded img-fluid" src="/img/bjohnson.jpg" style="max-width:200px;" alt="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design. " title="The author, Brian Johnson, is a PRA analyst heavily involved in innovative nuclear reactor design."></div>
 How safe is safe enough? This is a long standing question in the development of
 nuclear reactors.  The defense-in-depth philosophy mandates safety systems that
 are independent, diverse, and redundant.  When using this philosophy of design
@@ -117,7 +117,7 @@ compared to the QHOs.
 <p class="caption"><strong>Table 1.</strong> Occupational and Total Annual Fatality Risks. This
 shows how many people die from various causes per year. Source: Wilson &amp; Crouch, Risk/Benefit
 Analysis, Harvard University Press, 2001.</p>
-<hr/>
+<hr>
 
 Using the results of several PRAs, the NRC has developed subsidiary goals to the QHOs. This allows
 a designer to use a Level 1 or Level 2 PRA, which are less difficult to complete than a Level 3 PRA,
@@ -153,7 +153,7 @@ in load, the system may not have enough capacity to perform the safety function.
 </div>
 </div>
 
-<hr/>
+<hr>
 
 <div class="row">
 <div class="col-md-8" markdown="1">
@@ -176,7 +176,7 @@ in load, the system may not have enough capacity to perform the safety function.
 </div>
 </div>
 
-<hr/>
+<hr>
 
 <div class="row">
 <div class="col-md-8">

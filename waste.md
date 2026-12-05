@@ -47,7 +47,7 @@ known as fission products.
 <img class="img-fluid w-100" src="/img/fission-chain-reaction-optsvg.svg" 
 {% imagesize /img/fission-chain-reaction-optsvg.svg:props %}  
 alt="A nuclear chain reaction showing a fuel nucleus splitting into 2 fission products and
-3 neutrons."/></a>
+3 neutrons."></a>
 <figcaption class="figure-caption">The fission process of a single atomic
 nucleus. Note that Krypton and Cesium are two possible fission products, but
 many other pairs of elements also occur.</figcaption>
@@ -67,7 +67,7 @@ billions of atoms split. You basically get a huge variety of elements, shown bel
 <img class="img-fluid" src="/img/blank.png" data-echo="/img/fission-product-yields-u235-thermal-endf71-900.png"
 {% imagesize /img/fission-product-yields-u235-thermal-endf71-900.png:props %}  
 alt="A periodic table of the elements highlighting the ones that can emerge as fission
-products."/> <figcaption class="figure-caption">The fission products include radioactive <a href="{% link
+products."> <figcaption class="figure-caption">The fission products include radioactive <a href="{% link
 isotopes.md %}">isotopes</a> of the elements shown here. Color is proportional to the log
 of the probability they will show up (U-235 thermal fission from ENDF/VII.1).
 </figcaption>
@@ -85,7 +85,7 @@ basically has the consistency of a teacup. Commercial nuclear waste is not green
 <a href="/img/uranium-pellet-lg.jpg">
 <img class="img-fluid" src="/img/uranium-pellet-sm.jpg"
 {% imagesize /img/uranium-pellet-sm.jpg:props %} 
-alt="A nuclear fuel pellet before being put in a reactor"/></a>
+alt="A nuclear fuel pellet before being put in a reactor"></a>
 <figcaption class="figure-caption">This is what nuclear fuel looks like before it is used. Before the atoms split,
 it is only slightly radioactive and can be handled with a glove. After fission occurs, it
 is hazardously radioactive and cannot be handled without shielding. (<a
@@ -169,7 +169,7 @@ Don't miss [this great XKCD "what if" scenario](https://what-if.xkcd.com/29/) as
 <a href="/img/spent-fuel-pool.jpg">
 <img class="img-fluid" src="/img/blank.png" 
 data-echo="/img/spent-fuel-pool-sm.jpg" {% imagesize /img/spent-fuel-pool-sm.jpg:props %} 
-alt="A spent fuel pool"/>
+alt="A spent fuel pool">
 </a>
 <figcaption class="figure-caption">The spent fuel pool at a nuclear power plant. <a
 href="https://www.flickr.com/photos/nrcgov/14698776453/">Photo by the NRC</a>
@@ -183,7 +183,7 @@ several spent fuel assemblies each.
 <!--
 <figure>
 <a href="/img/dry-casks.jpg">
-<img class="img-fluid" src="/img/dry-casks-sm.jpg" alt="Dry cask nuclear fuel storage"/>
+<img class="img-fluid" src="/img/dry-casks-sm.jpg" alt="Dry cask nuclear fuel storage">
 </a>
 <figcaption class="figure-caption">Nuclear waste in a dry cask storage facility. <a
 href="https://www.flickr.com/photos/nrcgov/36801710635/">Photo by the NRC</a>
@@ -194,7 +194,7 @@ href="https://www.flickr.com/photos/nrcgov/36801710635/">Photo by the NRC</a>
 <a href="/img/paris-at-dry-cask.jpg">
 <img class="img-fluid" src="/img/blank.png" 
 data-echo="/img/paris-at-dry-cask.jpg" {% imagesize /img/paris-at-dry-cask.jpg:props %}
-alt="Dry cask nuclear fuel storage"/>
+alt="Dry cask nuclear fuel storage">
 </a>
 <figcaption class="figure-caption">
 Nuclear waste in a dry cask storage facility at the Palo Verde Nuclear Generating
@@ -254,7 +254,7 @@ project suffered what can only be called a political death.
 <a href="/img/yucca-nrc-large.jpg">
 <img class="img-fluid" src="/img/blank.png" {% imagesize /img/yucca-nrc-sm.jpg:props %} 
 data-echo="/img/yucca-nrc-sm.jpg" alt="Yucca Mountain nuclear waste
-repository"/>
+repository">
 </a>
 <figcaption class="figure-caption">Yucca Mountain nuclear waste repository under construction <a
 href="https://www.flickr.com/photos/nrcgov/14492221880">Photo by the NRC</a>
@@ -270,7 +270,7 @@ nuclear waste rather than civilian, but many of the challenges are related.
 <img class="img-fluid" src="/img/blank.png" 
 data-echo="/img/wipp-nrc-sm.jpg" {% imagesize /img/wipp-nrc-sm.jpg:props %}
 alt="WIPP nuclear waste
-repository"/>
+repository">
 </a>
 <figcaption class="figure-caption">Waste Isolation Pilot Plant (WIPP) salt getting cleared <a
 href="https://www.flickr.com/photos/departmentofenergy/7604695116">Photo by the DOE</a>
@@ -300,7 +300,7 @@ biosphere for extra time.
 <a href="/img/deep-borehole.jpg">
 <img class="img-fluid" src="/img/blank.png" 
 data-echo="/img/deep-borehole.jpg" {% imagesize /img/deep-borehole.jpg:props %}
-alt="A deep borehole"/>
+alt="A deep borehole">
 </a>
 <figcaption class="figure-caption">A deep borehole <a
 href="https://www.osti.gov/servlets/purl/1420819">Courtesy of DOE</a>
@@ -427,8 +427,7 @@ density of the atom.
 data-echo="img/fuel_assembly.jpg" {% imagesize /img/fuel_assembly.jpg:props %}
 alt="A chopped
 section of a spent fuel (nuclear waste) assembly (this particular one is actually a
-mock-up)" title="The top of a fuel assembly (this particular one is actually a mock-up)"
-/></div>
+mock-up)" title="The top of a fuel assembly (this particular one is actually a mock-up)"></div>
 
 <h2 id="composition">
 Composition of nuclear waste

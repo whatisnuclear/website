@@ -9,8 +9,7 @@
       width="178"
       height="238"
       data-src="/img-slide/arrow.png"
-      alt="Down arrow"
-    />
+      alt="Down arrow">
   </section>
 
   <section>
@@ -33,7 +32,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/1986.5.14092.1_crop.jpg" alt="NS Savannah in Seattle, 1962 (MOHAI)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/1986.5.14092.1_crop.jpg" alt="NS Savannah in Seattle, 1962 (MOHAI)">
         <p>NS Savannah in Seattle, 1962 (MOHAI)</p>
       </div>
     </div>
@@ -57,7 +56,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/k_27_sub.jpg" alt="Soviet Submarine K-27" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/k_27_sub.jpg" alt="Soviet Submarine K-27">
         <p>The ill-fated K-27</p>
       </div>
     </div>
@@ -82,7 +81,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/lcre-system.jpg" alt="The LCRE system (from CNLM-5170)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/lcre-system.jpg" alt="The LCRE system (from CNLM-5170)">
         <p>The LCRE system, from <a href="https://www.osti.gov/biblio/4352885/">CNLM-5170</a></p>
       </div>
     </div>
@@ -92,10 +91,10 @@
     <h3>More LCRE</h3>
     <div class="row">
       <div class="col-8">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/lcre-layout.png" alt="The LCRE layout" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/lcre-layout.png" alt="The LCRE layout">
       </div>
       <div class="col-4">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/lcre-shield.png" alt="The LCRE shield: a 3,000 lb. reactor with a 78,000 lb. DU/LiH shield" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/lcre-shield.png" alt="The LCRE shield: a 3,000 lb. reactor with a 78,000 lb. DU/LiH shield">
         <p>3000 lbs. reactor with a 78,000 lbs. DU/LiH shield</p>
       </div>
     </div>
@@ -119,7 +118,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/snap10a_xs.jpg" alt="SNAP-10A" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/snap10a_xs.jpg" alt="SNAP-10A">
         <p>Print showing SNAP-10A</p>
       </div>
     </div>
@@ -143,7 +142,7 @@
           title="OPS license"
           class="img img-fluid"
           data-src="/img/ops-manufacturing-license.jpg"
-         alt="The Manufacturing License!" />
+         alt="The Manufacturing License!">
         <p class="small">The Manufacturing License!</p>
       </div>
       <div class="col-6">
@@ -151,7 +150,7 @@
           title="SER"
           class="img img-fluid"
           data-src="/img/OPS_SER_1981.jpg"
-         alt="The SER" />
+         alt="The SER">
         <p class="small">The SER </p>
       </div>
     </div>

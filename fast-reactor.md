@@ -38,7 +38,7 @@ reactor*.
 
 <p>&nbsp;</p>
 
-<img alt="A fast neutron" title="A fast neutron... get it?" style="border:0;width:250px" src="img/fast_neutron.png"/>
+<img alt="A fast neutron" title="A fast neutron... get it?" style="border:0;width:250px" src="img/fast_neutron.png">
 <p class="h3">On this page:</p>
 <ul>
 <li><a href="#bigdeal">What&rsquo;s the big deal with fast reactors?</a></li>
@@ -163,11 +163,11 @@ electric field with 1 Volt.
 
 <div class="row">
 <div class="col-md-6" markdown="1">
-<img class="img-fluid" src="img/u235-cap-fiss.png" alt="capture and fission cross sections of U235"/>
+<img class="img-fluid" src="img/u235-cap-fiss.png" alt="capture and fission cross sections of U235">
 </div>
 
 <div class="col-md-6" markdown="1">
-<img class="img-fluid" src="img/u238-capture-fission.png" alt="capture and fission cross sections of U-238" />
+<img class="img-fluid" src="img/u238-capture-fission.png" alt="capture and fission cross sections of U-238">
 </div>
 </div>
 
@@ -195,10 +195,10 @@ faster than traditional nuclear waste.
 
 <div class="row">
 <div class="col-md-6" markdown="1">
-<a href="img/breeding_ratio.png"><img class="img-fluid" src="img/breeding_ratio.png" alt="plot of U238 absorption and Pu239 fission vs. energy" /></a>
+<a href="img/breeding_ratio.png"><img class="img-fluid" src="img/breeding_ratio.png" alt="plot of U238 absorption and Pu239 fission vs. energy"></a>
 </div>
 <div class="col-md-6" markdown="1">
-<a href="img/nubar.png"><img class="img-fluid" src="img/nubar.png" alt="plot of neutrons per fission as a function of energy for uranium and plutonium" /></a>
+<a href="img/nubar.png"><img class="img-fluid" src="img/nubar.png" alt="plot of neutrons per fission as a function of energy for uranium and plutonium"></a>
 </div>
 </div>
 
@@ -273,7 +273,7 @@ close together to begin with.
 <h1>What is our operating experience with fast reactors?</h1>
 <p>The first nuclear reactor that generated electricity was a fast breeder reactor. </p>
 </div>
-<hr class="clear-contentunit" />-->
+<hr class="clear-contentunit">-->
 
 <h2 id="refs">See Also</h2>
 <ul> 

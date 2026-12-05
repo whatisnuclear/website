@@ -89,11 +89,11 @@ over reactor projects that were in construction or operation.
 In many senses, _advanced reactors_ as used in modern discussions are basically
 identical to the _academic reactors_ Rickover referred to way back in 1953.
 
-<hr/>
+<hr>
 
 {% include rickover-memo-excerpt.md %}
 
-<hr/>
+<hr>
 
 Basically, anyone can _say_ that their reactor is way better than others that
 people have tried, but there's no reason to believe them even a little until

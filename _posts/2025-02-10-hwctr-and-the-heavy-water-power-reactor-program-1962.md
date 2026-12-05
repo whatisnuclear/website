@@ -68,8 +68,7 @@ class="img-fluid" alt="NTS logo"></a>
         <img
           src="{{smpath}}"
           class="img-fluid"
-          alt="{{caption}}"
-        />
+          alt="{{caption}}">
       </a>
       <figcaption>{{caption}}</figcaption>
     </figure>

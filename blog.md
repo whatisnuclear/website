@@ -18,7 +18,7 @@ Here you'll find blog posts, sometimes from guest posters, on various relevant t
 <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
 <p class="h5 mb-0">{{ post.date|date_to_string }}</p> 
 {{ post.description}}
-<hr/>
+<hr>
 {% endfor %}
 
 <a href="/" class="btn btn-info" role="button">&#10094; Main Page</a>

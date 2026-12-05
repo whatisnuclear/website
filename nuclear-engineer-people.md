@@ -15,7 +15,7 @@ what we got.
 
 ### Janelle has worked in utilities and in grad-school
 
-<img class="float-end" title="Janelle" alt="Janelle" src="/img/jjsp.jpg"/>
+<img class="float-end" title="Janelle" alt="Janelle" src="/img/jjsp.jpg">
 I worked as a nuclear engineer at an electric utility, where my main
 job function was to perform core designs and related analyses for a
 three-unit PWR plant.  The department I worked in was responsible for
@@ -53,13 +53,13 @@ breach and radioactive material release, total dose to members of the
 public living and driving near the vehicle, and overall risk (risk =
 probability \* consequence).
 
-<hr/>
+<hr>
 
 ## Ceris
 
 ### Ceris held the title of youngest female nuclear reactor operator for a while.
 
-<img class="float-end" style="width:250px" title="Ceris at the control panel" alt="Ceris at the control panel" src="/img/ceris.jpg"/>
+<img class="float-end" style="width:250px" title="Ceris at the control panel" alt="Ceris at the control panel" src="/img/ceris.jpg">
 When I was a senior in high-school, there was a certain program that allowed me to use my off-hours
 to do a research internship . There was an option where you could shadow professionals and I just 
 put nuclear as an interest. I got to go work at the university of Texas research reactor. The researcher there
@@ -128,7 +128,7 @@ As a conclusion I would like to express my joy of being part of the nuclear rena
 pollution-free energy source. I can see it in my everyday life with the numerous new employees we
 welcome in our department, it is very pleasant to work in a young and motivated atmosphere.
 
-<hr />
+<hr>
 
 # Have a story?
 

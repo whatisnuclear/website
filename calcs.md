@@ -58,7 +58,7 @@ unit conversions automatically, which simplifies things greatly.
 <div class="col-lg-4" markdown="1">
 {% for img in imgs %}
 <p>
-<img class="img-fluid rounded p-1" src="{{ img }}" alt="" />
+<img class="img-fluid rounded p-1" src="{{ img }}" alt="">
 </p>
 {% endfor %}
 </div>

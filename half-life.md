@@ -107,13 +107,13 @@ Half-life (years)
 
 </div>
 
-<hr/>
+<hr>
 
 <div class="row">
 <div class="col-md-12" id='plot'></div>
 </div>
 
-<hr/>
+<hr>
 
 ## More info
 

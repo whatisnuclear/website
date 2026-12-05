@@ -105,7 +105,7 @@ Your browser does not support the audio element.
 <canvas id="xe131_gamma_canvas" onclick="startJam('xe131_gamma', 0.3846, 0.6923);" width="800" height="600"></canvas>
 <audio id="xe131_gamma_audio">
 <source src="/barn-jams/xe131_gamma.log.mp3" type="audio/mpeg">
-<source src="/barn-jams/xe131_gamma.log.wav.ogg" type="audio/ogg"/>
+<source src="/barn-jams/xe131_gamma.log.wav.ogg" type="audio/ogg">
 Your browser does not support the audio element.
 </audio> 
 <div>
@@ -201,7 +201,7 @@ a smooth line. The resonances don&rsquo;t actually stop there. They just get so
 close together that we can&rsquo;t know the details of them, so the smooth line
 is just an average. That is called the <em>unresolved resonance</em> region.
 
-<hr />
+<hr>
 <h2>References</h2>
 <ol>
 <li> M.G.Holloway, C.P. Baker &quot;How the Barn was Born&quot;, Physics Today, p. 9 July 1972.</li>

@@ -22,7 +22,7 @@ image: /img/Thor.jpg
  associated with thunder, lightning, storms, oak trees, strength, the protection
  of mankind, healing, and fertility. Thorium was so named in the 1820s, well
  before its nuclear properties were discovered in 1942. Coincidence? "
- src="/img/Thor.jpg"/>
+ src="/img/Thor.jpg">
 Thorium is a basic element of nature, like Iron and Uranium. Like Uranium, its properties allow it
 to be used to fuel a nuclear chain reaction that can run a power plant and make electricity (among
 other things). Thorium itself will not split and release energy. Rather, when it is exposed to

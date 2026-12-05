@@ -8,8 +8,7 @@
       width="178"
       height="238"
       data-src="/img-slide/arrow.png"
-      alt="Down arrow"
-    />
+      alt="Down arrow">
   </section>
   <section>
     <h3>The Starting Point</h3>
@@ -17,7 +16,7 @@
       title="Reactors PDRP"
       class="r-stretch"
       data-src="/img/cp1-lithograph-nsrc.jpg"
-     alt="Chicago Pile-1 (lithograph)" />
+     alt="Chicago Pile-1 (lithograph)">
     <p class="small">
       Chicago Pile-1 (<a href="https://doi.org/10.2172/1832360"
         >https://doi.org/10.2172/1832360</a
@@ -35,7 +34,7 @@
           title="The ORNL X-10 Reactor"
           class="img img-fluid"
           data-src="/img/x-10.jpg"
-         alt="The ORNL X-10 reactor" />
+         alt="The ORNL X-10 reactor">
         <p class="small">
           The ORNL X-10 reactor (<a
             href="https://en.wikipedia.org/wiki/X-10_Graphite_Reactor#/media/File:X-10_Reactor_05.jpg"
@@ -48,7 +47,7 @@
           title="The Hanford B Reactor"
           class="img img-fluid"
           data-src="/img/building_b_reactor.jpg"
-         alt="Hanford B plutonium-production reactor (LOC)" />
+         alt="Hanford B plutonium-production reactor (LOC)">
         <p class="small">
           Hanford B plutonium-production reactor (<a
             href="https://www.loc.gov/resource/hhh.wa0703.photos/?sp=7&st=image"
@@ -62,19 +61,19 @@
   
   <section>
   <h3>ZEEP and NRX HWRs in Canada</h3>
-  <img src="/img/blank.png" class="r-stretch" data-src="/img/zeep.jpg" alt="ZEEP with NRX under construction in the background" />
+  <img src="/img/blank.png" class="r-stretch" data-src="/img/zeep.jpg" alt="ZEEP with NRX under construction in the background">
   <p>ZEEP with <a href="{% link _posts/2024-11-13-restoration-of-nrx.md %}">NRX</a> under construction in background, from <a href="https://cns-snc.ca/wp-content/uploads/2022/01/Vol_16_No3_1995.pdf">ZEEP: The Little Reactor that Could</a></p>
   </section>
 
   <section>
   <h3>The first-ever nuclear electricity came from X-10 in 1948</h3>
-  <img src="/img/blank.png" class="r-stretch" data-src="/img-slide/x-10-steam.jpg" alt="Logan Emlet and his steam-powered generator from the ORNL writeup" />
+  <img src="/img/blank.png" class="r-stretch" data-src="/img-slide/x-10-steam.jpg" alt="Logan Emlet and his steam-powered generator from the ORNL writeup">
   <p>Logan Emlet and his steam-powered generator from <a href="https://www.ornl.gov/blog/first-nuclear-power">ORNL writeup</a></p>
   </section>
 
   <section>
     <h3>The New Piles Committee</h3>
-    <img src="/img/blank.png" class="r-stretch" data-src="/img/new-piles-committee-reactors.png" alt="Some early reactor ideas from MUC-LAO-42" />
+    <img src="/img/blank.png" class="r-stretch" data-src="/img/new-piles-committee-reactors.png" alt="Some early reactor ideas from MUC-LAO-42">
     <p class="small">
       Some early reactor ideas from
       <a href="https://technicalreports.ornl.gov/1944/3445605702870.pdf"
@@ -127,7 +126,7 @@ Proposed in 1947 to be completed in the early 1950s.
           title="MTR reactor"
           class="img img-fluid"
           data-src="/img-slide/ebr1-side-view.jpg"
-         alt="The EBR-1 experimental breeder reactor" />
+         alt="The EBR-1 experimental breeder reactor">
         <p class="small">
           The EBR-I (<a
             href="https://doi.org/10.2172/1819689"
@@ -145,7 +144,7 @@ Proposed in 1947 to be completed in the early 1950s.
     <div class="row">
       <div class="col-6">
 <img src="/img/blank.png" class="img img-fluid p-0 m-0" 
-data-src="/img/litr_top.jpg" alt="The LITR reactor top"/>
+data-src="/img/litr_top.jpg" alt="The LITR reactor top">
 <p class="small">The LITR, the 1st
 water-cooled/moderated reactor (<a
 href="https://www.flickr.com/photos/oakridgelab/45752034864">CC-BY-2.0
@@ -156,7 +155,7 @@ ORNL</a>)</p>
           title="MTR reactor"
           class="img img-fluid p-0 m-0"
           data-src="/img-slide/mtr-floor.jpg"
-         alt="The 40 MWt MTR (AEC)" />
+         alt="The 40 MWt MTR (AEC)">
         <p class="small">
           The 40 MWt MTR (<a
             href="https://upload.wikimedia.org/wikipedia/commons/2/20/Materials_Testing_Reactor_MAIN_FLOOR.jpg"
@@ -173,14 +172,14 @@ ORNL</a>)</p>
     <h3>MTR Fuel Fab for Mockup</h3>
     <div class="row">
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/mtr-fuel-1.jpg" alt="The MTR fuel"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/mtr-fuel-1.jpg" alt="The MTR fuel">
       </div>
       <div class="col-6">
         <img src="/img/blank.png"
           class="img img-fluid"
           title="MTR fuel 2"
           data-src="/img-slide/mtr-fuel-2.jpg"
-         alt="Fuel for the MTR mockup (AEC)" />
+         alt="Fuel for the MTR mockup (AEC)">
       </div>
     </div>
     <p class="small">Fuel for the MTR mockup (<a
@@ -211,7 +210,7 @@ ORNL</a>)</p>
           title="Rickover"
           style="max-width: 70%"
           data-src="/img/rickover-1955_lg.jpg"
-         alt="Admiral Rickover, 1955" />
+         alt="Admiral Rickover, 1955">
     <p class="small">Admiral Rickover, 1955</p> 
       </div>
     </div>
@@ -222,7 +221,7 @@ ORNL</a>)</p>
     <h3>S1W Submarine Thermal Reactor</h3>
     <div class="row">
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/s1w.jpg" alt="The S1W prototype"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/s1w.jpg" alt="The S1W prototype">
         <p class="small">Prototype submarine in Idaho</p> 
       </div>
       <div class="col-6">
@@ -230,7 +229,7 @@ ORNL</a>)</p>
           class="img img-fluid"
           title="MTR fuel 2"
           data-src="/img/launch_of_nautilus.jpg"
-         alt="Launch of USS Nautilus (1955)" />
+         alt="Launch of USS Nautilus (1955)">
     <p class="small">Launch of USS Nautilus (1955)</p> 
       </div>
     </div>
@@ -254,7 +253,7 @@ ORNL</a>)</p>
 
 </div>
       <div class="col-4">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/sir-schematic-sm.jpg" alt="The Knolls Intermediate Power Breeder"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/sir-schematic-sm.jpg" alt="The Knolls Intermediate Power Breeder">
         <p class="small">The Knolls Intermediate Power Breeder (<a href="https://doi.org/10.2172/4351206">AEC</a>)</p> 
       </div>
     </div>
@@ -276,13 +275,13 @@ ORNL</a>)</p>
     <div class="row">
       <div class="col-4">
   <a href="/img/nuclear_rocket.jpg"><img src="/img/blank.png" class="img-fluid" 
-  data-src="/img/nuclear_rocket_sm.jpg" alt="A wild looking nuclear jet engine concept art"/></a>
+  data-src="/img/nuclear_rocket_sm.jpg" alt="A wild looking nuclear jet engine concept art"></a>
       <p class="small"><a
       href="https://www.osti.gov/biblio/1048124">APEX-901</a></p>
           </div>
       <div class="col-4">
 <a href="/img/HTRE-2.jpg"><img src="/img/blank.png" class="img-fluid" 
-data-src="/img/HTRE-2-sm.jpg" alt="The HTRE-2 nuclear-heated jet engine"/></a>
+data-src="/img/HTRE-2-sm.jpg" alt="The HTRE-2 nuclear-heated jet engine"></a>
 <p class="small">An actual test of a nuclear-powered jet engine in Idaho, called HTRE-2</p>
     </div>
       <div class="col-4">
@@ -299,12 +298,12 @@ data-src="/img/are.jpg" alt="ARE" class="img img-fluid center-block" ></a>
     <div class="row">
       <div class="col-6">
   <a href="/img/vids/astr/astr-tower-04_4k.jpg"><img src="/img/blank.png" class="img-fluid" 
-  data-src="/img/vids/astr/astr-tower-04_4k.jpg" alt="Reactor in the air"/></a>
+  data-src="/img/vids/astr/astr-tower-04_4k.jpg" alt="Reactor in the air"></a>
       <p class="small">The NB-36 (NTA) with ASTR onboard</p>
           </div>
       <div class="col-6">
 <a href="/img/vids/astr/astr-tower-02_4k.jpg"><img src="/img/blank.png" class="img-fluid" 
-data-src="/img/vids/astr/astr-tower-02_4k.jpg" alt="Reactor on tower"/></a>
+data-src="/img/vids/astr/astr-tower-02_4k.jpg" alt="Reactor on tower"></a>
 <p class="small">The ASTR and flight cabin sans airframe</p>
       </div>
       <p><a href="/news/2024-11-08-astr-tower-experiment.html">The ASTR Tower Experiment film (1958)</a></p>
@@ -330,7 +329,7 @@ Intended to power remote areas
 
 </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/anpp-map-crop.jpg" alt="Map of Army nuclear reactors"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/anpp-map-crop.jpg" alt="Map of Army nuclear reactors">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -340,11 +339,11 @@ Intended to power remote areas
     <h3>The Army had true shippable microreactors</h3>
     <div class="row">
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/ml1.jpg" alt="ML-1"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/ml1.jpg" alt="ML-1">
         <p class="small">ML-1 field test in Idaho</p>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/pm1/pm1-12.jpg" alt="PM-1 being loaded onto a C-130"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/pm1/pm1-12.jpg" alt="PM-1 being loaded onto a C-130">
         <p class="small">PM-1 being sent to Wyoming</p>
       </div>
     </div>
@@ -355,11 +354,11 @@ Intended to power remote areas
     <h3>Oft-forgotten shielding challenges</h3>
     <div class="row">
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/ml1-truck.jpg" alt="ML-1 on truck"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/ml1-truck.jpg" alt="ML-1 on truck">
         <p class="small">Actual ML-1 reactor on trailer (<a href="https://doi.org/10.2172/12029770">ML-1 Reactor Relocation</a>)</p>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" style="max-width: 70%" data-src="/img-slide/ml1-dose-shutdown.jpg" alt="ML-1 dose rates"/>
+        <img src="/img/blank.png" class="img img-fluid" style="max-width: 70%" data-src="/img-slide/ml1-dose-shutdown.jpg" alt="ML-1 dose rates">
         <p class="small">Dose rate map 10 days after shutdown</p>
       </div>
     </div>
@@ -383,7 +382,7 @@ Intended to power remote areas
 
 </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/pm1/pm1-04.jpg" alt="PM-1 assembled"/>
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/pm1/pm1-04.jpg" alt="PM-1 assembled">
         <p class="small">PM-1 fully assembled in Wyoming</p>
       </div>
       </div>
@@ -437,7 +436,7 @@ See [Final Operating Report for PM-3A](http://www.vbdr.org/meetings/2012/Present
 </div>
 <div class="col-6" markdown="1">
 
-<img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/pm3a.jpg" alt="PM-3A assembled"/>
+<img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/pm3a.jpg" alt="PM-3A assembled">
 <p class="small">PM-3A in operation at McMurdo Station (<a href="https://www.southpolestation.com/env/env1.html">Source</a>)</p>
 </div>
 </div>

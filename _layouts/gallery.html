@@ -26,8 +26,7 @@ layout: default
           data-echo="{{ gallery.imagefolder }}/{{image.name | uri_escape}}"
           class="img-fluid"
           alt="{{ image.text | escape }}"
-          title="{{ image.text | escape }}"
-        />
+          title="{{ image.text | escape }}">
       </a>
       <figcaption class="figure-caption">
         {{ image.text}} {% if image.id %}({{image.id}}){% endif %}

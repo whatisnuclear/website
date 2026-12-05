@@ -13,7 +13,7 @@ image: /img/ebr_1_melt.jpg
 
 <figure class="figure float-end w-25">
 <a href="/img/bfn-fire-impact.jpg"><img class="figure-img img-fluid rounded"
-src="/img/bfn-fire-impact.jpg"  alt=""/></a> 
+src="/img/bfn-fire-impact.jpg"  alt=""></a> 
 <figcaption class="figure-caption">Picture of Browns Ferry Fire Cable Spreading Room. Note the melted aluminum
 electrical cable conduit. [2]</figcaption>
 </figure>
@@ -61,7 +61,7 @@ Browns Ferry fire.
 
 <figure class="figure float-end w-100">
 <a href="/img/bfn-fire-reg-timeline.jpg"><img class="figure-img img-fluid rounded"
-src="/img/bfn-fire-reg-timeline.jpg"  alt="Timeline of fire regulations related to nuclear reactors due to the Browns Ferry fire."/></a> 
+src="/img/bfn-fire-reg-timeline.jpg"  alt="Timeline of fire regulations related to nuclear reactors due to the Browns Ferry fire."></a> 
 <figcaption class="figure-caption">Timeline of the Regulatory Changes in Fire Protection due to the Browns Ferry fire (from [1])</figcaption>
 </figure>
 

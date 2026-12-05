@@ -28,7 +28,7 @@ meeting in highly regulated industries.
 
 <figure class="figure float-end w-100">
 <a href="/img/cia-sabotage.jpg"><img class="figure-img img-fluid rounded"
-src="/img/cia-sabotage.jpg"  alt=""/></a> 
+src="/img/cia-sabotage.jpg"  alt=""></a> 
 <figcaption class="figure-caption">Highlight from the 1944 OSS Sabotage booklet</figcaption>
 </figure>
 

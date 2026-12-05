@@ -13,7 +13,7 @@ byline_extra: Bulk by Delvan Neville
 <div class="col-lg-8">
 
 <img class="float-end rounded" src="/img/fukushima_fish.png" alt="Are
-fish radioactive?"/>
+fish radioactive?">
 
 <p>The Fukushima nuclear reactor accident released radioactive atoms
 into the environment. Many of these made it into the ocean and have been

@@ -28,7 +28,7 @@ These are fairly basic, though some of them are a bit cringe-worthy at this
 point. The plutonium one and the waste ones in particular don't hold up too
 well. Click on any of the individual ones to load a 600 dpi PDF.
 
-<img src="/img/info-covers.jpg" width="1064" height="935" alt="Montage of covers of pamphlets" style="border: 0;" usemap="#map" />
+<img src="/img/info-covers.jpg" width="1064" height="935" alt="Montage of covers of pamphlets" style="border: 0;" usemap="#map">
 
 <map name="map">
 <!-- #$-:Image map file created by GIMP Image Map plug-in -->
@@ -36,16 +36,16 @@ well. Click on any of the individual ones to load a 600 dpi PDF.
 <!-- #$-:Please do not edit lines starting with "#$" -->
 <!-- #$VERSION:2.3 -->
 <!-- #$AUTHOR:Nick Touran  -->
-<area shape="rect" coords="25,6,224,463" alt="How does a breeder work?" href="/assets/crbrp/How%20does%20a%20breeder%20work.pdf" />
-<area shape="rect" coords="229,12,438,459" alt="Are breeders safe and good for the environment?" href="/assets/crbrp/Are%20breeders%20safe%20and%20good%20for%20the%20environment.pdf" />
-<area shape="rect" coords="441,16,638,461" alt="Will the breeder affect my electric bill?" href="/assets/crbrp/Will%20the%20breeder%20affect%20my%20electric%20bill.pdf" />
-<area shape="rect" coords="644,15,849,463" alt="Is plutonium dangerous?" href="/assets/crbrp/Is%20plutonium%20dangerous.pdf" />
-<area shape="rect" coords="854,14,1058,461" alt="Do we really need the breeder?" href="/assets/crbrp/Do%20we%20really%20need%20the%20breeder.pdf" />
-<area shape="rect" coords="844,470,1045,927" alt="Are Russia and France ahead in developing breeders?" href="/assets/crbrp/Are%20Russia%20and%20France%20ahead%20in%20developing%20breeders.pdf" />
-<area shape="rect" coords="641,467,839,924" alt="Does my job depend on the breeder?" href="/assets/crbrp/Does%20my%20job%20depend%20on%20the%20breeder.pdf" />
-<area shape="rect" coords="439,467,637,923" alt="Does nuclear power mean proliferation?" href="/assets/crbrp/Does%20nuclear%20power%20mean%20proliferation.pdf" />
-<area shape="rect" coords="227,466,434,924" alt="Do we know enough about breeders?" href="/assets/crbrp/Do%20we%20know%20enough%20about%20breeders.pdf" />
-<area shape="rect" coords="11,466,223,926" alt="Is radioactive waste from nuclear power plants a problem?" href="/assets/crbrp/Is%20radioactive%20waste%20from%20nuclear%20power%20plants%20a%20problem.pdf" />
+<area shape="rect" coords="25,6,224,463" alt="How does a breeder work?" href="/assets/crbrp/How%20does%20a%20breeder%20work.pdf">
+<area shape="rect" coords="229,12,438,459" alt="Are breeders safe and good for the environment?" href="/assets/crbrp/Are%20breeders%20safe%20and%20good%20for%20the%20environment.pdf">
+<area shape="rect" coords="441,16,638,461" alt="Will the breeder affect my electric bill?" href="/assets/crbrp/Will%20the%20breeder%20affect%20my%20electric%20bill.pdf">
+<area shape="rect" coords="644,15,849,463" alt="Is plutonium dangerous?" href="/assets/crbrp/Is%20plutonium%20dangerous.pdf">
+<area shape="rect" coords="854,14,1058,461" alt="Do we really need the breeder?" href="/assets/crbrp/Do%20we%20really%20need%20the%20breeder.pdf">
+<area shape="rect" coords="844,470,1045,927" alt="Are Russia and France ahead in developing breeders?" href="/assets/crbrp/Are%20Russia%20and%20France%20ahead%20in%20developing%20breeders.pdf">
+<area shape="rect" coords="641,467,839,924" alt="Does my job depend on the breeder?" href="/assets/crbrp/Does%20my%20job%20depend%20on%20the%20breeder.pdf">
+<area shape="rect" coords="439,467,637,923" alt="Does nuclear power mean proliferation?" href="/assets/crbrp/Does%20nuclear%20power%20mean%20proliferation.pdf">
+<area shape="rect" coords="227,466,434,924" alt="Do we know enough about breeders?" href="/assets/crbrp/Do%20we%20know%20enough%20about%20breeders.pdf">
+<area shape="rect" coords="11,466,223,926" alt="Is radioactive waste from nuclear power plants a problem?" href="/assets/crbrp/Is%20radioactive%20waste%20from%20nuclear%20power%20plants%20a%20problem.pdf">
 </map>
 
 # Documents

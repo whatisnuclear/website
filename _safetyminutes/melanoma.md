@@ -13,7 +13,7 @@ image: /img/skin-moles.jpg
 
 <figure class="figure float-end w-25">
 <a href="/img/skin-moles.jpg"><img class="figure-img img-fluid rounded"
-src="/img/skin-moles.jpg"  alt="Picture of skin moles from the CDC"/></a> 
+src="/img/skin-moles.jpg"  alt="Picture of skin moles from the CDC"></a> 
 <figcaption class="figure-caption" markdown="1">
 Skin moles. (Source:
 [CDC](https://www.cdc.gov/cancer/skin/basic_info/symptoms.htm))

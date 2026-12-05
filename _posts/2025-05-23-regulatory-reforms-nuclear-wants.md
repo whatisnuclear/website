@@ -37,7 +37,7 @@ allowance for categorical exclusions for advanced reactors and power uprates in
 assessment for first-of-a-kind facilities in 10 CFR 51.21 and a categorical
 exclusion for nth-of-a-kind facilities and power uprates in 10 CFR 51.22.
 
-<hr/>
+<hr>
 
 2: 📈**Increase NRC staffing focused on new reactor licensing**. The nuclear
 ecosystem is thriving, and dozens of new applicants are expected to hit the NRC
@@ -50,7 +50,7 @@ act](https://www.nrc.gov/about-nrc/governing-laws/advance-act.html) and related
 legislation. The NRC is there to ensure that the numerous benefits we can get
 from nuclear power are achieved safely.
 
-<hr/>
+<hr>
 
 3: 🎛️Improve dashboards, visibility, and **timelines around Commission voting**.
 The Commission often sits on votes for years, one example being NEPA Part 51
@@ -69,7 +69,7 @@ dashboards](https://www.nrc.gov/reactors/operating/oversight/docket-chart.html?d
 (e.g. how many White findings did plant x have last year?) so just do something
 like that for Commissioner votes and license submittals. Easy!
 
-<hr/>
+<hr>
 
 4: 🧷 Encourage use of **commercial-grade Quality Assurance standards** on
 safety-related design, procurement, maintenance, etc. instead of special
@@ -86,7 +86,7 @@ decrease overall quality and safety. Update guidance to endorse ISO-9001 QA
 programs to meet the requirements of 10 CFR 50 Appendix B. Applicants can and
 often do commit to commercial-grade standards for certain components.
 
-<hr/>
+<hr>
 
 5: 🧑‍🤝‍🧑 Improve and **encourage the NRC's ability to perform consultation** for
 licensees and prospective licensees. There’s a lingering tradition for the NRC
@@ -102,7 +102,7 @@ this kind of consultation and collaboration is allowed and encouraged. Allow
 fast non-public NRC/vendor communication, akin to group chats. Note that this
 may include additional fees, which could improve cost efficiency of NRC.
 
-<hr/>
+<hr>
 
 6: ☢️ Replace "As low as reasonably attainable" (ALARA) with **specific
 sub-background dose limit** of, like, 0.1 mSv/yr/person. ALARA is ill-defined
@@ -120,7 +120,7 @@ Alvin Weinberg to once [call it
 meaning a question that could be asked scientifically but were beyond the
 scientific method to answer.
 
-<hr/>
+<hr>
 
 7:🤝 **Eliminate the mandatory uncontested** hearing in section 189a of the Atomic
 Energy Act. The thoroughness of contemporary NRC technical review renders this
@@ -140,7 +140,7 @@ Have the Commissioners go to Congress and do this. Congress wouldn’t let it
 through in 2008 but things have changed and Congress is perfect for it now.
 Would be easy.
 
-<hr/>
+<hr>
 
 8:🦺 The Commission should encourage more flexibility around the licensing of
 reactors under class-103 and 104 licenses. Allow **any reactor that can meet
@@ -154,7 +154,7 @@ use case, and revenue. Push along the lines of
 to further clarify and re-define ‘non-power production or utilization facility’
 into something like ‘low dose risk facility’.
 
-<hr/>
+<hr>
 
 9:🍃 Officially **endorse using existing NOAA or other agency weather data** and
 models for site characterization rather than requiring that a meteorological
@@ -167,20 +167,20 @@ from weather modeling based on existing weather sensors, including satellite
 weather data. Weather monitoring and modeling has undergone untold advances
 since this type of guidance was made.
 
-<hr/>
+<hr>
 
 10:💂 **Reduce Force-on-Force security drills** at plants. More than are notionally
 required are being done to comply with a requirement that every single officer
 can perform in a drill. Plants do more than 10 per year to meet this even though
 only 4 are required.
 
-<hr/>
+<hr>
 
 11:🟩 Eliminate the possibility of getting a white violation during Emergency
 Preparedness drills. Green violations should be the max possible from drills.
 **Whites should only be determined during an actual event**.
 
-<hr/>
+<hr>
 
 12: 🧑‍⚖️Provide more Commission **oversight and prioritization of the Advisory
 Committee on Reactor Safeguards** (ACRS). They are very useful for reviewing new
@@ -188,7 +188,7 @@ and novel things, but the NRC staff technical capabilities have dramatically
 improved since the ACRS's founding in the early AEC days. Keep them focused on
 new and novel things and minimize redundancy with staff capabilities and work.
 
-<hr/>
+<hr>
 
 The nuclear industry does have a policy wing that’s heavily engaged in ongoing
 reforms, so I didn’t really expect to find anything too surprising. But with the

@@ -53,7 +53,7 @@ href="https://partofthething.com/nick-publickey.asc">public key</a>.
 
 </div>
 </div>
-<hr/>
+<hr>
 
 ## Contributors
 
@@ -80,7 +80,7 @@ personal home page.</a>
 
 <div class="media">
 <a class="media-left" href="#">
-<img src="/img/natallia.gif" alt="Natallia" title="Natallia" width="100"/> 
+<img src="/img/natallia.gif" alt="Natallia" title="Natallia" width="100"> 
 </a>
 <div class="media-body" markdown="1">
 <p class="h4 media-heading">Natallia Pinchuk</p>
@@ -92,7 +92,7 @@ MBA and am working in consulting. I also have a BSE and MSE in nuclear engineeri
 
 <div class="media">
 <a class="media-left" href="#">
-<img src="/img/brian.gif" alt="Brian Wagner" title="Brian Wagner" width="100"/> 
+<img src="/img/brian.gif" alt="Brian Wagner" title="Brian Wagner" width="100"> 
 </a>
 <div class="media-body" markdown="1">
 <p class="h4 media-heading">Brian Wagner</p>

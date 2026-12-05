@@ -34,7 +34,7 @@ My Geiger counter on a flight
 
 <figure class="float-end w-50">
 <a href="/img/crshower2_nasa_big.jpg"><img class="img-fluid rounded"
-src="/img/crshower2_nasa_big.jpg"  alt="An air shower"/></a> 
+src="/img/crshower2_nasa_big.jpg"  alt="An air shower"></a> 
 <figcaption ><p>Radiation from space hits Earth 24/7 (Swordy via <a
 href="https://apod.nasa.gov/apod/ap060814.html">NASA APOD</a>)</p></figcaption>
 </figure>
@@ -70,7 +70,7 @@ counter and GPS to keep track of radiation vs. altitude. Check it out:
 <figure class="figure">
 <img class="center img-fluid rounded figure-img" src="/img/dose_and_alt_vs_time.png" alt="radioactive dose
 vs. altitude on a commercial flight" title="radioactive dose vs. altitude on a
-commercial flight"/>
+commercial flight">
 <figcaption class="figure-caption"><strong>Figure 1. </strong>Measured radioactive count rate of
 my Geiger counter during a flight from Michigan to France. The peak value is
 about 20x the background. I didn&rsquo;t calibrate the detector due to the
@@ -80,7 +80,7 @@ per minute.</figcaption>
 
 <img class="rounded float-start w-50 p-3" src="/img/detector.jpg"
        alt="the radiation detector used to make the
-       measurements" title="the detector used to make the measurements"/>
+       measurements" title="the detector used to make the measurements">
 You can clearly see that the dose increases with altitude. Since this is a polar
 flight, the dose is higher than average for normal flights. A typical dose rate
 at cruising altitudes in polar regions is 7 &micro;Sv/h, while equatorial

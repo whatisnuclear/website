@@ -20,18 +20,18 @@ method="post"
     <label for="contact_email">
       Email
     </label>
-    <input class="form-control" id="contact_email" name="contact[email]" type="email"/>
+    <input class="form-control" id="contact_email" name="contact[email]" type="email">
     <label for="contact_first_name">
       First name (optional)
     </label>
     <input class="form-control" id="contact_first_name" name="contact[first_name]"
-    type="text"/>
+    type="text">
     <label for="contact_last_name">
       Last name (optional)
     </label>
     <input class="form-control" id="contact_last_name" name="contact[last_name]"
-    type="text"/>
-  <input aria-hidden="true" autocomplete="off" name="h[url]" style="display: none"/>
+    type="text">
+  <input aria-hidden="true" autocomplete="off" name="h[url]" style="display: none">
   <div class="flex flex-col">
     <div class="h-captcha" data-sitekey="1fa4838a-5fd8-40d4-8950-77bec74c7990" data-theme="light">
     </div>

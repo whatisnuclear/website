@@ -21,7 +21,7 @@ about_author: false
 </div>
 Learn more about [breeder reactors here]({% link recycling.md %}).
 
-<hr/>
+<hr>
 
 <script src='https://cdn.plot.ly/plotly-2.16.1.min.js'></script>
 

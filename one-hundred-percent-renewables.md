@@ -26,7 +26,7 @@ if we agree that atmospheric carbon is the problem, then this simple graph<sup><
 <figure>
 <img class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/ipcc-co2-of-fuels.png" alt="graph
-showing carbon intensity of energy sources" width="501"  /> 
+showing carbon intensity of energy sources" width="501"> 
 </figure>
 
 Nuclear is already making 60% of the clean, carbon-free energy in the USA. It is our current climate champion.
@@ -47,7 +47,7 @@ into nuclear!
 ## The awesome rise of the intermittent renewables
 
 <figure>
-<img src="/img/windfarm-IMG_2164.jpg" alt="A windfarm" class="img img-fluid"/>
+<img src="/img/windfarm-IMG_2164.jpg" alt="A windfarm" class="img img-fluid">
 </figure>
 Fortunately for the world, the cost of solar panels, wind turbines, and batteries has been falling
 dramatically. This is extremely good news and comes at a pivotal time for humanity. We need to be

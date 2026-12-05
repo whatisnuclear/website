@@ -22,7 +22,7 @@ alt="Thor by Marten Eskil Winge" title="Thor by Marten Eskil Winge. Thor is a my
 thunder, lightning, storms, oak trees, strength, the protection of mankind,
 healing, and fertility.  Thorium was so named in the 1820s, well before its
 nuclear properties were discovered in 1942. Coincidence?" 
-src="img/Thor.jpg"/>
+src="img/Thor.jpg">
 **Dear Internet,** we need to have a talk about Thorium. Almost all the
 borderline-miraculous things people say it does online are associated with
 advanced nuclear technology (e.g. [breeding]({% link recycling.md %}) and
@@ -62,7 +62,7 @@ may have heard is suspect.
 <li><a href="#myth6">Myth #6: Thorium reactors and Molten Salt Reactors are the same thing!</a></li>
 <li><a href="#wall">Wall of Shame!</a></li>
 </ul>
-<hr/>
+<hr>
 
 <h2 id="myth1">Myth #1: Development of Thorium reactors was stopped because they couldn't make bombs!</h2>
 <span class="float-end"><button type="button" style="cursor: default;" class="btn btn-danger">FALSE</button></span>
@@ -169,7 +169,7 @@ letter](https://www.osti.gov/biblio/79078) entitled _LRL interest in U-233_ from
 USA's top nuclear weapons design team from 1966. It says:
 
 <p><img class="img img-fluid" src="/img/livermore_u233.jpg" alt="Letter from Livermore lab about how good U-233 is as a weapons
-material" title="The letter text"/></p>
+material" title="The letter text"></p>
 <p class="caption"><strong>Figure 1.</strong> The text of the Livermore weapons scientists saying U-233 is only
 <em>better than plutonium</em> in some rare scenarios, so they don't need to ditch plutonium and
 switch everything over to U-233 (emphasis mine)</p>
@@ -213,7 +213,7 @@ chemically purify your stolen goods and then make the bomb anytime within the ne
 
 <p><img class="img img-fluid" src="/img/u232_dose_after_clean_wapd-tm-1422.jpg" alt="Figure showing a
 reduction in gamma dose to 3% as you chemically purify a U-232 sample."
-title="See that huge reduction in gamma dose?"/></p>
+title="See that huge reduction in gamma dose?"></p>
 <p class="caption"><strong>Figure 2.</strong> 
 A plot showing a reduction in gamma dose from U-232 daughters to 3% after chemical purification, from <a
 href="https://www.osti.gov/biblio/6710867">WAPD-TM-1422</a>.
@@ -284,7 +284,7 @@ waste to be safer without aggressive reprocessing, and the ability to use the Th
 mineral base instead of the Uranium minerals (useful if your country has Th but no U. See
 Myth #4).
 
-<hr/>
+<hr>
 
 # Disclaimer
 

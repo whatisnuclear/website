@@ -17,7 +17,7 @@ last_modified_at: 2024-02-25
 
 <img src="/img/reactor_web.svg" class="img-fluid w-25 float-end" alt="An icon of
 a nuclear reactor with an atom symbol on a cooling tower and a lightning bolt on the
-reactor." {% imagesize img/reactor_web.svg:props %} />
+reactor." {% imagesize img/reactor_web.svg:props %}>
 
 In the late 1930s, we discovered that some particularly large atoms found in
 nature can be split into two, releasing a shocking amount of energy as heat.
@@ -123,7 +123,7 @@ of people support expanding nuclear power.
               kilowatt electric generated. Fossil and biomass are bad, in the
               400-800 range. Solar PV is 40. Hydro is 24. Nuclear is 12. Wind is
               11. There is an arrow saying that nuclear is among the lowest
-              carbon forms of energy we know."/> </a>
+              carbon forms of energy we know."> </a>
             <figcaption>
               Source: <a
               href="https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf">Schlomer
@@ -159,7 +159,7 @@ of people support expanding nuclear power.
         to the tune of 2-5% full power per minute!
 
 <figure>
-<img src="/img/load_follow.png" class="img img-fluid" alt="Graph showing that nuclear reactors can load follow"/>
+<img src="/img/load_follow.png" class="img img-fluid" alt="Graph showing that nuclear reactors can load follow">
             <figcaption>
               Nuclear plants can load follow, and will if we set up markets to encourage it. (<a href="https://www.oecd-nea.org/ndd/reports/2011/load-following-npp.pdf">OECD-NEA</a>)
             </figcaption>
@@ -187,7 +187,7 @@ with conventional reactors, peak uranium is far off.
 <img src="/img/nuclear-sustainability_opt.svg" class="img img-fluid" alt="Bar graph
 showing how many years you could power the world using nuclear fuel from different
 sources. It starts with mined uranium in conventional reactors going just a few years
-to crustal uranium in breeder reactors going for 4 billion years."/>
+to crustal uranium in breeder reactors going for 4 billion years.">
 
 Humans use a lot of energy, and we're using more every day. Between 2000 and
 2010, the world total energy consumption rose by an astounding 29% [1]. Choices

@@ -17,7 +17,7 @@ byline: true
 
 <div class="float-end"> 
 <img class="img-thumbnail" src="/img/radioactive.png" style="width:120px;"
-alt="Radioactivity" title="Radioactivity" />
+alt="Radioactivity" title="Radioactivity">
 </div>
 
 Radioactive atoms contain energy that pours out spontaneously as energetic
@@ -41,7 +41,7 @@ minute. After 2 minutes, there will be 25 left, and so on.
 
 <figure class="figure">
 <a href="/img/half-life.svg"><img class="img-fluid figure-img rounded"
-src="/img/half-life.svg" alt="Graph of atoms vs. time for different half-lives"/></a>
+src="/img/half-life.svg" alt="Graph of atoms vs. time for different half-lives"></a>
 <figcaption class="figure-caption">An illustration of decay vs. various half-lives</figcaption>
 </figure>
 
@@ -62,7 +62,7 @@ deadly. The ranges are summarized by the following DOE figure:
 
 <figure>
 <a href="img/dose.jpg"><img class="img-fluid" 
-src="/img/dose_low.jpg" alt="Dose range chart from DOE"/></a>
+src="/img/dose_low.jpg" alt="Dose range chart from DOE"></a>
 <figcaption>A graph from DOE of many orders of magnitude of radiation.</figcaption>
 </figure>
 
@@ -78,7 +78,7 @@ from in daily life are shown on this chart from the EPA:
 
 <figure class="figure">
 <img class="img-fluid" src="/img/epa-donut-pie-chart.png" alt="Pie chart 
-showing radioactive doses"/>
+showing radioactive doses">
 <figcaption class="figure-caption">Sources of radiation for average people in the USA (from <a href="https://www.epa.gov/radiation/radiation-sources-and-doses">the EPA</a>)</figcaption>
 </figure>
 
@@ -130,7 +130,7 @@ fraction of our daily dose.
 ### Smoke detectors
 
 <div class="float-end"> 
-<img class="img-thumbnail" src="/img/smoke_detector.png" style="width:120px;" alt="A smoke detector." title="A smoke detector." />
+<img class="img-thumbnail" src="/img/smoke_detector.png" style="width:120px;" alt="A smoke detector." title="A smoke detector.">
 </div>
 Smoke detectors make use of the isotope Americium-241. This isotope emits
 alpha-particles at energies up to 5.4 MeV. The energetic alpha particles are
@@ -213,7 +213,7 @@ Similarly, the dose rate that will be caused by the proposed release of Fukushim
 
 # Video of radiation detection
 
-<a href="{% link radiation-video.md %}"><img src="/img/nim_bin.jpg" alt="A NIM-bin." title="A NIM-bin." /></a>
+<a href="{% link radiation-video.md %}"><img src="/img/nim_bin.jpg" alt="A NIM-bin." title="A NIM-bin."></a>
 
 Watch the [a video]({% link radiation-video.md %}) of a few of us detecting radiation from household items.
 
@@ -225,7 +225,7 @@ math-behind-radioactive-decay.html %}) page.
 # Background readings in Ann Arbor, MI
 
 <div class="float-end" style="max-width:500px;"> 
-<a href="{% link background.html %}"><img class="img-fluid" src="/img/background_low.jpg" alt="Background reading in Ann Arbor." title="Background reading in Ann Arbor." /></a>
+<a href="{% link background.html %}"><img class="img-fluid" src="/img/background_low.jpg" alt="Background reading in Ann Arbor." title="Background reading in Ann Arbor."></a>
 </div>
 For a class in 2005, with no radioactive sources within range, we measured a long (30 minutes +) 
 reading with a high-purity germanium (HPGe) gamma-ray detector system. We then identified the source 
@@ -238,7 +238,7 @@ Potassium-40 is found all around, including in bananas and in salt-substitutes a
 </div>
 </div>
 
-<hr/>
+<hr>
 
 <div class="row">
 <div class="col-md-8" markdown="1">

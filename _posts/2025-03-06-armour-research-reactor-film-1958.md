@@ -56,8 +56,7 @@ uprating. It was shut down in 1967 and the license was terminated on April 28, 1
         <img
           src="{{smpath}}"
           class="img-fluid"
-          alt="{{caption}}"
-        />
+          alt="{{caption}}">
       </a>
       <figcaption>{{caption}}</figcaption>
     </figure>

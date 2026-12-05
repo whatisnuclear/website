@@ -18,7 +18,7 @@ This cube is aboard the [N.S. Savannah](https://en.wikipedia.org/wiki/NS_Savanna
 
 <figure>     
 <img class="img img-fluid w-100" src="/img/savannah-wooden-cube.jpg" alt="The
-N.S. Savannah wooden cube representing how much fuel was used" /> 
+N.S. Savannah wooden cube representing how much fuel was used"> 
 <figcaption>
 <p>The wooden cube from  N.S. Savannah (credit: RJ Fader)</p>
 </figcaption>

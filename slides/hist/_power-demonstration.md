@@ -9,14 +9,13 @@
       width="178"
       height="238"
       data-src="/img-slide/arrow.png"
-      alt="Down arrow"
-    />
+      alt="Down arrow">
   </section>
 
 <!--  doesn't really flow yet
   <section>
     <h3>Atoms for Peace</h3>
-    <img class="r-stretch" src="/img/geneva-reactor-people2.jpg" alt="A reactor in Geneva"/>
+    <img class="r-stretch" src="/img/geneva-reactor-people2.jpg" alt="A reactor in Geneva">
     <p class="small">We flew a reactor to Geneva</p>
     <aside class="notes"></aside>
   </section>
@@ -40,7 +39,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/shippingport_construction1.jpg" alt="Construction of a boiler chamber in the Shippingport PWR (Library of Congress)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/shippingport_construction1.jpg" alt="Construction of a boiler chamber in the Shippingport PWR (Library of Congress)">
         <p>Construction of a boiler chamber in the Shippingport PWR (from <a href="https://www.loc.gov/resource/hhh.pa1658.photos/?sp=74">Library of Congress) </a></p>
       </div>
     </div>
@@ -69,7 +68,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/power-demonstration-reactor-program_opt.svg" alt="The Power Demonstration Reactor Program (PDRP)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/power-demonstration-reactor-program_opt.svg" alt="The Power Demonstration Reactor Program (PDRP)">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -88,7 +87,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/Yankee_Rowe.jpg" alt="Yankee Rowe PWR" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/Yankee_Rowe.jpg" alt="Yankee Rowe PWR">
         <p>Film: <a href="https://www.youtube.com/watch?v=WSMGNuYIdY8">Operating Experience Yankee Rowe (1964)</a></p>
       </div>
     </div>
@@ -110,7 +109,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/fermi-1.jpg" alt="Fermi-1 sodium-cooled fast reactor" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/fermi-1.jpg" alt="Fermi-1 sodium-cooled fast reactor">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -134,7 +133,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/Hallam_nuclear_power_facility_core.jpg" alt="The Hallam Sodium-cooled Graphite-moderated Reactor (SGR)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/Hallam_nuclear_power_facility_core.jpg" alt="The Hallam Sodium-cooled Graphite-moderated Reactor (SGR)">
         <p>Film: <a href="https://www.youtube.com/watch?v=ey1MO_1DkL4">The Hallam Reactor (1964)</a></p>
       </div>
     </div>
@@ -159,7 +158,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/vids/rural/boy-and-elk-river.jpg" alt="The Elk River reactor with its small crew" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/vids/rural/boy-and-elk-river.jpg" alt="The Elk River reactor with its small crew">
         <p>Film: <a href="https://www.youtube.com/watch?v=Dft1fPWFgD8">Nuclear Energy Goes Rural (1963)</a></p>
       </div>
     </div>
@@ -182,7 +181,7 @@
           </ul>
       </div>
       <div class="col-4">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/piqua-city-overview_sm.jpg" alt="The Piqua organic-cooled/moderated reactor in Ohio" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/piqua-city-overview_sm.jpg" alt="The Piqua organic-cooled/moderated reactor in Ohio">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -202,7 +201,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/pathfinder.jpg" alt="Pathfinder superheat BWR in Sioux Falls, SD" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/pathfinder.jpg" alt="Pathfinder superheat BWR in Sioux Falls, SD">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -224,7 +223,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/bonus-01.jpg" alt="BONUS superheat BWR near Rincón, Puerto Rico" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/bonus-01.jpg" alt="BONUS superheat BWR near Rincón, Puerto Rico">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -249,7 +248,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/cvtr_site.jpg" alt="Carolinas-Virginia Tube Reactor (CVTR) in Parr, SC" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/cvtr_site.jpg" alt="Carolinas-Virginia Tube Reactor (CVTR) in Parr, SC">
         <p>Co-located coal, hydro, and nuclear, thought to be unique worldwide.</p>
       </div>
     </div>
@@ -272,14 +271,14 @@
           </ul>
       </div>
       <div class="col-4">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/peach-bottom.jpg" alt="Peach Bottom High-Temperature Gas-Cooled Reactor (HTGR) in PA" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/peach-bottom.jpg" alt="Peach Bottom High-Temperature Gas-Cooled Reactor (HTGR) in PA">
       </div>
     </div>
     <aside class="notes"></aside>
   </section>
 
   <section>
-    <img src="/img/blank.png" class="img img-fluid r-stretch" data-src="/img-slide/peach-bottom-ultimate.png" alt="Peach Bottom HTGR (diagram)" />
+    <img src="/img/blank.png" class="img img-fluid r-stretch" data-src="/img-slide/peach-bottom-ultimate.png" alt="Peach Bottom HTGR (diagram)">
     <aside class="notes"></aside>
   </section>
 
@@ -298,7 +297,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img/big_rock.jpg" alt="Big Rock Point high-power-density BWR in MI" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img/big_rock.jpg" alt="Big Rock Point high-power-density BWR in MI">
       </div>
     </div>
     <aside class="notes"></aside>
@@ -319,7 +318,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/La_Crosse_Boiling_Water_Reactor_nrc.jpg" alt="La Crosse 50 MWe BWR in Wisconsin (NRC photo)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/La_Crosse_Boiling_Water_Reactor_nrc.jpg" alt="La Crosse 50 MWe BWR in Wisconsin (NRC photo)">
         <p><a href="https://www.flickr.com/photos/nrcgov/17236369034/" >NRC photo</a></p>
       </div>
     </div>
@@ -339,7 +338,7 @@
           </ul>
       </div>
       <div class="col-6">
-        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/san-onofre-1.jpg" alt="San Onofre 375 MWe PWR in California (DOE photo)" />
+        <img src="/img/blank.png" class="img img-fluid" data-src="/img-slide/san-onofre-1.jpg" alt="San Onofre 375 MWe PWR in California (DOE photo)">
         <p><a href="https://www.flickr.com/photos/departmentofenergy/11876884376/in/photolist-j6w8Wy" >San Onofre 1 (DOE photo)</a></p>
       </div>
     </div>

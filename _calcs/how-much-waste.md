@@ -49,11 +49,11 @@ This would look like so:
 <a href="/img/all-us-waste-in-casks.jpg">
 <img class="img-fluid w-75" src="/img/all-us-waste-in-casks.jpg" 
 {% imagesize /img/all-us-waste-in-casks.jpg:props %}  
-alt="A depiction of all the US nuclear waste stacked up on a football field in dry casks."/></a>
+alt="A depiction of all the US nuclear waste stacked up on a football field in dry casks."></a>
 <a href="/img/all-waste-cask-closeup.jpg">
 <img class="img-fluid w-75" src="/img/all-waste-cask-closeup_sm.jpg" 
 {% imagesize /img/all-waste-cask-closeup_sm.jpg:props %}  
-alt="A closerup view of the nuclear waste casks stacked on a football field"/></a>
+alt="A closerup view of the nuclear waste casks stacked on a football field"></a>
 <figcaption markdown="1" class="figure-caption">A depiction of all the US nuclear waste
 as of 2023 stacked up on a football field in dry casks storage containers
 </figcaption>
@@ -85,7 +85,7 @@ This would look roughly like this:
 <a href="/img/all-waste-pellets.jpg">
 <img class="img-fluid w-75" src="/img/all-waste-pellets_sm.jpg" 
 {% imagesize /img/all-waste-pellets_sm.jpg:props %}  
-alt="A depiction of all the US nuclear waste stacked up on a football field in UO₂ pellets."/></a>
+alt="A depiction of all the US nuclear waste stacked up on a football field in UO₂ pellets."></a>
 <figcaption markdown="1" class="figure-caption">A depiction of all the US nuclear waste
 as of 2023 stacked up on a football field in spent fuel pellets.
 </figcaption>
@@ -109,7 +109,7 @@ This would look roughly like this:
 <figure> <a href="/img/all-waste-fps.jpg"> <img class="img-fluid w-75"
 src="/img/all-waste-fps_sm.jpg" {% imagesize /img/all-waste-fps_sm.jpg:props %}
 alt="A depiction of all the actual fission products (true waste) in US used
-nuclear fuel stacked up on a football field."/></a> <figcaption markdown="1"
+nuclear fuel stacked up on a football field."></a> <figcaption markdown="1"
 class="figure-caption">A depiction of all the actual fission products (true
 waste) in US used nuclear fuel as of 2023 stacked up on a football field.
 </figcaption> </figure>
@@ -135,7 +135,7 @@ For a typical spent fuel dry cask, we found good information on the Holtec HI-ST
 <a href="/img/historm100.jpg">
 <img class="img-fluid w-50" src="/img/historm100.jpg" 
 {% imagesize /img/historm100.jpg:props %}  
-alt="A Holtec HI-STORM 100 used nuclear fuel dry cask"/></a>
+alt="A Holtec HI-STORM 100 used nuclear fuel dry cask"></a>
 <figcaption markdown="1" class="figure-caption">
 A Holtec HI-STORM 100 used nuclear fuel dry cask from
 [Holtec's paper: An Overview of HI-STORM: HI-STAR’s Metcon

@@ -46,7 +46,7 @@ and travel it's a pretty easy case to make.
 
 <figure>
 <img class="img-fluid" src="https://partofthething.com/thoughts/wp-content/uploads/travel-comparison.jpg" alt="Picture of
-guy on oregon trail vs. jet flying over mt. rainier" width="818" height="383" />
+guy on oregon trail vs. jet flying over mt. rainier" width="818" height="383">
 <figcaption>Traveling with and without a lot of energy</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ saturated.
 
 <figure>
 <img class="img-fluid center-block" src="https://partofthething.com/thoughts/wp-content/uploads/hdi-1024x718.jpg" alt="Human
-development index correlated strongly with per-capita electricity usage" width="660" height="463"/> 
+development index correlated strongly with per-capita electricity usage" width="660" height="463"> 
 <figcaption>Human Development Index as a function of electricity use per person worldwide. The dot size
 is proportional to population. The key point is that as the dots with &lt;0.7 HDI get better lives,
 they're going to need more energy. Source HDI data from https://hdr.undp.org/en</figcaption>
@@ -81,7 +81,7 @@ reading if you want the wonkiest energy wonk info out there. It has ALL the deta
 
 <figure>
 <img class="img-fluid center-block" src="https://partofthething.com/thoughts/wp-content/uploads/smil-210x300.jpg" alt="Book
-cover of Energy and Civilization by Vaclav Smil" width="210" height="300" />
+cover of Energy and Civilization by Vaclav Smil" width="210" height="300">
 <figcaption>A very thorough book on humans and energy.</figcaption>
 </figure>
 
@@ -97,7 +97,7 @@ world isn't much different). In 2017, the world was roughly 85% powered by fossi
 <figure>
 <img class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/us-energy-history.png" alt="EIA graph
-showing lots of fossil fuel being used in the USA" width="572" height="283" /> 
+showing lots of fossil fuel being used in the USA" width="572" height="283"> 
 <figcaption>Source: U.S.
 Energy Information Administration, Monthly Energy Review</figcaption>
 </figure>
@@ -130,7 +130,7 @@ extraordinary.
 <figure>
 <img class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/greenhouse-gas-by-sector.png" alt="Pie
-graph showing 72% of greenhouse gas emissions coming from energy" width="941" height="453" />
+graph showing 72% of greenhouse gas emissions coming from energy" width="941" height="453">
 <figcaption>
 Global Manmade Greenhouse Gas Emissions by Sector, 2013. You can see it's mostly from energy.
 (Source: Climate Analysis Indicators Tool, World Resources Institute).</figcaption>
@@ -144,7 +144,7 @@ are, in order of median CO<sub>2</sub>-eq produced per kilowatt-hour of electric
 <figure>
 <a href="/img/lifecycle-carbon-emissions-nolabel.png"><img class="img-fluid center-block"
 src="/img/lifecycle-carbon-emissions-nolabel.png" alt="graph
-showing carbon intensity of energy sources" width="761" height="578" /> </a>
+showing carbon intensity of energy sources" width="761" height="578"> </a>
 <figcaption>(Source: <a
 href="https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf">Schlomer S.,
 et.al., 2014: Annex III: Technology-specific cost and performance parameters. In: Climate Change
@@ -187,7 +187,7 @@ population want us to go 100% renewable: all the good, none of the bad!
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/poll-support-energy-expansion.png"
-alt="graph showing people love wind and solar" width="578" height="348" /> 
+alt="graph showing people love wind and solar" width="578" height="348"> 
 <figcaption>Data from <a
 href="https://www.pewresearch.org/science/2016/10/04/the-politics-of-climate/">Pew
 Research Center</a></figcaption>
@@ -220,7 +220,7 @@ the sources of energy used by the BPA in the first half of December, 2017.
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/december_generation-1.png" alt="Graph
-showing zero wind for 10 full days" width="1000" height="800" />
+showing zero wind for 10 full days" width="1000" height="800">
 <figcaption>Electricity sources in
 Bonneville Power Administration control area in December, 2017. Hydro is going up and down to follow
 the load (WA has the most hydro power of any state) Woah! Check out that lull in wind generation! It
@@ -255,7 +255,7 @@ we can be precise: in the USA, the wind blows 35% of the time and the sun shines
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/capacity-factors-usa-eia.png"
-alt="Capacity factors for various non-fossil sources in USA 2016" width="640" height="480" />
+alt="Capacity factors for various non-fossil sources in USA 2016" width="640" height="480">
 <figcaption>
 This shows the fraction of the time that each power source is generating at its full capacity. If
 you don't quite get it, check out this <a href="https://www.smbc-comics.com/comic/capacity">SMBC
@@ -268,7 +268,7 @@ EIA</a></figcaption>
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/wind_generation_sm-1024x683.png" alt=""
-width="660" height="440" /> 
+width="660" height="440"> 
 <figcaption>BPA wind generation in 2017. Green means wind is blowing, blue means
 it's calm. Overall, the rectangle above is 25% green, meaning there's an average capacity factor of
 25% in this area.</figcaption>
@@ -293,7 +293,7 @@ overcast between sunny periods.
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/solar_in_july_and_january.png" alt="US
-map showing less sun in winter" width="651" height="835" />
+map showing less sun in winter" width="651" height="835">
 <figcaption>Shocking as it may be, solar energy
 is way less intense in the winter (Source: <a
 href="https://www.nrel.gov/gis/solar-resource-maps.html">NREL</a>)</figcaption>
@@ -384,7 +384,7 @@ emitters: oil, natural gas, and coal.
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/eia-world-fuel-projection-1024x569.png"
-alt="" width="660" height="367" />
+alt="" width="660" height="367">
 <figcaption>EIA projection of the world energy supply out to 2040. Not
 compatible with the Paris climate goals. (Source: <a
 href="https://www.eia.gov/outlooks/ieo/">IEO2017</a>)</figcaption>
@@ -417,7 +417,7 @@ reactor accidents.
 
 <figure>
 <img class="img-fluid center-block" src="https://partofthething.com/thoughts/wp-content/uploads/dccook.jpg" alt="The DC
-Cook Nuclear Power Plant in Michigan" width="281" height="224" />
+Cook Nuclear Power Plant in Michigan" width="281" height="224">
 <figcaption>The DC Cook Nuclear Power
 Plant in Michigan</figcaption>
 </figure>
@@ -468,7 +468,7 @@ Shellenberger, was onto some good points</a> along these lines after the Westing
 <img
 class="img-fluid center-block"
 src="https://partofthething.com/thoughts/wp-content/uploads/lovering-costs.jpg" alt="Cost plot of
-nukes through history" width="776" height="622" />
+nukes through history" width="776" height="622">
 <figcaption><a
 href="https://www.sciencedirect.com/science/article/pii/S0301421516300106#f0060">Fig. 12. of
 Lovering</a>, Overnight Construction Costs of Global Nuclear Reactors in USD2010. Costs are adjusted

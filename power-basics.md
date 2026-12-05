@@ -13,7 +13,7 @@ image: img/waterTower.png
 Here you&rsquo;ll learn the difference between power and energy, and some other terminology.
 
 <div class="thumbnail float-end img-fluid">     
-<img src="img/waterTower.png" alt="Water Tower as energy storage analogy" class="rounded" title="Water Tower as energy storage analogy" />
+<img src="img/waterTower.png" alt="Water Tower as energy storage analogy" class="rounded" title="Water Tower as energy storage analogy">
 </div>
 
 A classic analogy used to describe power and energy is based on water towers. Water in the tower is

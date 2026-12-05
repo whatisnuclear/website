@@ -36,7 +36,7 @@ considered "born" and atoms can no longer come in or out of the system. At this
 point, its radiometric clock starts ticking.
 
 <div class="thumbnail">        
-    <img class="img-fluid" src="/img/Rb-Sr-clock1.png" alt="cartoon of a rock it differing concentrations of Rb and Sr in different sections of the rock"/>
+    <img class="img-fluid" src="/img/Rb-Sr-clock1.png" alt="cartoon of a rock it differing concentrations of Rb and Sr in different sections of the rock">
     <p><strong>Figure 1.</strong> Schematic diagram of a rock with different concentrations of Rb and Sr throughout.</p>
 </div>
 
@@ -70,7 +70,7 @@ and how it increases with time.
 </div>
 
 <div class="thumbnail">  
-    <img class="img-fluid" src="/img/rb-sr.gif" alt="animated graph of Sr87 vs. Rb87 with time"/>
+    <img class="img-fluid" src="/img/rb-sr.gif" alt="animated graph of Sr87 vs. Rb87 with time">
     <p><strong>Figure 2.</strong> The isochrons of the Rb/Sr clock. Note that the values of the axes are actually normalized by Sr86 because the mass spectrometers used to take these measurements are much more accurate at relative values than they are at absolutes. It works because Sr86 is stable and not radiogenic and therefore stays constant with time. </p>
 </div>
 
@@ -111,7 +111,7 @@ $$ m = \frac{N*{U235}}{N*{U238}} \frac{e^{\lambda*{U235} t}-1}{e^{\lambda*{U238}
 
 <p>Data from several meteorites and from a few terrestrial sources are shown in Figure 3. The data have been replotted from the tables of [2]. </p>
 <div class="thumbnail">        
-    <img src="/img/pb-pb-isochron.png" class="img-fluid center" alt="Plot of lead isotopic ratios on the geochron whose slope gives the age of the Earth."/>
+    <img src="/img/pb-pb-isochron.png" class="img-fluid center" alt="Plot of lead isotopic ratios on the geochron whose slope gives the age of the Earth.">
     <p class="caption"><strong>Figure 3.</strong>The Pb-Pb isochron of several meteorites and deep Earth samples. Since this determines the age of the Earth, it is also known as the Geochron.</p>
 </div>
 
@@ -149,7 +149,7 @@ This created all the building blocks of atoms. Since then, the atoms, both large
 and small have been forged in stars in the processes of stellar
 nucleosynthesis.
 
-<hr/>
+<hr>
 
 # Assumptions made during radiogenic isotopic geology
 
@@ -175,7 +175,7 @@ this at least tells us that the half-lives were constant for the past 2 billion 
 The fact that lunar, meteorite, and terrestrial samples all have consistent isotopic
 distributions for the most part strongly suggests that this is true.
 
-<hr/>
+<hr>
 
 ## See Also
 

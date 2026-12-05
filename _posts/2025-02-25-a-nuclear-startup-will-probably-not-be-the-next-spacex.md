@@ -23,7 +23,7 @@ comments: true
 <div class="col-md-8" markdown="1">
 
 <img src="/img/ethan_chaleff.jpg" class="rounded img-fluid w-25 float-end" alt="Headshot
-of Ethan Chaleff." {% imagesize img/ethan_chaleff.jpg:props %} />
+of Ethan Chaleff." {% imagesize img/ethan_chaleff.jpg:props %}>
 
 _This article represents my personal views of opinions and not those of my
 employer._
@@ -205,7 +205,7 @@ _This article first appeared
 and was hosted here with permission from the author for ease of access for non-LinkedIn users._
 
 <img src="{{ page.image }}" class="rounded w-75" alt="Nuclear reactor
-and space launch."  />
+and space launch.">
 
 </div>
 </div>

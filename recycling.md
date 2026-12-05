@@ -185,7 +185,7 @@ but this gives a rough understanding of the complexities.
     <img class="img-fluid mx-auto d-block w-100"
     src="/img/reprocessing_flow_chart_sm.jpg" alt="Complex flow diagram showing around 100
     different unit operations involved in nuclear reprocessing." {% imagesize
-    /img/reprocessing_flow_chart_sm.jpg:props %} />
+    /img/reprocessing_flow_chart_sm.jpg:props %}>
   </a>
 <figcaption class="figure-caption">A complex aqueous reprocessing flow chart {%
   cite johnsonFinalReportTask1978 %}.</figcaption>

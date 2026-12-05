@@ -23,7 +23,7 @@ byline_extra: Published on web by N. Touran
 
 <div class="float-end">
 <!--
-<img alt="A new name" title="Getting a new name" style="border:0;width:250px" src="/img/renaming-nuclear.png"/>
+<img alt="A new name" title="Getting a new name" style="border:0;width:250px" src="/img/renaming-nuclear.png">
 -->
 </div>
 

@@ -13,7 +13,7 @@ nuclear war songs than nuclear energy ones, but we tried to limit
 these to just the ones about nuclear energy. Though a few war ones
 slipped in anyway...
 
-<hr/>
+<hr>
 
 <p class="h3">Contents</p>
 <ul>
@@ -43,7 +43,7 @@ slipped in anyway...
 {% endif %}
 </div>
 {% endfor %}
-<hr />
+<hr>
 {% endfor %}
 
 This page is open source. You can update this page or point us to new

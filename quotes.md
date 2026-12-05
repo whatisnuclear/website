@@ -15,7 +15,7 @@ categories:
 On this page we have a collection of statements made by relatively famous people about
 nuclear energy.
 
-<hr/>
+<hr>
 {% comment %}
 For sorting, we have lots of options, but we're just going to start
 by sorting by the person with the most recent quote. If the person
@@ -55,7 +55,7 @@ Now cut the sorted dates off the list (hacky)
 {%- if person.img -%}
 <img src="/img/quotes/{{person.img}}" style="max-height:150px;" class="img img-fluid
 float-end" alt="Image of {{person.name}}" title="Image of
-{{person.name}} {% if person.img_src %}(from {{person.img_src}}){%endif%}"/>
+{{person.name}} {% if person.img_src %}(from {{person.img_src}}){%endif%}">
 {%- endif %}
 
 {%  for quote in quotes -%}
@@ -71,7 +71,7 @@ float-end" alt="Image of {{person.name}}" title="Image of
 {% endfor %}
 {% endfor %}
 
-<hr />
+<hr>
 This page is open source. You can update this page or point us to new
 quotes by making an [issue](https://github.com/whatisnuclear/website/issues) or a PR on
 [this file](https://github.com/whatisnuclear/website/blob/master/_data/quotes.yml) on our

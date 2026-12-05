@@ -41,7 +41,7 @@ quality factors is shown below.
 
 <table class="table table-striped">
 
-<tr><th>Type of radiation </th><th >Quality factor<br />(Q)</th><th >Absorbed dose equal to a unit dose equivalent</th></tr>
+<tr><th>Type of radiation </th><th >Quality factor<br>(Q)</th><th >Absorbed dose equal to a unit dose equivalent</th></tr>
 <tr><td>X-, gamma, or beta radiation</td><td>1</td><td>1</td></tr>
 <tr><td>Alpha particles, multiple-charged particles, fission 
 fragments and heavy particles of unknown charge</td><td>20</td><td>0.05</td></tr>
@@ -84,7 +84,7 @@ To help you determine how much radiation you are OK with, you first have to know
 get. We provide the following data.
 
 <figure>
-<img src="/img/rad_effects.png" alt="Radiation doses and expected life impacts of various activities."/>
+<img src="/img/rad_effects.png" alt="Radiation doses and expected life impacts of various activities.">
 <figcaption>
 <p><strong>Figure 1.</strong>  Dose equivalences from several activities and health risks of other activities.</p>
 </figcaption>
@@ -92,7 +92,7 @@ get. We provide the following data.
 
 <figure>
 <img src="/img/doses-in-perspective.jpg" alt="Radiation doses in perspective
-(from the NRC)." title="Radiation doses in perspective (from the NRC)."/>
+(from the NRC)." title="Radiation doses in perspective (from the NRC).">
 <figcaption>
 <p><strong>Figure 2.</strong>  A logarithmic plot of doses you get from various sources.</p>
 </figcaption>

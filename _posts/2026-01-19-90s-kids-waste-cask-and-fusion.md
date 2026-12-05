@@ -221,7 +221,7 @@ I'll see you next time.
 
 Note that at the end they point to this excellent resource: [The Harnessed Atom](https://www.energy.gov/ne/articles/harnessed-atom-teachers-edition)
 
-<hr/>
+<hr>
 
 # Accident Testing
 
@@ -421,7 +421,7 @@ music from the old video game: Command &amp; Conquer: Red Alert.
 </div>
 </figure>
 
-<hr/>
+<hr>
 
 # Sun of Man
 

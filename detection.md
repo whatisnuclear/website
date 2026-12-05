@@ -35,7 +35,7 @@ just decayed.
 
 <figure>
 <a href="img/cs137-decay.png"><img class="img-fluid" 
-src="/img/cs137-decay.png" alt="Decay scheme for Cesium-137"/></a>
+src="/img/cs137-decay.png" alt="Decay scheme for Cesium-137"></a>
 <figcaption>Cesium-137 emits gamma rays with exactly 661.7 keV 
 (from <a href="https://www.nndc.bnl.gov/nudat3/getdecayscheme.jsp?nucleus=137BA&dsid=137cs%20bM%20decay&unc=nds">
 NNDC</a>)</figcaption>

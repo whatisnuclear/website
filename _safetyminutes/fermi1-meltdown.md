@@ -12,7 +12,7 @@ image: /img/fermi1_break_sim.jpg
 <div class="col-md-8" markdown="1">
 <figure class="figure float-end w-25">
 <a href="/img/fermi1_break_sim.jpg"><img class="figure-img img-fluid rounded"
-src="/img/fermi1_break_sim.jpg"  alt="Sequence of pictures showing how the Fermi 1 plate may have broken off to cause the melt down."/></a> 
+src="/img/fermi1_break_sim.jpg"  alt="Sequence of pictures showing how the Fermi 1 plate may have broken off to cause the melt down."></a> 
 <figcaption class="figure-caption">Simulation of how the plate broke off (from [1])</figcaption>
 </figure>
 

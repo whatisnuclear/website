@@ -15,7 +15,7 @@ image: /img/sl-1-core_sm.jpg
 
 <figure class="figure float-end w-25">
 <a href="/img/sl-1.jpg"><img class="figure-img img-fluid rounded"
-src="/img/sl-1.jpg"  alt="Picture of the SL-1 nuclear reactor in Idaho before the accident"/></a> 
+src="/img/sl-1.jpg"  alt="Picture of the SL-1 nuclear reactor in Idaho before the accident"></a> 
 <figcaption class="figure-caption" markdown="1">
 The SL-1 reactor before the incident. (Source:
 [DOE](https://www.flickr.com/photos/departmentofenergy/10731009074/in/album-72157637416489424/))
@@ -31,7 +31,7 @@ It suffered an explosion on January 3, 1961 that resulted in 3 gruesome casualti
 
 <figure class="figure w-100">
 <a href="/img/sl-1-core.jpg"><img class="figure-img img-fluid rounded"
-src="/img/sl-1-core_sm.jpg"  alt="The destroyed SL-1 nuclear core after the accident"/></a> 
+src="/img/sl-1-core_sm.jpg"  alt="The destroyed SL-1 nuclear core after the accident"></a> 
 <figcaption class="figure-caption" markdown="1">
 The destroyed SL-1 nuclear core after the accident. (From [1]).
 </figcaption>

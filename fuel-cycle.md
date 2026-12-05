@@ -31,7 +31,7 @@ solid fuel form, and then fabricate it into fuel assemblies. We nuclear engineer
 processes of the front end of the nuclear fuel cycle as mining, conversion, enrichment, and
 fabrication.
 
-<img src="/img/recycle_cycle_sm.png" title="Several countries recycle the depleted uranium and plutonium back into standard reactors." alt="A picture of a MOX recycle fuel cycle." width="500" height="278" usemap="#recyclemap" style="margin-left:auto;margin-right:auto;display:block"/>
+<img src="/img/recycle_cycle_sm.png" title="Several countries recycle the depleted uranium and plutonium back into standard reactors." alt="A picture of a MOX recycle fuel cycle." width="500" height="278" usemap="#recyclemap" style="margin-left:auto;margin-right:auto;display:block">
 <p class="caption"><strong>Figure 1.</strong> An example of a closed fuel cycle. Here nuclear material is recycled. Put your mouse over each image for more info. </p>
 
 <map name="recyclemap">
@@ -41,17 +41,17 @@ fabrication.
 <!-- #$VERSION:2.3 -->
 
 <!-- #$AUTHOR:Nick Touran -->
-<area shape="rect" coords="1,15,121,105" alt="Natural uranium ore is extracted from the ground at the mine. The enrichment plant increases the concentration of U-235 in the natural uranium up to around 4 percent." title="Natural uranium ore is extracted from the ground at the mine. The enrichment plant increases the concentration of U-235 in the natural uranium up to around 4 percent." href="" />
-<area shape="rect" coords="168,41,212,80" alt="This is enriched Uranium, with about 4 percent U-235 and the rest U-238." title="This is enriched Uranium, with about 4 percent U-235 and the rest U-238." href=""/>
+<area shape="rect" coords="1,15,121,105" alt="Natural uranium ore is extracted from the ground at the mine. The enrichment plant increases the concentration of U-235 in the natural uranium up to around 4 percent." title="Natural uranium ore is extracted from the ground at the mine. The enrichment plant increases the concentration of U-235 in the natural uranium up to around 4 percent." href="">
+<area shape="rect" coords="168,41,212,80" alt="This is enriched Uranium, with about 4 percent U-235 and the rest U-238." title="This is enriched Uranium, with about 4 percent U-235 and the rest U-238." href="">
 
-<area shape="rect" coords="258,33,372,88" alt="This is a regular reactor, of which there are about 100 in the USA. It is water cooled and requires enriched uranium." title="This is a regular reactor, of which there are about 100 in the USA. It is water cooled and requires enriched uranium." href=""/>
+<area shape="rect" coords="258,33,372,88" alt="This is a regular reactor, of which there are about 100 in the USA. It is water cooled and requires enriched uranium." title="This is a regular reactor, of which there are about 100 in the USA. It is water cooled and requires enriched uranium." href="">
 
-<area shape="rect" coords="423,1,483,117" alt="When the reactor runs for a few years, the waste is made up of depleted uranium (with very little U-235 left), plutonium and other actinides, and the fission products. " title="When the reactor runs for a few years, the waste is made up of depleted uranium (with very little U-235 left), plutonium and other actinides, and the fission products. " href=""/>
-<area shape="rect" coords="266,125,365,181" alt="The depleted uranium and the plutonium from the reprocessing plant can be put back into the reactor in place of enriched uranium because the plutonium splits readily, just like U-235." title="The depleted uranium and the plutonium from the reprocessing plant can be put back into the reactor in place of enriched uranium because the plutonium splits readily, just like U-235." href=""/>
-<area shape="rect" coords="410,173,499,225" alt="The recycling plant chemically separates the nuclear waste into depleted uranium, plutonium, and the fission products." title="The recycling plant chemically separates the nuclear waste into depleted uranium, plutonium, and the fission products." href="" />
+<area shape="rect" coords="423,1,483,117" alt="When the reactor runs for a few years, the waste is made up of depleted uranium (with very little U-235 left), plutonium and other actinides, and the fission products. " title="When the reactor runs for a few years, the waste is made up of depleted uranium (with very little U-235 left), plutonium and other actinides, and the fission products. " href="">
+<area shape="rect" coords="266,125,365,181" alt="The depleted uranium and the plutonium from the reprocessing plant can be put back into the reactor in place of enriched uranium because the plutonium splits readily, just like U-235." title="The depleted uranium and the plutonium from the reprocessing plant can be put back into the reactor in place of enriched uranium because the plutonium splits readily, just like U-235." href="">
+<area shape="rect" coords="410,173,499,225" alt="The recycling plant chemically separates the nuclear waste into depleted uranium, plutonium, and the fission products." title="The recycling plant chemically separates the nuclear waste into depleted uranium, plutonium, and the fission products." href="">
 
-<area shape="rect" coords="292,228,323,254" alt="These are the atoms that uranium or plutonium split into, so they are about half as large as Uranium. They are often radioactive, but decay to stability much faster than standard nuclear waste, which includes heavy actinides like Plutonium, Americium, and Neptunium. " title="These are the atoms that uranium or plutonium split into, so they are about half as large as Uranium. They are often radioactive, but decay to stability much faster than standard nuclear waste, which includes heavy actinides like Plutonium, Americium, and Neptunium. "  href=""/>
-<area shape="rect" coords="149,192,212,276" alt="Since the fission products decay to stability on the order of 300 years, the repository does not need to last for a million years, as it does with standard nuclear waste. " title="Since the fission products decay to stability on the order of 300 years, the repository does not need to last for a million years, as it does with standard nuclear waste. " href=""/>
+<area shape="rect" coords="292,228,323,254" alt="These are the atoms that uranium or plutonium split into, so they are about half as large as Uranium. They are often radioactive, but decay to stability much faster than standard nuclear waste, which includes heavy actinides like Plutonium, Americium, and Neptunium. " title="These are the atoms that uranium or plutonium split into, so they are about half as large as Uranium. They are often radioactive, but decay to stability much faster than standard nuclear waste, which includes heavy actinides like Plutonium, Americium, and Neptunium. "  href="">
+<area shape="rect" coords="149,192,212,276" alt="Since the fission products decay to stability on the order of 300 years, the repository does not need to last for a million years, as it does with standard nuclear waste. " title="Since the fission products decay to stability on the order of 300 years, the repository does not need to last for a million years, as it does with standard nuclear waste. " href="">
 </map>
 
 ## The in-reactor part of the fuel cycle
@@ -81,7 +81,7 @@ materials often have neutron-eating atoms such as boron mixed in. Finding a plac
 certainly a politically hot topic. The idea is to have as many barriers as is practical between the
 dangerous nuclides and the environment.
 
-<hr/>
+<hr>
 
 ## See Also
 

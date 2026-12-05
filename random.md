@@ -31,7 +31,7 @@ Happy innovating!
 Start Company
 </a>
 
-<hr/>
+<hr>
 
 [Learn more]({% link random-info.md %}) about the acronyms and the random reactor generator.
 

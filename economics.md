@@ -19,7 +19,7 @@ byline: true
 
 <figure class="figure float-end w-50">
 <a href="/img/hot_cell.jpg"><img class="figure-img img-fluid rounded"
-src="/img/hot_cell.jpg"  alt="Picture of hot cell"/></a> 
+src="/img/hot_cell.jpg"  alt="Picture of hot cell"></a> 
 <figcaption class="figure-caption">Dealing with radiation is expensive (photo: ANL)</figcaption>
 </figure>
 Generally, nuclear power plants (NPPs) are more expensive **to build** than conventional plants
@@ -505,14 +505,14 @@ documents.
 <figure>
 <a href="/img/OPS_SER_1981.jpg"><img class="img-fluid"
 src="/img/OPS_SER_1981.jpg"  alt="Safety Evaluation Report for Offshore Power Systems
-floating nuclear power plants"/></a> 
+floating nuclear power plants"></a> 
 <figcaption><p>A SER from OPS's first 8 plants</p></figcaption>
 </figure>
 </div>
 <div class="col-md-6">
 <figure>
 <a href="/img/ops-shielding.jpg"><img class="img-fluid"
-src="/img/ops-shielding.jpg"  alt="OPS Shielding graphic "/></a> 
+src="/img/ops-shielding.jpg"  alt="OPS Shielding graphic "></a> 
 <figcaption><p>A graphic showing one of the assembly line steps of a gigantic PWR</p></figcaption>
 </figure>
 </div>

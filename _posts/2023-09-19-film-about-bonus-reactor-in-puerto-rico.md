@@ -56,8 +56,7 @@ Thanks to Brett Rampal for funding the digitization of this film.
         <img
           src="{{ipath}}"
           class="img-fluid"
-          alt="{{caption}}"
-        />
+          alt="{{caption}}">
       </a>
       <figcaption>{{caption}}</figcaption>
     </figure>

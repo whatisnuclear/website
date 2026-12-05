@@ -14,7 +14,7 @@ mathjax: true
 
 <a href="/img/ml1-on-trailer.jpg"><img class="img img-fluid rounded float-end
 w-25" src="/img/ml1-on-trailer.jpg" alt="ML-1 on truck" title="ML-1 on
-truck"/></a>
+truck"></a>
 
 Microreactors are small, low-power nuclear fission [reactors]({% link
 reactors.md %}) that make less than 10 megawatts (MW) of electricity (or ~30 MW

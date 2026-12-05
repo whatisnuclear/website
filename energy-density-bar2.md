@@ -32,7 +32,7 @@ about_author: false
 
 Learn more about [breeder reactors here]({% link recycling.md %}).
 
-<hr/>
+<hr>
 
 </div>
 </div>
